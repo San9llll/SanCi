@@ -1,5 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- app_name 由 app/build.gradle.kts 按构建类型生成：
-         debug = 雫·调试，release = 雫 -->
-</resources>
+PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0gYXBwX25hbWUg55SxIGFwcC9idWlsZC5ncmFkbGUua3RzIOaMieaehOW7uuexu+Wei+eUn+aIkO+8mgogICAgICAgICBkZWJ1ZyA9IOmbq8K36LCD6K+V77yMcmVsZWFzZSA9IOmbqyAtLT4KPC9yZXNvdXJjZXM+Cg==

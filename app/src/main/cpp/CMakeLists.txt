@@ -1,8 +1,1 @@
-cmake_minimum_required(VERSION 3.22.1)
-
-project(nakourterm C)
-
-add_library(nakourterm SHARED terminal_jni.c)
-
-find_library(log-lib log)
-target_link_libraries(nakourterm ${log-lib})
+Y21ha2VfbWluaW11bV9yZXF1aXJlZChWRVJTSU9OIDMuMjIuMSkKCnByb2plY3QobmFrb3VydGVybSBDKQoKYWRkX2xpYnJhcnkobmFrb3VydGVybSBTSEFSRUQgdGVybWluYWxfam5pLmMpCgpmaW5kX2xpYnJhcnkobG9nLWxpYiBsb2cpCnRhcmdldF9saW5rX2xpYnJhcmllcyhuYWtvdXJ0ZXJtICR7bG9nLWxpYn0pCg==

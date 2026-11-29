@@ -1,4 +1,1 @@
-plugins {
-    alias(libs.plugins.agp.app) apply false
-    alias(libs.plugins.kotlin.compose) apply false
-}
+cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYWdwLmFwcCkgYXBwbHkgZmFsc2UKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkgYXBwbHkgZmFsc2UKfQo=
