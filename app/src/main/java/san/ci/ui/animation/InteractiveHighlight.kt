@@ -1,1 +1,117 @@
-Ly8gQWRhcHRlZCBmcm9tIEZvbGtQYXRjaC1taXVpeDsgc2VlIHRoZSByZXBvc2l0b3J5IEdQTC0zLjAgbGljZW5zZS4KcGFja2FnZSBzYW4uY2kudWkuYW5pbWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SdW50aW1lU2hhZGVyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkFuaW1hdGFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuVmVjdG9yQ29udmVydGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnNwcmluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmRyYXdXaXRoQ29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5CbGVuZE1vZGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuU2hhZGVyQnJ1c2gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MudG9BcmdiCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnV0aWwuZmFzdENvZXJjZUluCmltcG9ydCBzYW4uY2kudWkubW9kaWZpZXIuaW5zcGVjdERyYWdHZXN0dXJlcwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpAU3VwcHJlc3NMaW50KCJOZXdBcGkiKQpjbGFzcyBJbnRlcmFjdGl2ZUhpZ2hsaWdodCgKICAgIHZhbCBhbmltYXRpb25TY29wZTogQ29yb3V0aW5lU2NvcGUsCiAgICB2YWwgcG9zaXRpb246IChzaXplOiBTaXplLCBvZmZzZXQ6IE9mZnNldCkgLT4gT2Zmc2V0ID0geyBfLCBvZmZzZXQgLT4gb2Zmc2V0IH0KKSB7CgogICAgcHJpdmF0ZSB2YWwgcHJlc3NQcm9ncmVzc0FuaW1hdGlvblNwZWMgPQogICAgICAgIHNwcmluZzxGbG9hdD4oZGFtcGluZ1JhdGlvID0gMC41Ziwgc3RpZmZuZXNzID0gMzAwZikKICAgIHByaXZhdGUgdmFsIHBvc2l0aW9uQW5pbWF0aW9uU3BlYyA9CiAgICAgICAgc3ByaW5nPE9mZnNldD4oZGFtcGluZ1JhdGlvID0gMC41Ziwgc3RpZmZuZXNzID0gMzAwZikKCiAgICBwcml2YXRlIHZhbCBwcmVzc1Byb2dyZXNzQW5pbWF0aW9uID0KICAgICAgICBBbmltYXRhYmxlKDBmKQogICAgcHJpdmF0ZSB2YWwgcG9zaXRpb25BbmltYXRpb24gPQogICAgICAgIEFuaW1hdGFibGUoT2Zmc2V0Llplcm8sIHR5cGVDb252ZXJ0ZXIgPSBPZmZzZXQuVmVjdG9yQ29udmVydGVyKQoKICAgIHByaXZhdGUgdmFyIHN0YXJ0UG9zaXRpb24gPSBPZmZzZXQuWmVybwogICAgdmFsIG9mZnNldDogT2Zmc2V0IGdldCgpID0gcG9zaXRpb25BbmltYXRpb24udmFsdWUgLSBzdGFydFBvc2l0aW9uCgogICAgcHJpdmF0ZSB2YWwgc2hhZGVyOiBSdW50aW1lU2hhZGVyPyA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5USVJBTUlTVSkgewogICAgICAgIFJ1bnRpbWVTaGFkZXIoCiAgICAgICAgICAgICIiIgogICAgdW5pZm9ybSBmbG9hdDIgc2l6ZTsKICAgIGxheW91dChjb2xvcikgdW5pZm9ybSBoYWxmNCBjb2xvcjsKICAgIHVuaWZvcm0gZmxvYXQgcmFkaXVzOwogICAgdW5pZm9ybSBmbG9hdDIgcG9zaXRpb247CiAgICAKICAgIGhhbGY0IG1haW4oZmxvYXQyIGNvb3JkKSB7CiAgICAgICAgZmxvYXQgZGlzdCA9IGRpc3RhbmNlKGNvb3JkLCBwb3NpdGlvbik7CiAgICAgICAgZmxvYXQgaW50ZW5zaXR5ID0gc21vb3Roc3RlcChyYWRpdXMsIHJhZGl1cyAqIDAuNSwgZGlzdCk7CiAgICAgICAgcmV0dXJuIGNvbG9yICogaW50ZW5zaXR5OwogICAgfSIiIgogICAgICAgICkKICAgIH0gZWxzZSB7CiAgICAgICAgbnVsbAogICAgfQoKICAgIHZhbCBtb2RpZmllcjogTW9kaWZpZXIgPQogICAgICAgIE1vZGlmaWVyLmRyYXdXaXRoQ29udGVudCB7CiAgICAgICAgICAgIHZhbCBwcm9ncmVzcyA9IHByZXNzUHJvZ3Jlc3NBbmltYXRpb24udmFsdWUKICAgICAgICAgICAgaWYgKHByb2dyZXNzID4gMGYpIHsKICAgICAgICAgICAgICAgIGRyYXdSZWN0KAogICAgICAgICAgICAgICAgICAgIENvbG9yLldoaXRlLmNvcHkoMC4wNmYgKiBwcm9ncmVzcyksCiAgICAgICAgICAgICAgICAgICAgYmxlbmRNb2RlID0gQmxlbmRNb2RlLlBsdXMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHNoYWRlcj8ubGV0IHsgcyAtPgogICAgICAgICAgICAgICAgICAgIHMuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcG9zID0gcG9zaXRpb24oc2l6ZSwgcG9zaXRpb25BbmltYXRpb24udmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgIHNldEZsb2F0VW5pZm9ybSgic2l6ZSIsIHNpemUud2lkdGgsIHNpemUuaGVpZ2h0KQogICAgICAgICAgICAgICAgICAgICAgICBzZXRDb2xvclVuaWZvcm0oImNvbG9yIiwgQ29sb3IuV2hpdGUuY29weSgwLjEyZiAqIHByb2dyZXNzKS50b0FyZ2IoKSkKICAgICAgICAgICAgICAgICAgICAgICAgc2V0RmxvYXRVbmlmb3JtKCJyYWRpdXMiLCBzaXplLm1pbkRpbWVuc2lvbiAqIDEuMmYpCiAgICAgICAgICAgICAgICAgICAgICAgIHNldEZsb2F0VW5pZm9ybSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJwb3NpdGlvbiIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwb3MueC5mYXN0Q29lcmNlSW4oMGYsIHNpemUud2lkdGgpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcG9zLnkuZmFzdENvZXJjZUluKDBmLCBzaXplLmhlaWdodCkKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBkcmF3UmVjdCgKICAgICAgICAgICAgICAgICAgICAgICAgU2hhZGVyQnJ1c2gocyksCiAgICAgICAgICAgICAgICAgICAgICAgIGJsZW5kTW9kZSA9IEJsZW5kTW9kZS5QbHVzCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBkcmF3Q29udGVudCgpCiAgICAgICAgfQoKICAgIHZhbCBnZXN0dXJlTW9kaWZpZXI6IE1vZGlmaWVyID0KICAgICAgICBNb2RpZmllci5wb2ludGVySW5wdXQoYW5pbWF0aW9uU2NvcGUpIHsKICAgICAgICAgICAgaW5zcGVjdERyYWdHZXN0dXJlcygKICAgICAgICAgICAgICAgIG9uRHJhZ1N0YXJ0ID0geyBkb3duIC0+CiAgICAgICAgICAgICAgICAgICAgc3RhcnRQb3NpdGlvbiA9IGRvd24ucG9zaXRpb24KICAgICAgICAgICAgICAgICAgICBhbmltYXRpb25TY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBsYXVuY2ggeyBwcmVzc1Byb2dyZXNzQW5pbWF0aW9uLmFuaW1hdGVUbygxZiwgcHJlc3NQcm9ncmVzc0FuaW1hdGlvblNwZWMpIH0KICAgICAgICAgICAgICAgICAgICAgICAgbGF1bmNoIHsgcG9zaXRpb25BbmltYXRpb24uc25hcFRvKHN0YXJ0UG9zaXRpb24pIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25EcmFnRW5kID0gewogICAgICAgICAgICAgICAgICAgIGFuaW1hdGlvblNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGxhdW5jaCB7IHByZXNzUHJvZ3Jlc3NBbmltYXRpb24uYW5pbWF0ZVRvKDBmLCBwcmVzc1Byb2dyZXNzQW5pbWF0aW9uU3BlYykgfQogICAgICAgICAgICAgICAgICAgICAgICBsYXVuY2ggeyBwb3NpdGlvbkFuaW1hdGlvbi5hbmltYXRlVG8oc3RhcnRQb3NpdGlvbiwgcG9zaXRpb25BbmltYXRpb25TcGVjKSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG9uRHJhZ0NhbmNlbCA9IHsKICAgICAgICAgICAgICAgICAgICBhbmltYXRpb25TY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBsYXVuY2ggeyBwcmVzc1Byb2dyZXNzQW5pbWF0aW9uLmFuaW1hdGVUbygwZiwgcHJlc3NQcm9ncmVzc0FuaW1hdGlvblNwZWMpIH0KICAgICAgICAgICAgICAgICAgICAgICAgbGF1bmNoIHsgcG9zaXRpb25BbmltYXRpb24uYW5pbWF0ZVRvKHN0YXJ0UG9zaXRpb24sIHBvc2l0aW9uQW5pbWF0aW9uU3BlYykgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKSB7IGNoYW5nZSwgXyAtPgogICAgICAgICAgICAgICAgYW5pbWF0aW9uU2NvcGUubGF1bmNoIHsgcG9zaXRpb25BbmltYXRpb24uc25hcFRvKGNoYW5nZS5wb3NpdGlvbikgfQogICAgICAgICAgICB9CiAgICAgICAgfQp9Cg==
+// Adapted from FolkPatch-miuix; see the repository GPL-3.0 license.
+package san.ci.ui.animation
+
+import android.annotation.SuppressLint
+import android.graphics.RuntimeShader
+import android.os.Build
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.VectorConverter
+import androidx.compose.animation.core.spring
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.BlendMode
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ShaderBrush
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.util.fastCoerceIn
+import san.ci.ui.modifier.inspectDragGestures
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.launch
+
+@SuppressLint("NewApi")
+class InteractiveHighlight(
+    val animationScope: CoroutineScope,
+    val position: (size: Size, offset: Offset) -> Offset = { _, offset -> offset }
+) {
+
+    private val pressProgressAnimationSpec =
+        spring<Float>(dampingRatio = 0.5f, stiffness = 300f)
+    private val positionAnimationSpec =
+        spring<Offset>(dampingRatio = 0.5f, stiffness = 300f)
+
+    private val pressProgressAnimation =
+        Animatable(0f)
+    private val positionAnimation =
+        Animatable(Offset.Zero, typeConverter = Offset.VectorConverter)
+
+    private var startPosition = Offset.Zero
+    val offset: Offset get() = positionAnimation.value - startPosition
+
+    private val shader: RuntimeShader? = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        RuntimeShader(
+            """
+    uniform float2 size;
+    layout(color) uniform half4 color;
+    uniform float radius;
+    uniform float2 position;
+    
+    half4 main(float2 coord) {
+        float dist = distance(coord, position);
+        float intensity = smoothstep(radius, radius * 0.5, dist);
+        return color * intensity;
+    }"""
+        )
+    } else {
+        null
+    }
+
+    val modifier: Modifier =
+        Modifier.drawWithContent {
+            val progress = pressProgressAnimation.value
+            if (progress > 0f) {
+                drawRect(
+                    Color.White.copy(0.06f * progress),
+                    blendMode = BlendMode.Plus
+                )
+                shader?.let { s ->
+                    s.apply {
+                        val pos = position(size, positionAnimation.value)
+                        setFloatUniform("size", size.width, size.height)
+                        setColorUniform("color", Color.White.copy(0.12f * progress).toArgb())
+                        setFloatUniform("radius", size.minDimension * 1.2f)
+                        setFloatUniform(
+                            "position",
+                            pos.x.fastCoerceIn(0f, size.width),
+                            pos.y.fastCoerceIn(0f, size.height)
+                        )
+                    }
+                    drawRect(
+                        ShaderBrush(s),
+                        blendMode = BlendMode.Plus
+                    )
+                }
+            }
+
+            drawContent()
+        }
+
+    val gestureModifier: Modifier =
+        Modifier.pointerInput(animationScope) {
+            inspectDragGestures(
+                onDragStart = { down ->
+                    startPosition = down.position
+                    animationScope.launch {
+                        launch { pressProgressAnimation.animateTo(1f, pressProgressAnimationSpec) }
+                        launch { positionAnimation.snapTo(startPosition) }
+                    }
+                },
+                onDragEnd = {
+                    animationScope.launch {
+                        launch { pressProgressAnimation.animateTo(0f, pressProgressAnimationSpec) }
+                        launch { positionAnimation.animateTo(startPosition, positionAnimationSpec) }
+                    }
+                },
+                onDragCancel = {
+                    animationScope.launch {
+                        launch { pressProgressAnimation.animateTo(0f, pressProgressAnimationSpec) }
+                        launch { positionAnimation.animateTo(startPosition, positionAnimationSpec) }
+                    }
+                }
+            ) { change, _ ->
+                animationScope.launch { positionAnimation.snapTo(change.position) }
+            }
+        }
+}

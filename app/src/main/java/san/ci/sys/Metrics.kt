@@ -1,1 +1,374 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnRGaWx0ZXIKaW1wb3J0IGFuZHJvaWQubmV0LlRyYWZmaWNTdGF0cwppbXBvcnQgYW5kcm9pZC5vcy5CYXR0ZXJ5TWFuYWdlcgppbXBvcnQgYW5kcm9pZC50ZWxlcGhvbnkuVGVsZXBob255TWFuYWdlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKCi8qKiDkuIDmrKHph4fmoLfmi7/liLDnmoTmiYDmnInmlbDlrZfvvIjmi7/kuI3liLDnmoTnlZkgbnVsbO+8jOeVjOmdouS4iuaYvuekuuaIkCDigJTvvIkgKi8KZGF0YSBjbGFzcyBNZXRyaWNzU25hcHNob3QoCiAgICB2YWwgYmF0dGVyeVRlbXBDOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIGNwdVRlbXBDOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIHJhbVBlcmNlbnQ6IEZsb2F0PyA9IG51bGwsCiAgICB2YWwgY3B1VXNhZ2VQZXJjZW50OiBGbG9hdD8gPSBudWxsLAogICAgdmFsIGdwdVBlcmNlbnQ6IEZsb2F0PyA9IG51bGwsCiAgICB2YWwgYmF0dGVyeVBvd2VyVzogRmxvYXQ/ID0gbnVsbCwKICAgIHZhbCBiYXR0ZXJ5Vm9sdGFnZVY6IEZsb2F0PyA9IG51bGwsCiAgICB2YWwgYmF0dGVyeUN1cnJlbnRBOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIGNhcnJpZXI6IFN0cmluZyA9ICIiLAogICAgdmFsIG5ldFJhdGVUZXh0OiBTdHJpbmcgPSAi4oCUIiwKKQoKLyoqIOaLv+WIsOaJi+eahCByb290IOaYr+S7gOS5iOOAgeS7gOS5iOeJiOacrCAqLwpkYXRhIGNsYXNzIFJvb3RJbmZvKAogICAgdmFsIGdyYW50ZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAi5pyq6I635Y+WIiwKICAgIHZhbCB2ZXJzaW9uOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBkZXRhaWw6IFN0cmluZyA9ICJzdSDkuI3lj6/nlKgiLAopCgovKioKICog57O757uf5oyH5qCHICsgcm9vdCDkv6Hmga/jgIIKICoKICog6K+75Y+W562W55Wl77yI5LiA5p2h5LiA5p2h5b6A5LiL6YCA77yM6IO95ou/5Yiw5bCx55So77yJ77yaCiAqICAgMS4g5YWs5byAIEFQSSDigJTigJQg55S16YeP5rip5bqmIC8g55S15Y6LIC8g55S15rWBIC8g5YaF5a2YIC8g572R57uc77yM5LiN6ZyA6KaB5Lu75L2V5p2D6ZmQCiAqICAgMi4g55u05o6l6K+7IC9zeXMg5LiOIC9wcm9jIOKAlOKAlCDlpKfpg6jliIbmnLrlmajkuIrov5nkupvoioLngrnmmK/lj6/or7vnmoQKICogICAzLiBgc3UgLWMgY2F0IDzoioLngrk+YCDigJTigJQg5YmN5Lik5p2h6YO95ou/5LiN5Yiw5pe25omN55SoCiAqCiAqIHJvb3Qg5pivKirlhajlsYDlgYflrprlj6/nlKgqKueahO+8iOiuvue9rumHjOS4jee7meW8gOWFs++8ie+8muWPquWcqOecn+eahOmcgOimgeivu+WPl+mZkOiKgueCueaXtuaJjeWOu+mXruS4gOasoe+8jAogKiDnu5PmnpzkuIDnm7TnvJPlrZjnnYDvvIzkuI3kvJrmr4/kuKTnp5LlvLnkuIDmrKHmjojmnYPmoYbjgIIKICovCm9iamVjdCBNZXRyaWNzIHsKCiAgICAvLyDnrKzkuIDmrKHosIMgc3Ug5Lya5by55o6I5p2D5qGG77yM55So5oi354K5IuWFgeiuuCLlvpfoirHlh6Dnp5Ig4oCU4oCUIOe7meWkn+aXtumXtOOAggogICAgLy8g5LmL5YmNIDEuNSDnp5LlsLHotoXml7bvvIzotoXml7booqvlvZPmiJAi5rKh5pyJIHJvb3QiKirmsLjkuYXnvJPlrZgqKu+8jAogICAgLy8g5LqO5piv55So5oi35piO5piO5o6I5p2D5LqG77yMQXBwIOi/mOaYr+W9k+iHquW3seayoeaciSByb29077yI5paH5Lu2566h55CG6L+eIC9kYXRhIOmDvei/m+S4jeWOu+WwseaYr+i/meS4qu+8ieOAggogICAgcHJpdmF0ZSBjb25zdCB2YWwgU1VfVElNRU9VVF9NUyA9IDYwMDBMCgogICAgLy8g5aSx6LSl55qE57uT5p6c5Y+q6K6w6L+Z5LmI5LmF77yM6L+H5LiA5Lya5YS/5YaN6Zeu5LiA5qyhCiAgICBwcml2YXRlIGNvbnN0IHZhbCBST09UX1JFVFJZX01TID0gMTVfMDAwTAoKICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0gcm9vdCAtLS0tLS0tLS0tLS0tLS0tICovCgogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIHJvb3RDaGVja2VkID0gZmFsc2UKICAgIEBWb2xhdGlsZSBwcml2YXRlIHZhciByb290T2sgPSBmYWxzZQogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIHJvb3RDaGVja2VkQXQgPSAwTAoKICAgIC8qKgogICAgICog5pyJ5rKh5pyJIHJvb3TjgIIKICAgICAqCiAgICAgKiDmiJDlip/ov4fkuIDmrKHlsLHmsLjov5znrpfmiJDlip/vvJsqKuWksei0peWPquiusCAxNSDnp5IqKu+8jOi/h+S6huWGjemXruS4gOasoSDigJTigJQKICAgICAqIOi/meagt+eUqOaIt+WcqOaOiOadg+ahhuS4iueCueWujCLlhYHorrgi77yM5pyA5aSa5Y2B5Yeg56eS5bCx6IO955So5LiK77yMCiAgICAgKiDkuI3nlKjmnYDov5vnqIvph43lvIDjgIIKICAgICAqLwogICAgZnVuIHJvb3RBdmFpbGFibGUoKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHJvb3RPaykgcmV0dXJuIHRydWUKICAgICAgICBpZiAocm9vdENoZWNrZWQgJiYgU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSByb290Q2hlY2tlZEF0IDwgUk9PVF9SRVRSWV9NUykgcmV0dXJuIGZhbHNlCiAgICAgICAgc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgaWYgKHJvb3RPaykgcmV0dXJuIHRydWUKICAgICAgICAgICAgaWYgKHJvb3RDaGVja2VkICYmIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gcm9vdENoZWNrZWRBdCA8IFJPT1RfUkVUUllfTVMpIHJldHVybiBmYWxzZQogICAgICAgICAgICByb290T2sgPSBwcm9iZVJvb3QoKQogICAgICAgICAgICByb290Q2hlY2tlZCA9IHRydWUKICAgICAgICAgICAgcm9vdENoZWNrZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgIHJldHVybiByb290T2sKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlc2V0Um9vdENhY2hlKCkgewogICAgICAgIHJvb3RDaGVja2VkID0gZmFsc2UKICAgICAgICByb290T2sgPSBmYWxzZQogICAgICAgIGNhY2hlZFJvb3QgPSBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJvYmVSb290KCk6IEJvb2xlYW4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIG91dCA9IHN1RXhlYygiaWQiKSA/OiByZXR1cm5AcnVuQ2F0Y2hpbmcgZmFsc2UKICAgICAgICBvdXQuY29udGFpbnMoInVpZD0wIikKICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQoKICAgIC8qKiDot5HkuIDmnaEgc3Ug5ZG95Luk77yM6LaF5pe25bCx5p2A5o6JICovCiAgICBwcml2YXRlIGZ1biBzdUV4ZWMoc2NyaXB0OiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBwID0gUHJvY2Vzc0J1aWxkZXIoInN1IiwgIi1jIiwgc2NyaXB0KS5yZWRpcmVjdEVycm9yU3RyZWFtKHRydWUpLnN0YXJ0KCkKICAgICAgICB2YWwgZG9uZSA9IHAud2FpdEZvcihTVV9USU1FT1VUX01TLCBUaW1lVW5pdC5NSUxMSVNFQ09ORFMpCiAgICAgICAgaWYgKCFkb25lKSB7CiAgICAgICAgICAgIHAuZGVzdHJveSgpCiAgICAgICAgICAgIG51bGwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwLmlucHV0U3RyZWFtLmJ1ZmZlcmVkUmVhZGVyKCkucmVhZFRleHQoKS50cmltKCkKICAgICAgICB9CiAgICB9LmdldE9yTnVsbCgpCgogICAgLyogLS0tLS0tLS0tLS0tLS0tLSByb290IOaYr+WTquS4gOWutiAtLS0tLS0tLS0tLS0tLS0tICovCgogICAgcHJpdmF0ZSB2YWwgUFJPQkUgPSBsaXN0T2YoCiAgICAgICAgImlkIC11IiwKICAgICAgICAiWyAtZCAvZGF0YS9hZGIvYXAgXSAmJiBlY2hvIEhBU19BUCIsCiAgICAgICAgIlsgLXggL2RhdGEvYWRiL2FwZCBdICYmIGVjaG8gSEFTX0FQIiwKICAgICAgICAiWyAtZCAvZGF0YS9hZGIva3N1IF0gJiYgZWNobyBIQVNfS1NVIiwKICAgICAgICAiWyAtZCAvZGF0YS9hZGIvbWFnaXNrIF0gJiYgZWNobyBIQVNfTUFHSVNLIiwKICAgICAgICAibWFnaXNrIC12IDI+L2Rldi9udWxsIHwgaGVhZCAtbiAxIHwgc2VkICdzL14vVl9NQUdJU0s9LyciLAogICAgICAgICJrc3VkIC1WIDI+L2Rldi9udWxsIHwgaGVhZCAtbiAxIHwgc2VkICdzL14vVl9LU1U9LyciLAogICAgICAgICJhcGQgLVYgMj4vZGV2L251bGwgfCBoZWFkIC1uIDEgfCBzZWQgJ3MvXi9WX0FQPS8nIiwKICAgICAgICAiZWNobyBET05FIiwKICAgICkuam9pblRvU3RyaW5nKCI7ICIpCgogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGNhY2hlZFJvb3Q6IFJvb3RJbmZvPyA9IG51bGwKCiAgICAvKiog5ou/5LiA5qyhIHJvb3Qg55qE5a6e546w5ZKM54mI5pys77yM5LmL5ZCO5LiA55u055So57yT5a2Y77yI5Lya6LW3IHByb2Nlc3PvvIzliKvlnKjkuLvnur/nqIvnm7TmjqXosIPvvIkgKi8KICAgIHN1c3BlbmQgZnVuIHJvb3RJbmZvKCk6IFJvb3RJbmZvID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICBjYWNoZWRSb290ID86IGRldGVjdFJvb3QoKS5hbHNvIHsgY2FjaGVkUm9vdCA9IGl0IH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZXRlY3RSb290KCk6IFJvb3RJbmZvIHsKICAgICAgICBpZiAoIXJvb3RBdmFpbGFibGUoKSkgewogICAgICAgICAgICByZXR1cm4gUm9vdEluZm8oZ3JhbnRlZCA9IGZhbHNlLCBuYW1lID0gIuacquiOt+WPliIsIHZlcnNpb24gPSAiIiwgZGV0YWlsID0gInN1IOS4jeWPr+eUqOaIluiiq+aLkue7nSIpCiAgICAgICAgfQogICAgICAgIHZhbCBvdXQgPSBzdUV4ZWMoUFJPQkUpCiAgICAgICAgaWYgKG91dC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgcmV0dXJuIFJvb3RJbmZvKGdyYW50ZWQgPSB0cnVlLCBuYW1lID0gInN1IiwgdmVyc2lvbiA9ICIiLCBkZXRhaWwgPSAic3Ug5Y+v55So77yM5L2G6K6k5LiN5Ye65piv5ZOq5LiA5a62IikKICAgICAgICB9CiAgICAgICAgdmFsIGxpbmVzID0gb3V0LmxpbmVTZXF1ZW5jZSgpLm1hcCB7IGl0LnRyaW0oKSB9LnRvTGlzdCgpCiAgICAgICAgdmFsIHVpZE9rID0gbGluZXMuZmlyc3RPck51bGwoKT8udHJpbSgpID09ICIwIgogICAgICAgIHZhbCBoYXNBcCA9IGxpbmVzLmNvbnRhaW5zKCJIQVNfQVAiKQogICAgICAgIHZhbCBoYXNLc3UgPSBsaW5lcy5jb250YWlucygiSEFTX0tTVSIpCiAgICAgICAgdmFsIGhhc01hZ2lzayA9IGxpbmVzLmNvbnRhaW5zKCJIQVNfTUFHSVNLIikKICAgICAgICB2YWwgdkFwID0gbGluZXMuZmlyc3RPck51bGwgeyBpdC5zdGFydHNXaXRoKCJWX0FQPSIpIH0/LnJlbW92ZVByZWZpeCgiVl9BUD0iKQogICAgICAgIHZhbCB2S3N1ID0gbGluZXMuZmlyc3RPck51bGwgeyBpdC5zdGFydHNXaXRoKCJWX0tTVT0iKSB9Py5yZW1vdmVQcmVmaXgoIlZfS1NVPSIpCiAgICAgICAgdmFsIHZNYWdpc2sgPSBsaW5lcy5maXJzdE9yTnVsbCB7IGl0LnN0YXJ0c1dpdGgoIlZfTUFHSVNLPSIpIH0/LnJlbW92ZVByZWZpeCgiVl9NQUdJU0s9IikKCiAgICAgICAgdmFsIG5hbWUgPSB3aGVuIHsKICAgICAgICAgICAgdkFwICE9IG51bGwgfHwgaGFzQXAgLT4gIkFQYXRjaCIKICAgICAgICAgICAgdktzdSAhPSBudWxsIHx8IGhhc0tzdSAtPiAiS2VybmVsU1UiCiAgICAgICAgICAgIHZNYWdpc2sgIT0gbnVsbCB8fCBoYXNNYWdpc2sgLT4gIk1hZ2lzayIKICAgICAgICAgICAgZWxzZSAtPiAic3UiCiAgICAgICAgfQogICAgICAgIHZhbCB2ZXJzaW9uID0gY2xlYW5WZXJzaW9uKHZBcCA/OiB2S3N1ID86IHZNYWdpc2spCgogICAgICAgIHJldHVybiBSb290SW5mbygKICAgICAgICAgICAgZ3JhbnRlZCA9IHVpZE9rLAogICAgICAgICAgICBuYW1lID0gaWYgKHVpZE9rKSBuYW1lIGVsc2UgInN177yI5pyq5o6I5p2D77yJIiwKICAgICAgICAgICAgdmVyc2lvbiA9IHZlcnNpb24sCiAgICAgICAgICAgIGRldGFpbCA9IGlmICh1aWRPaykgIlVJRCAwIMK3IOW3suaOiOadgyIgZWxzZSAic3Ug5Zyo77yM5L2G5rKh5ou/5YiwIHVpZCAwIiwKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2xlYW5WZXJzaW9uKHJhdzogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgaWYgKHJhdy5pc051bGxPckJsYW5rKCkpIHJldHVybiAiIgogICAgICAgIHZhciBzID0gcmF3LmxpbmVTZXF1ZW5jZSgpLmZpcnN0T3JOdWxsKCkub3JFbXB0eSgpLnRyaW0oKQogICAgICAgIGxpc3RPZigiQVBhdGNoIHZlcnNpb246IiwgIktlcm5lbFNVIHZlcnNpb246IiwgIk1hZ2lzayB2ZXJzaW9uOiIsICJ2ZXJzaW9uOiIpLmZvckVhY2ggeyBwIC0+CiAgICAgICAgICAgIGlmIChzLnN0YXJ0c1dpdGgocCwgaWdub3JlQ2FzZSA9IHRydWUpKSBzID0gcy5zdWJzdHJpbmcocC5sZW5ndGgpLnRyaW0oKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcwogICAgfQoKICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0g6K+76IqC54K5IC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgICAvKioKICAgICAqIOivu+S4gOS4quiKgueCue+8muWFiOebtOaOpeivu++8jCoq5Y+q5pyJIuiKgueCueWtmOWcqOS9huivu+S4jeWHuuadpSLmiY3ljrvpl64gcm9vdCoq44CCCiAgICAgKiDoioLngrnljovmoLnkuI3lrZjlnKjnmoTvvIjlvojlpJrmnLrlnovmsqHmnIkgR1BVIOmCo+WHoOS4qu+8ieebtOaOpei/lOWbniBudWxsIOKAlOKAlAogICAgICog5LiN54S25q+PIDIg56eS5bCx6KaB5Li65a6D55m96LW35LiA5qyhIHN1IOi/m+eoi+OAggogICAgICovCiAgICBwcml2YXRlIGZ1biByZWFkTm9kZShwYXRoOiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgZiA9IEZpbGUocGF0aCkKICAgICAgICB2YWwgZXhpc3RzID0gcnVuQ2F0Y2hpbmcgeyBmLmV4aXN0cygpIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgICAgIGlmICghZXhpc3RzKSByZXR1cm4gbnVsbAoKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGlmIChmLmNhblJlYWQoKSkgewogICAgICAgICAgICAgICAgdmFsIHQgPSBmLnJlYWRUZXh0KCkudHJpbSgpCiAgICAgICAgICAgICAgICBpZiAodC5pc05vdEVtcHR5KCkpIHJldHVybiB0CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1RXhlYygiY2F0ICRwYXRoIik/LnRyaW0oKT8uaWZFbXB0eSB7IG51bGwgfQogICAgfQoKICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0g55S15rGgIC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgICBwcml2YXRlIGZ1biBiYXR0ZXJ5SW50ZW50KGN0eDogQ29udGV4dCk6IEludGVudD8gPQogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgY3R4LnJlZ2lzdGVyUmVjZWl2ZXIobnVsbCwgSW50ZW50RmlsdGVyKEludGVudC5BQ1RJT05fQkFUVEVSWV9DSEFOR0VEKSkKICAgICAgICB9LmdldE9yTnVsbCgpCgogICAgcHJpdmF0ZSBmdW4gYmF0dGVyeVRlbXAoY3R4OiBDb250ZXh0KTogRmxvYXQ/IHsKICAgICAgICB2YWwgdiA9IGJhdHRlcnlJbnRlbnQoY3R4KT8uZ2V0SW50RXh0cmEoQmF0dGVyeU1hbmFnZXIuRVhUUkFfVEVNUEVSQVRVUkUsIEludC5NSU5fVkFMVUUpCiAgICAgICAgICAgID86IEludC5NSU5fVkFMVUUKICAgICAgICByZXR1cm4gaWYgKHYgPT0gSW50Lk1JTl9WQUxVRSkgbnVsbCBlbHNlIHYgLyAxMGYKICAgIH0KCiAgICBwcml2YXRlIGZ1biBiYXR0ZXJ5Vm9sdGFnZShjdHg6IENvbnRleHQpOiBGbG9hdD8gewogICAgICAgIHZhbCB2ID0gYmF0dGVyeUludGVudChjdHgpPy5nZXRJbnRFeHRyYShCYXR0ZXJ5TWFuYWdlci5FWFRSQV9WT0xUQUdFLCBJbnQuTUlOX1ZBTFVFKQogICAgICAgICAgICA/OiBJbnQuTUlOX1ZBTFVFCiAgICAgICAgcmV0dXJuIGlmICh2ID09IEludC5NSU5fVkFMVUUgfHwgdiA8PSAwKSBudWxsIGVsc2UgdiAvIDEwMDBmCiAgICB9CgogICAgLyoqIOeUtea1ge+8jOWuieWfueOAguatoyA9IOWFheeUte+8jOi0nyA9IOaUvueUtSAqLwogICAgcHJpdmF0ZSBmdW4gYmF0dGVyeUN1cnJlbnQoY3R4OiBDb250ZXh0KTogRmxvYXQ/IHsKICAgICAgICB2YWwgYm0gPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGN0eC5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuQkFUVEVSWV9TRVJWSUNFKSBhcz8gQmF0dGVyeU1hbmFnZXIKICAgICAgICB9LmdldE9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHVhID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBibS5nZXRJbnRQcm9wZXJ0eShCYXR0ZXJ5TWFuYWdlci5CQVRURVJZX1BST1BFUlRZX0NVUlJFTlRfTk9XKQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KEludC5NSU5fVkFMVUUpCiAgICAgICAgaWYgKHVhID09IEludC5NSU5fVkFMVUUgfHwgdWEgPT0gMCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gdWEgLyAxXzAwMF8wMDBmCiAgICB9CgogICAgLyogLS0tLS0tLS0tLS0tLS0tLSDmuKnluqYgLS0tLS0tLS0tLS0tLS0tLSAqLwoKICAgIC8qKiDng63ljLrph4zmjJHkuIDkuKrlg48gQ1BVL1NPQyDnmoQgKi8KICAgIHByaXZhdGUgZnVuIGNwdVRlbXAoKTogRmxvYXQ/IHsKICAgICAgICB2YWwgcGlja3MgPSBsaXN0T2YoImNwdSIsICJzb2MiLCAidHNlbnMiLCAiYXAiLCAiYmlnIiwgImxpdHRsZSIsICJjbHVzdGVyIikKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBkaXIgPSBGaWxlKCIvc3lzL2NsYXNzL3RoZXJtYWwiKQogICAgICAgICAgICB2YWwgem9uZXMgPSBkaXIubGlzdEZpbGVzIHsgZiAtPiBmLm5hbWUuc3RhcnRzV2l0aCgidGhlcm1hbF96b25lIikgfQogICAgICAgICAgICAgICAgPzogcmV0dXJuQHJ1bkNhdGNoaW5nCiAgICAgICAgICAgIHZhbCBtYXRjaGVkID0gem9uZXMuZmlyc3RPck51bGwgeyB6IC0+CiAgICAgICAgICAgICAgICB2YWwgdHlwZSA9IHJ1bkNhdGNoaW5nIHsgRmlsZSh6LCAidHlwZSIpLnJlYWRUZXh0KCkudHJpbSgpLmxvd2VyY2FzZSgpIH0KICAgICAgICAgICAgICAgICAgICAuZ2V0T3JEZWZhdWx0KCIiKQogICAgICAgICAgICAgICAgcGlja3MuYW55IHsgdHlwZS5jb250YWlucyhpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCB6b25lID0gbWF0Y2hlZCA/OiB6b25lcy5maXJzdE9yTnVsbCgpID86IHJldHVybkBydW5DYXRjaGluZwogICAgICAgICAgICB2YWwgcmF3ID0gcnVuQ2F0Y2hpbmcgeyBGaWxlKHpvbmUsICJ0ZW1wIikucmVhZFRleHQoKS50cmltKCkgfS5nZXRPck51bGwoKQogICAgICAgICAgICAgICAgPzogcmV0dXJuQHJ1bkNhdGNoaW5nCiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHJhdy50b0Zsb2F0T3JOdWxsKCkgPzogcmV0dXJuQHJ1bkNhdGNoaW5nCiAgICAgICAgICAgIHJldHVybiBub3JtYWxpemVUZW1wKHZhbHVlKQogICAgICAgIH0KCiAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAiL3N5cy9jbGFzcy90aGVybWFsL3RoZXJtYWxfem9uZTAvdGVtcCIsCiAgICAgICAgICAgICIvc3lzL2RldmljZXMvdmlydHVhbC90aGVybWFsL3RoZXJtYWxfem9uZTAvdGVtcCIsCiAgICAgICAgKS5mb3JFYWNoIHsgcCAtPgogICAgICAgICAgICByZWFkTm9kZShwKT8udG9GbG9hdE9yTnVsbCgpPy5sZXQgeyByZXR1cm4gbm9ybWFsaXplVGVtcChpdCkgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIC8qKiDmnInnmoToioLngrnnu5nnmoTmmK/mr6vmkYTmsI/luqbvvIg0NTAwMO+8ie+8jOacieeahOaYr+aRhOawj+W6pu+8iDQ177yJICovCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemVUZW1wKHJhdzogRmxvYXQpOiBGbG9hdCA9CiAgICAgICAgaWYgKHJhdyA+IDEwMDBmKSByYXcgLyAxMDAwZiBlbHNlIGlmIChyYXcgPiAyMDBmKSByYXcgLyAxMGYgZWxzZSByYXcKCiAgICAvKiAtLS0tLS0tLS0tLS0tLS0tIOWGheWtmCAtLS0tLS0tLS0tLS0tLS0tICovCgogICAgcHJpdmF0ZSBmdW4gcmFtKCk6IEZsb2F0PyB7CiAgICAgICAgdmFsIHRleHQgPSByZWFkTm9kZSgiL3Byb2MvbWVtaW5mbyIpID86IHJldHVybiBudWxsCiAgICAgICAgdmFyIHRvdGFsID0gMEwKICAgICAgICB2YXIgYXZhaWxhYmxlID0gLTFMCiAgICAgICAgdGV4dC5saW5lU2VxdWVuY2UoKS5mb3JFYWNoIHsgbGluZSAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGxpbmUuc3RhcnRzV2l0aCgiTWVtVG90YWw6IikgLT4gdG90YWwgPSBsaW5lLmZpbHRlciB7IGl0LmlzRGlnaXQoKSB9LnRvTG9uZ09yTnVsbCgpID86IDBMCiAgICAgICAgICAgICAgICBsaW5lLnN0YXJ0c1dpdGgoIk1lbUF2YWlsYWJsZToiKSAtPgogICAgICAgICAgICAgICAgICAgIGF2YWlsYWJsZSA9IGxpbmUuZmlsdGVyIHsgaXQuaXNEaWdpdCgpIH0udG9Mb25nT3JOdWxsKCkgPzogLTFMCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHRvdGFsIDw9IDBMIHx8IGF2YWlsYWJsZSA8IDBMKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiAoKHRvdGFsIC0gYXZhaWxhYmxlKS50b0Zsb2F0KCkgLyB0b3RhbCAqIDEwMGYpLmNvZXJjZUluKDBmLCAxMDBmKQogICAgfQoKICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0gQ1BVIC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgICBwcml2YXRlIHZhciBsYXN0Q3B1VG90YWwgPSAwTAogICAgcHJpdmF0ZSB2YXIgbGFzdENwdUlkbGUgPSAwTAoKICAgIHByaXZhdGUgZnVuIGNwdVVzYWdlKCk6IEZsb2F0PyB7CiAgICAgICAgdmFsIHRleHQgPSByZWFkTm9kZSgiL3Byb2Mvc3RhdCIpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGxpbmUgPSB0ZXh0LmxpbmVTZXF1ZW5jZSgpLmZpcnN0T3JOdWxsIHsgaXQuc3RhcnRzV2l0aCgiY3B1ICIpIH0gPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgcGFydHMgPSBsaW5lLnRyaW0oKS5zcGxpdCgiICIpLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9LmRyb3AoMSkKICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBpdC50b0xvbmdPck51bGwoKSB9CiAgICAgICAgaWYgKHBhcnRzLnNpemUgPCA1KSByZXR1cm4gbnVsbAoKICAgICAgICB2YWwgaWRsZSA9IHBhcnRzWzNdICsgKHBhcnRzLmdldE9yTnVsbCg0KSA/OiAwTCkKICAgICAgICB2YWwgdG90YWwgPSBwYXJ0cy5zdW0oKQogICAgICAgIHZhbCBwcmV2VG90YWwgPSBsYXN0Q3B1VG90YWwKICAgICAgICB2YWwgcHJldklkbGUgPSBsYXN0Q3B1SWRsZQogICAgICAgIGxhc3RDcHVUb3RhbCA9IHRvdGFsCiAgICAgICAgbGFzdENwdUlkbGUgPSBpZGxlCgogICAgICAgIGlmIChwcmV2VG90YWwgPT0gMEwpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGR0ID0gdG90YWwgLSBwcmV2VG90YWwKICAgICAgICB2YWwgZGkgPSBpZGxlIC0gcHJldklkbGUKICAgICAgICBpZiAoZHQgPD0gMEwpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuICgoZHQgLSBkaSkudG9GbG9hdCgpIC8gZHQgKiAxMDBmKS5jb2VyY2VJbigwZiwgMTAwZikKICAgIH0KCiAgICAvKiAtLS0tLS0tLS0tLS0tLS0tIEdQVSAtLS0tLS0tLS0tLS0tLS0tICovCgogICAgcHJpdmF0ZSBmdW4gZ3B1KCk6IEZsb2F0PyB7CiAgICAgICAgcmVhZE5vZGUoIi9zeXMvY2xhc3Mva2dzbC9rZ3NsLTNkMC9ncHVidXN5Iik/LmxldCB7IHJhdyAtPgogICAgICAgICAgICB2YWwgbnVtcyA9IHJhdy50cmltKCkuc3BsaXQoIiAiKS5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBpdC50b0Zsb2F0T3JOdWxsKCkgfQogICAgICAgICAgICBpZiAobnVtcy5zaXplID49IDIgJiYgbnVtc1sxXSA+IDBmKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gKG51bXNbMF0gLyBudW1zWzFdICogMTAwZikuY29lcmNlSW4oMGYsIDEwMGYpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAiL3N5cy9jbGFzcy9rZ3NsL2tnc2wtM2QwL2dwdV9idXN5X3BlcmNlbnRhZ2UiLAogICAgICAgICAgICAiL3N5cy9rZXJuZWwvZ3B1L2dwdV9idXN5X3BlcmNlbnQiLAogICAgICAgICAgICAiL3N5cy9tb2R1bGUvZ2VkL3BhcmFtZXRlcnMvZ3B1X2xvYWRpbmciLAogICAgICAgICAgICAiL3N5cy9jbGFzcy9kZXZmcmVxL2dwdWZyZXEvbG9hZCIsCiAgICAgICAgKS5mb3JFYWNoIHsgcCAtPgogICAgICAgICAgICB2YWwgcmF3ID0gcmVhZE5vZGUocCkgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgdmFsIHYgPSByYXcuZmlsdGVyIHsgaXQuaXNEaWdpdCgpIHx8IGl0ID09ICcuJyB9LnRvRmxvYXRPck51bGwoKSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICBpZiAodiA+IDBmKSByZXR1cm4gdi5jb2VyY2VJbigwZiwgMTAwZikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICAvKiAtLS0tLS0tLS0tLS0tLS0tIOe9kee7nCAtLS0tLS0tLS0tLS0tLS0tICovCgogICAgcHJpdmF0ZSB2YXIgbGFzdE5ldEJ5dGVzID0gLTFMCiAgICBwcml2YXRlIHZhciBsYXN0TmV0QXQgPSAwTAoKICAgIHByaXZhdGUgZnVuIGNhcnJpZXJOYW1lKGN0eDogQ29udGV4dCk6IFN0cmluZyA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgdG0gPSBjdHguZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LlRFTEVQSE9OWV9TRVJWSUNFKSBhcz8gVGVsZXBob255TWFuYWdlcgogICAgICAgIHRtPy5uZXR3b3JrT3BlcmF0b3JOYW1lPy50cmltKCkub3JFbXB0eSgpCiAgICB9LmdldE9yRGVmYXVsdCgiIikKCiAgICBwcml2YXRlIGZ1biBuZXRSYXRlKCk6IExvbmc/IHsKICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICB2YWwgdG90YWwgPSBUcmFmZmljU3RhdHMuZ2V0VG90YWxSeEJ5dGVzKCkgKyBUcmFmZmljU3RhdHMuZ2V0VG90YWxUeEJ5dGVzKCkKICAgICAgICBpZiAodG90YWwgPD0gMEwpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHByZXYgPSBsYXN0TmV0Qnl0ZXMKICAgICAgICB2YWwgcHJldkF0ID0gbGFzdE5ldEF0CiAgICAgICAgbGFzdE5ldEJ5dGVzID0gdG90YWwKICAgICAgICBsYXN0TmV0QXQgPSBub3cKICAgICAgICBpZiAocHJldiA8IDBMIHx8IG5vdyA8PSBwcmV2QXQpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGJ5dGVzID0gdG90YWwgLSBwcmV2CiAgICAgICAgaWYgKGJ5dGVzIDwgMEwpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGJ5dGVzICogMTAwMEwgLyAobm93IC0gcHJldkF0KQogICAgfQoKICAgIGZ1biBmb3JtYXRTcGVlZChieXRlc1BlclNlYzogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGIgPSBieXRlc1BlclNlYy50b0Zsb2F0KCkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIGIgPCAxMDI0ZiAtPiBiLnRvSW50KCkudG9TdHJpbmcoKSArICJCL3MiCiAgICAgICAgICAgIGIgPCAxMDI0ZiAqIDEwMjRmIC0+IG9uZShiIC8gMTAyNGYpICsgIksvcyIKICAgICAgICAgICAgZWxzZSAtPiBvbmUoYiAvIDEwMjRmIC8gMTAyNGYpICsgIk0vcyIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25lKHY6IEZsb2F0KTogU3RyaW5nID0gKCh2ICogMTBmKS50b0ludCgpIC8gMTBmKS50b1N0cmluZygpCgogICAgLyogLS0tLS0tLS0tLS0tLS0tLSDph4fmoLcgLS0tLS0tLS0tLS0tLS0tLSAqLwoKICAgIHN1c3BlbmQgZnVuIHNhbXBsZShjdHg6IENvbnRleHQpOiBNZXRyaWNzU25hcHNob3QgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIHZhbCB2b2x0YWdlID0gYmF0dGVyeVZvbHRhZ2UoY3R4KQogICAgICAgIHZhbCBjdXJyZW50ID0gYmF0dGVyeUN1cnJlbnQoY3R4KQogICAgICAgIE1ldHJpY3NTbmFwc2hvdCgKICAgICAgICAgICAgYmF0dGVyeVRlbXBDID0gYmF0dGVyeVRlbXAoY3R4KSwKICAgICAgICAgICAgY3B1VGVtcEMgPSBjcHVUZW1wKCksCiAgICAgICAgICAgIHJhbVBlcmNlbnQgPSByYW0oKSwKICAgICAgICAgICAgY3B1VXNhZ2VQZXJjZW50ID0gY3B1VXNhZ2UoKSwKICAgICAgICAgICAgZ3B1UGVyY2VudCA9IGdwdSgpLAogICAgICAgICAgICBiYXR0ZXJ5UG93ZXJXID0gaWYgKHZvbHRhZ2UgIT0gbnVsbCAmJiBjdXJyZW50ICE9IG51bGwpIHZvbHRhZ2UgKiBjdXJyZW50IGVsc2UgbnVsbCwKICAgICAgICAgICAgYmF0dGVyeVZvbHRhZ2VWID0gdm9sdGFnZSwKICAgICAgICAgICAgYmF0dGVyeUN1cnJlbnRBID0gY3VycmVudCwKICAgICAgICAgICAgY2FycmllciA9IGNhcnJpZXJOYW1lKGN0eCksCiAgICAgICAgICAgIG5ldFJhdGVUZXh0ID0gbmV0UmF0ZSgpPy5sZXQgeyBmb3JtYXRTcGVlZChpdCkgfSA/OiAi4oCUIiwKICAgICAgICApCiAgICB9Cn0K
+package san.ci.sys
+
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.net.TrafficStats
+import android.os.BatteryManager
+import android.telephony.TelephonyManager
+import java.io.File
+import java.util.concurrent.TimeUnit
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+/** 一次采样拿到的所有数字（拿不到的留 null，界面上显示成 —） */
+data class MetricsSnapshot(
+    val batteryTempC: Float? = null,
+    val cpuTempC: Float? = null,
+    val ramPercent: Float? = null,
+    val cpuUsagePercent: Float? = null,
+    val gpuPercent: Float? = null,
+    val batteryPowerW: Float? = null,
+    val batteryVoltageV: Float? = null,
+    val batteryCurrentA: Float? = null,
+    val carrier: String = "",
+    val netRateText: String = "—",
+)
+
+/** 拿到手的 root 是什么、什么版本 */
+data class RootInfo(
+    val granted: Boolean = false,
+    val name: String = "未获取",
+    val version: String = "",
+    val detail: String = "su 不可用",
+)
+
+/**
+ * 系统指标 + root 信息。
+ *
+ * 读取策略（一条一条往下退，能拿到就用）：
+ *   1. 公开 API —— 电量温度 / 电压 / 电流 / 内存 / 网络，不需要任何权限
+ *   2. 直接读 /sys 与 /proc —— 大部分机器上这些节点是可读的
+ *   3. `su -c cat <节点>` —— 前两条都拿不到时才用
+ *
+ * root 是**全局假定可用**的（设置里不给开关）：只在真的需要读受限节点时才去问一次，
+ * 结果一直缓存着，不会每两秒弹一次授权框。
+ */
+object Metrics {
+
+    // 第一次调 su 会弹授权框，用户点"允许"得花几秒 —— 给够时间。
+    // 之前 1.5 秒就超时，超时被当成"没有 root"**永久缓存**，
+    // 于是用户明明授权了，App 还是当自己没有 root（文件管理连 /data 都进不去就是这个）。
+    private const val SU_TIMEOUT_MS = 6000L
+
+    // 失败的结果只记这么久，过一会儿再问一次
+    private const val ROOT_RETRY_MS = 15_000L
+
+    /* ---------------- root ---------------- */
+
+    @Volatile private var rootChecked = false
+    @Volatile private var rootOk = false
+    @Volatile private var rootCheckedAt = 0L
+
+    /**
+     * 有没有 root。
+     *
+     * 成功过一次就永远算成功；**失败只记 15 秒**，过了再问一次 ——
+     * 这样用户在授权框上点完"允许"，最多十几秒就能用上，
+     * 不用杀进程重开。
+     */
+    fun rootAvailable(): Boolean {
+        if (rootOk) return true
+        if (rootChecked && System.currentTimeMillis() - rootCheckedAt < ROOT_RETRY_MS) return false
+        synchronized(this) {
+            if (rootOk) return true
+            if (rootChecked && System.currentTimeMillis() - rootCheckedAt < ROOT_RETRY_MS) return false
+            rootOk = probeRoot()
+            rootChecked = true
+            rootCheckedAt = System.currentTimeMillis()
+            return rootOk
+        }
+    }
+
+    fun resetRootCache() {
+        rootChecked = false
+        rootOk = false
+        cachedRoot = null
+    }
+
+    private fun probeRoot(): Boolean = runCatching {
+        val out = suExec("id") ?: return@runCatching false
+        out.contains("uid=0")
+    }.getOrDefault(false)
+
+    /** 跑一条 su 命令，超时就杀掉 */
+    private fun suExec(script: String): String? = runCatching {
+        val p = ProcessBuilder("su", "-c", script).redirectErrorStream(true).start()
+        val done = p.waitFor(SU_TIMEOUT_MS, TimeUnit.MILLISECONDS)
+        if (!done) {
+            p.destroy()
+            null
+        } else {
+            p.inputStream.bufferedReader().readText().trim()
+        }
+    }.getOrNull()
+
+    /* ---------------- root 是哪一家 ---------------- */
+
+    private val PROBE = listOf(
+        "id -u",
+        "[ -d /data/adb/ap ] && echo HAS_AP",
+        "[ -x /data/adb/apd ] && echo HAS_AP",
+        "[ -d /data/adb/ksu ] && echo HAS_KSU",
+        "[ -d /data/adb/magisk ] && echo HAS_MAGISK",
+        "magisk -v 2>/dev/null | head -n 1 | sed 's/^/V_MAGISK=/'",
+        "ksud -V 2>/dev/null | head -n 1 | sed 's/^/V_KSU=/'",
+        "apd -V 2>/dev/null | head -n 1 | sed 's/^/V_AP=/'",
+        "echo DONE",
+    ).joinToString("; ")
+
+    @Volatile private var cachedRoot: RootInfo? = null
+
+    /** 拿一次 root 的实现和版本，之后一直用缓存（会起 process，别在主线程直接调） */
+    suspend fun rootInfo(): RootInfo = withContext(Dispatchers.IO) {
+        cachedRoot ?: detectRoot().also { cachedRoot = it }
+    }
+
+    private fun detectRoot(): RootInfo {
+        if (!rootAvailable()) {
+            return RootInfo(granted = false, name = "未获取", version = "", detail = "su 不可用或被拒绝")
+        }
+        val out = suExec(PROBE)
+        if (out.isNullOrBlank()) {
+            return RootInfo(granted = true, name = "su", version = "", detail = "su 可用，但认不出是哪一家")
+        }
+        val lines = out.lineSequence().map { it.trim() }.toList()
+        val uidOk = lines.firstOrNull()?.trim() == "0"
+        val hasAp = lines.contains("HAS_AP")
+        val hasKsu = lines.contains("HAS_KSU")
+        val hasMagisk = lines.contains("HAS_MAGISK")
+        val vAp = lines.firstOrNull { it.startsWith("V_AP=") }?.removePrefix("V_AP=")
+        val vKsu = lines.firstOrNull { it.startsWith("V_KSU=") }?.removePrefix("V_KSU=")
+        val vMagisk = lines.firstOrNull { it.startsWith("V_MAGISK=") }?.removePrefix("V_MAGISK=")
+
+        val name = when {
+            vAp != null || hasAp -> "APatch"
+            vKsu != null || hasKsu -> "KernelSU"
+            vMagisk != null || hasMagisk -> "Magisk"
+            else -> "su"
+        }
+        val version = cleanVersion(vAp ?: vKsu ?: vMagisk)
+
+        return RootInfo(
+            granted = uidOk,
+            name = if (uidOk) name else "su（未授权）",
+            version = version,
+            detail = if (uidOk) "UID 0 · 已授权" else "su 在，但没拿到 uid 0",
+        )
+    }
+
+    private fun cleanVersion(raw: String?): String {
+        if (raw.isNullOrBlank()) return ""
+        var s = raw.lineSequence().firstOrNull().orEmpty().trim()
+        listOf("APatch version:", "KernelSU version:", "Magisk version:", "version:").forEach { p ->
+            if (s.startsWith(p, ignoreCase = true)) s = s.substring(p.length).trim()
+        }
+        return s
+    }
+
+    /* ---------------- 读节点 ---------------- */
+
+    /**
+     * 读一个节点：先直接读，**只有"节点存在但读不出来"才去问 root**。
+     * 节点压根不存在的（很多机型没有 GPU 那几个）直接返回 null ——
+     * 不然每 2 秒就要为它白起一次 su 进程。
+     */
+    private fun readNode(path: String): String? {
+        val f = File(path)
+        val exists = runCatching { f.exists() }.getOrDefault(false)
+        if (!exists) return null
+
+        runCatching {
+            if (f.canRead()) {
+                val t = f.readText().trim()
+                if (t.isNotEmpty()) return t
+            }
+        }
+        return suExec("cat $path")?.trim()?.ifEmpty { null }
+    }
+
+    /* ---------------- 电池 ---------------- */
+
+    private fun batteryIntent(ctx: Context): Intent? =
+        runCatching {
+            ctx.registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+        }.getOrNull()
+
+    private fun batteryTemp(ctx: Context): Float? {
+        val v = batteryIntent(ctx)?.getIntExtra(BatteryManager.EXTRA_TEMPERATURE, Int.MIN_VALUE)
+            ?: Int.MIN_VALUE
+        return if (v == Int.MIN_VALUE) null else v / 10f
+    }
+
+    private fun batteryVoltage(ctx: Context): Float? {
+        val v = batteryIntent(ctx)?.getIntExtra(BatteryManager.EXTRA_VOLTAGE, Int.MIN_VALUE)
+            ?: Int.MIN_VALUE
+        return if (v == Int.MIN_VALUE || v <= 0) null else v / 1000f
+    }
+
+    /** 电流，安培。正 = 充电，负 = 放电 */
+    private fun batteryCurrent(ctx: Context): Float? {
+        val bm = runCatching {
+            ctx.getSystemService(Context.BATTERY_SERVICE) as? BatteryManager
+        }.getOrNull() ?: return null
+        val ua = runCatching {
+            bm.getIntProperty(BatteryManager.BATTERY_PROPERTY_CURRENT_NOW)
+        }.getOrDefault(Int.MIN_VALUE)
+        if (ua == Int.MIN_VALUE || ua == 0) return null
+        return ua / 1_000_000f
+    }
+
+    /* ---------------- 温度 ---------------- */
+
+    /** 热区里挑一个像 CPU/SOC 的 */
+    private fun cpuTemp(): Float? {
+        val picks = listOf("cpu", "soc", "tsens", "ap", "big", "little", "cluster")
+        runCatching {
+            val dir = File("/sys/class/thermal")
+            val zones = dir.listFiles { f -> f.name.startsWith("thermal_zone") }
+                ?: return@runCatching
+            val matched = zones.firstOrNull { z ->
+                val type = runCatching { File(z, "type").readText().trim().lowercase() }
+                    .getOrDefault("")
+                picks.any { type.contains(it) }
+            }
+            val zone = matched ?: zones.firstOrNull() ?: return@runCatching
+            val raw = runCatching { File(zone, "temp").readText().trim() }.getOrNull()
+                ?: return@runCatching
+            val value = raw.toFloatOrNull() ?: return@runCatching
+            return normalizeTemp(value)
+        }
+
+        listOf(
+            "/sys/class/thermal/thermal_zone0/temp",
+            "/sys/devices/virtual/thermal/thermal_zone0/temp",
+        ).forEach { p ->
+            readNode(p)?.toFloatOrNull()?.let { return normalizeTemp(it) }
+        }
+        return null
+    }
+
+    /** 有的节点给的是毫摄氏度（45000），有的是摄氏度（45） */
+    private fun normalizeTemp(raw: Float): Float =
+        if (raw > 1000f) raw / 1000f else if (raw > 200f) raw / 10f else raw
+
+    /* ---------------- 内存 ---------------- */
+
+    private fun ram(): Float? {
+        val text = readNode("/proc/meminfo") ?: return null
+        var total = 0L
+        var available = -1L
+        text.lineSequence().forEach { line ->
+            when {
+                line.startsWith("MemTotal:") -> total = line.filter { it.isDigit() }.toLongOrNull() ?: 0L
+                line.startsWith("MemAvailable:") ->
+                    available = line.filter { it.isDigit() }.toLongOrNull() ?: -1L
+            }
+        }
+        if (total <= 0L || available < 0L) return null
+        return ((total - available).toFloat() / total * 100f).coerceIn(0f, 100f)
+    }
+
+    /* ---------------- CPU ---------------- */
+
+    private var lastCpuTotal = 0L
+    private var lastCpuIdle = 0L
+
+    private fun cpuUsage(): Float? {
+        val text = readNode("/proc/stat") ?: return null
+        val line = text.lineSequence().firstOrNull { it.startsWith("cpu ") } ?: return null
+        val parts = line.trim().split(" ").filter { it.isNotBlank() }.drop(1)
+            .mapNotNull { it.toLongOrNull() }
+        if (parts.size < 5) return null
+
+        val idle = parts[3] + (parts.getOrNull(4) ?: 0L)
+        val total = parts.sum()
+        val prevTotal = lastCpuTotal
+        val prevIdle = lastCpuIdle
+        lastCpuTotal = total
+        lastCpuIdle = idle
+
+        if (prevTotal == 0L) return null
+        val dt = total - prevTotal
+        val di = idle - prevIdle
+        if (dt <= 0L) return null
+        return ((dt - di).toFloat() / dt * 100f).coerceIn(0f, 100f)
+    }
+
+    /* ---------------- GPU ---------------- */
+
+    private fun gpu(): Float? {
+        readNode("/sys/class/kgsl/kgsl-3d0/gpubusy")?.let { raw ->
+            val nums = raw.trim().split(" ").filter { it.isNotBlank() }
+                .mapNotNull { it.toFloatOrNull() }
+            if (nums.size >= 2 && nums[1] > 0f) {
+                return (nums[0] / nums[1] * 100f).coerceIn(0f, 100f)
+            }
+        }
+        listOf(
+            "/sys/class/kgsl/kgsl-3d0/gpu_busy_percentage",
+            "/sys/kernel/gpu/gpu_busy_percent",
+            "/sys/module/ged/parameters/gpu_loading",
+            "/sys/class/devfreq/gpufreq/load",
+        ).forEach { p ->
+            val raw = readNode(p) ?: return@forEach
+            val v = raw.filter { it.isDigit() || it == '.' }.toFloatOrNull() ?: return@forEach
+            if (v > 0f) return v.coerceIn(0f, 100f)
+        }
+        return null
+    }
+
+    /* ---------------- 网络 ---------------- */
+
+    private var lastNetBytes = -1L
+    private var lastNetAt = 0L
+
+    private fun carrierName(ctx: Context): String = runCatching {
+        val tm = ctx.getSystemService(Context.TELEPHONY_SERVICE) as? TelephonyManager
+        tm?.networkOperatorName?.trim().orEmpty()
+    }.getOrDefault("")
+
+    private fun netRate(): Long? {
+        val now = System.currentTimeMillis()
+        val total = TrafficStats.getTotalRxBytes() + TrafficStats.getTotalTxBytes()
+        if (total <= 0L) return null
+        val prev = lastNetBytes
+        val prevAt = lastNetAt
+        lastNetBytes = total
+        lastNetAt = now
+        if (prev < 0L || now <= prevAt) return null
+        val bytes = total - prev
+        if (bytes < 0L) return null
+        return bytes * 1000L / (now - prevAt)
+    }
+
+    fun formatSpeed(bytesPerSec: Long): String {
+        val b = bytesPerSec.toFloat()
+        return when {
+            b < 1024f -> b.toInt().toString() + "B/s"
+            b < 1024f * 1024f -> one(b / 1024f) + "K/s"
+            else -> one(b / 1024f / 1024f) + "M/s"
+        }
+    }
+
+    private fun one(v: Float): String = ((v * 10f).toInt() / 10f).toString()
+
+    /* ---------------- 采样 ---------------- */
+
+    suspend fun sample(ctx: Context): MetricsSnapshot = withContext(Dispatchers.IO) {
+        val voltage = batteryVoltage(ctx)
+        val current = batteryCurrent(ctx)
+        MetricsSnapshot(
+            batteryTempC = batteryTemp(ctx),
+            cpuTempC = cpuTemp(),
+            ramPercent = ram(),
+            cpuUsagePercent = cpuUsage(),
+            gpuPercent = gpu(),
+            batteryPowerW = if (voltage != null && current != null) voltage * current else null,
+            batteryVoltageV = voltage,
+            batteryCurrentA = current,
+            carrier = carrierName(ctx),
+            netRateText = netRate()?.let { formatSpeed(it) } ?: "—",
+        )
+    }
+}

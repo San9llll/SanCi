@@ -1,1 +1,44 @@
-cGFja2FnZSBzYW4uY2kudGVybQoKLyoqIOeJueauiumUriDihpIg57uI56uv5bqP5YiX44CC5YWJ5qCH6ZSu6KaB55yL56iL5bqP5pyJ5rKh5pyJ5byAIERFQ0NLTeOAgiAqLwpvYmplY3QgVGVybWluYWxLZXlzIHsKCiAgICBjb25zdCB2YWwgRVNDID0gIlx1MDAxYiIKICAgIGNvbnN0IHZhbCBUQUIgPSAiXHQiCiAgICBjb25zdCB2YWwgRU5URVIgPSAiXHIiCiAgICBjb25zdCB2YWwgQkFDS1NQQUNFID0gIlx1MDA3ZiIKCiAgICBmdW4gdXAoYXBwOiBCb29sZWFuKSA9IGlmIChhcHApICJcdTAwMWJPQSIgZWxzZSAiXHUwMDFiW0EiCiAgICBmdW4gZG93bihhcHA6IEJvb2xlYW4pID0gaWYgKGFwcCkgIlx1MDAxYk9CIiBlbHNlICJcdTAwMWJbQiIKICAgIGZ1biByaWdodChhcHA6IEJvb2xlYW4pID0gaWYgKGFwcCkgIlx1MDAxYk9DIiBlbHNlICJcdTAwMWJbQyIKICAgIGZ1biBsZWZ0KGFwcDogQm9vbGVhbikgPSBpZiAoYXBwKSAiXHUwMDFiT0QiIGVsc2UgIlx1MDAxYltEIgoKICAgIGNvbnN0IHZhbCBIT01FID0gIlx1MDAxYltIIgogICAgY29uc3QgdmFsIEVORCA9ICJcdTAwMWJbRiIKICAgIGNvbnN0IHZhbCBQQUdFX1VQID0gIlx1MDAxYls1fiIKICAgIGNvbnN0IHZhbCBQQUdFX0RPV04gPSAiXHUwMDFiWzZ+IgogICAgY29uc3QgdmFsIElOU0VSVCA9ICJcdTAwMWJbMn4iCiAgICBjb25zdCB2YWwgREVMRVRFID0gIlx1MDAxYlszfiIKICAgIGNvbnN0IHZhbCBGMSA9ICJcdTAwMWJPUCIKICAgIGNvbnN0IHZhbCBGMiA9ICJcdTAwMWJPUSIKICAgIGNvbnN0IHZhbCBGMyA9ICJcdTAwMWJPUiIKICAgIGNvbnN0IHZhbCBGNCA9ICJcdTAwMWJPUyIKICAgIGNvbnN0IHZhbCBGNSA9ICJcdTAwMWJbMTV+IgogICAgY29uc3QgdmFsIEY2ID0gIlx1MDAxYlsxN34iCgogICAgLyoqIEN0cmwgKyDkuIDkuKrlrZfmr40g4oaSIOaOp+WItueggSAqLwogICAgZnVuIGN0cmwoY2g6IENoYXIpOiBTdHJpbmcgewogICAgICAgIHZhbCBjID0gY2gudXBwZXJjYXNlQ2hhcigpCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBjIGluICdBJy4uJ1onIC0+ICgoYy5jb2RlIC0gJ0EnLmNvZGUgKyAxKS50b0NoYXIoKSkudG9TdHJpbmcoKQogICAgICAgICAgICBjaCA9PSAnICcgLT4gIlx1MDAwMCIKICAgICAgICAgICAgY2ggPT0gJ1snIC0+ICJcdTAwMWIiCiAgICAgICAgICAgIGNoID09ICdcXCcgLT4gIlx1MDAxYyIKICAgICAgICAgICAgY2ggPT0gJ10nIC0+ICJcdTAwMWQiCiAgICAgICAgICAgIGNoID09ICdeJyAtPiAiXHUwMDFlIgogICAgICAgICAgICBjaCA9PSAnXycgLT4gIlx1MDAxZiIKICAgICAgICAgICAgY2ggPT0gJz8nIC0+ICJcdTAwN2YiCiAgICAgICAgICAgIGVsc2UgLT4gY2gudG9TdHJpbmcoKQogICAgICAgIH0KICAgIH0KfQo=
+package san.ci.term
+
+/** 特殊键 → 终端序列。光标键要看程序有没有开 DECCKM。 */
+object TerminalKeys {
+
+    const val ESC = "\u001b"
+    const val TAB = "\t"
+    const val ENTER = "\r"
+    const val BACKSPACE = "\u007f"
+
+    fun up(app: Boolean) = if (app) "\u001bOA" else "\u001b[A"
+    fun down(app: Boolean) = if (app) "\u001bOB" else "\u001b[B"
+    fun right(app: Boolean) = if (app) "\u001bOC" else "\u001b[C"
+    fun left(app: Boolean) = if (app) "\u001bOD" else "\u001b[D"
+
+    const val HOME = "\u001b[H"
+    const val END = "\u001b[F"
+    const val PAGE_UP = "\u001b[5~"
+    const val PAGE_DOWN = "\u001b[6~"
+    const val INSERT = "\u001b[2~"
+    const val DELETE = "\u001b[3~"
+    const val F1 = "\u001bOP"
+    const val F2 = "\u001bOQ"
+    const val F3 = "\u001bOR"
+    const val F4 = "\u001bOS"
+    const val F5 = "\u001b[15~"
+    const val F6 = "\u001b[17~"
+
+    /** Ctrl + 一个字母 → 控制码 */
+    fun ctrl(ch: Char): String {
+        val c = ch.uppercaseChar()
+        return when {
+            c in 'A'..'Z' -> ((c.code - 'A'.code + 1).toChar()).toString()
+            ch == ' ' -> "\u0000"
+            ch == '[' -> "\u001b"
+            ch == '\\' -> "\u001c"
+            ch == ']' -> "\u001d"
+            ch == '^' -> "\u001e"
+            ch == '_' -> "\u001f"
+            ch == '?' -> "\u007f"
+            else -> ch.toString()
+        }
+    }
+}

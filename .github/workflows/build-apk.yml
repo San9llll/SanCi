@@ -1,1 +1,52 @@
-bmFtZTogQnVpbGQgQVBLCgojIOWPque8liBBUEvvvIzkuI3norDlhoXmoLggLyBSdXN0IOeUqOaIt+aAgemCo+Wll+OAggojCiMg5YWz6ZSu54K577ya5Ye6IHJlbGVhc2Ug5YyF44CCCiMgZGVidWcg5YyF55qEIGFwcGxpY2F0aW9uSWQg5Lya5bimIC5kZWJ1ZyDlkI7nvIDvvIhzYW4uY2kuZGVidWfvvInvvIzot5/ljp/niYjkuI3mmK/lkIzkuIDkuKrljIXlkI3vvJsKIyByZWxlYXNlIOWMheaJjeaYryBzYW4uY2nvvIzog73nm7TmjqXopobnm5blronoo4XliLDml6fniYggTmFrb3VyIOS4iuOAggojIHJlbGVhc2Ug55So55qE5pivIEFuZHJvaWQg6buY6K6k6LCD6K+V562+5ZCN77yIYXBwL2J1aWxkLmdyYWRsZS5rdHMg6YeMIHNpZ25pbmdDb25maWcgPSBkZWJ1Z++8ie+8jAojIOaJgOS7peS4jemcgOimgemineWklumFjSBrZXlzdG9yZeOAggoKb246CiAgcHVzaDoKICAgIGJyYW5jaGVzOiBbIm1haW4iLCAibWFzdGVyIiwgInJlcGxpY2EiXQogICAgcGF0aHM6CiAgICAgIC0gJ2FwcC8qKicKICAgICAgLSAnZ3JhZGxlLyoqJwogICAgICAtICdidWlsZC5ncmFkbGUua3RzJwogICAgICAtICdzZXR0aW5ncy5ncmFkbGUua3RzJwogICAgICAtICcuZ2l0aHViL3dvcmtmbG93cy9idWlsZC1hcGsueW1sJwogIHdvcmtmbG93X2Rpc3BhdGNoOgoKam9iczoKICBhcGs6CiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDQwCiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVja291dAogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjcKCiAgICAgIC0gbmFtZTogU2V0dXAgSmF2YQogICAgICAgIHVzZXM6IGFjdGlvbnMvc2V0dXAtamF2YUB2NQogICAgICAgIHdpdGg6CiAgICAgICAgICBkaXN0cmlidXRpb246IHRlbXVyaW4KICAgICAgICAgIGphdmEtdmVyc2lvbjogMjEKCiAgICAgIC0gbmFtZTogU2V0dXAgR3JhZGxlCiAgICAgICAgdXNlczogZ3JhZGxlL2FjdGlvbnMvc2V0dXAtZ3JhZGxlQHY2CgogICAgICAtIG5hbWU6IFNob3cgdG9vbGNoYWluCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBqYXZhIC12ZXJzaW9uCiAgICAgICAgICBncmFkbGUgLS12ZXJzaW9uIHx8IHRydWUKCiAgICAgIC0gbmFtZTogQnVpbGQgcmVsZWFzZSBBUEsKICAgICAgICBydW46IGdyYWRsZSBjbGVhbiBhc3NlbWJsZVJlbGVhc2UgLS1uby1kYWVtb24gLS1zdGFja3RyYWNlCgogICAgICAtIG5hbWU6IFVwbG9hZCBBUEsKICAgICAgICB1c2VzOiBhY3Rpb25zL3VwbG9hZC1hcnRpZmFjdEB2NwogICAgICAgIHdpdGg6CiAgICAgICAgICBuYW1lOiBuYWtvdXItcmVsZWFzZS1hcGsKICAgICAgICAgIHBhdGg6IGFwcC9idWlsZC9vdXRwdXRzL2Fway9yZWxlYXNlLyouYXBrCiAgICAgICAgICBpZi1uby1maWxlcy1mb3VuZDogZXJyb3IK
+name: Build APK
+
+# 只编 APK，不碰内核 / Rust 用户态那套。
+#
+# 关键点：出 release 包。
+# debug 包的 applicationId 会带 .debug 后缀（san.ci.debug），跟原版不是同一个包名；
+# release 包才是 san.ci，能直接覆盖安装到旧版 Nakour 上。
+# release 用的是 Android 默认调试签名（app/build.gradle.kts 里 signingConfig = debug），
+# 所以不需要额外配 keystore。
+
+on:
+  push:
+    branches: ["main", "master", "replica"]
+    paths:
+      - 'app/**'
+      - 'gradle/**'
+      - 'build.gradle.kts'
+      - 'settings.gradle.kts'
+      - '.github/workflows/build-apk.yml'
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Show toolchain
+        run: |
+          java -version
+          gradle --version || true
+
+      - name: Build release APK
+        run: gradle clean assembleRelease --no-daemon --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: nakour-release-apk
+          path: app/build/outputs/apk/release/*.apk
+          if-no-files-found: error

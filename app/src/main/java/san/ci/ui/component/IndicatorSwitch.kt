@@ -1,1 +1,162 @@
-Ly8gQWRhcHRlZCBmcm9tIEFzdGVyIChMeXJhVm9pZC9Bc3RlciwgR1BMLTMuMCkg4oCU4oCUIOS4jiBNaXVpeCDnmoQgU3dpdGNoIOWHoOS9leS/neaMgeS4gOiHtOOAggpwYWNrYWdlIHNhbi5jaS51aS5jb21wb25lbnQKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGVEcEFzU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuc3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5QYWRkaW5nVmFsdWVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3dTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5vZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLk5vblJlc3RhcnRhYmxlQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJVcGRhdGVkU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IHNhbi5jaS51aS50aGVtZS5QcmVmcwppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLkJhc2ljQ29tcG9uZW50CmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuQmFzaWNDb21wb25lbnRDb2xvcnMKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5iYXNpYy5CYXNpY0NvbXBvbmVudERlZmF1bHRzCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuSWNvbgppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLlN3aXRjaAppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLlN3aXRjaENvbG9ycwppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLlN3aXRjaERlZmF1bHRzCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuaWNvbi5NaXVpeEljb25zCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuaWNvbi5leHRlbmRlZC5DbG9zZQppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmljb24uZXh0ZW5kZWQuT2sKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC50aGVtZS5NaXVpeFRoZW1lCgovKioKICog5byA5YWz5ouH5oyH6YeM6KaB5LiN6KaB5pS+5Liq54q25oCB5Zu+5qCH44CCCiAqCiAqIOWvuem9kCBBc3RlciDnmoQgU3dpdGNoSW5kaWNhdG9y77yM5L2G5a2Y5YKo5o2i5oiQ5oiR5Lus6Ieq5bex55qEIFNoYXJlZFByZWZlcmVuY2Vz77yMCiAqIOi/meagt+WkluingumCo+S4gOihjOaUueWujO+8jOWQjumdouaJgOaciemhtemdouW9k+WcuueUn+aViOOAggogKi8Kb2JqZWN0IFN3aXRjaEluZGljYXRvciB7CiAgICAvKiog5by65Yi25omT5byA77yM5Li76aKY6aG16YeM6YKj5Liq44CM5byA5YWz44CN5YiG5Yy65bey57uP5Yig5LqGICovCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiBnZXQoKSA9IHRydWUKCiAgICBmdW4gdXBkYXRlKHZhbHVlOiBCb29sZWFuKSB7CiAgICAgICAgLy8g5by65Yi25omT5byA77yM5rKh5b6X5pS577yb55WZ552A6L+Z5Liq562+5ZCN5YWN5b6X5Yir5aSE6LCD55So5oql6ZSZCiAgICB9Cn0KCi8vIE1pdWl4IOeahCBTd2l0Y2gg5piv5ou/6L+Z5Yeg5Liq5pWw55S75Ye65p2l55qE77yM6ICM5LiU5LiA5Liq6YO95rKh5pq06Zyy5Ye65p2l77yM5omA5Lul54Wn5oqE5LiA6YGN77yaCi8vIDQ5eDI4IGRwIOeahOi9qOmBk++8jDIwIGRwIOeahOaLh+aMh++8jOWFs+aXtuW3pui1tyA0IGRw44CB5byA5pe2IDI1IGRw77yM5ouH5oyH5Z6C55u05bGF5Lit44CCCnByaXZhdGUgdmFsIFRyYWNrSGVpZ2h0ID0gMjguZHAKcHJpdmF0ZSB2YWwgVGh1bWJTaXplID0gMjAuZHAKcHJpdmF0ZSB2YWwgVGh1bWJPZmYgPSA0LmRwCnByaXZhdGUgdmFsIFRodW1iT24gPSAyNS5kcApwcml2YXRlIHZhbCBJbmRpY2F0b3JTaXplID0gMTIuZHAKCi8qKgogKiDmi4fmjIfluKbnirbmgIHlm77moIfnmoQgTWl1aXggW1N3aXRjaF3jgIIKICoKICogTWl1aXgg55qE5byA5YWz5rKh5pyJ57uZ5ouH5oyH55WZ5o+S5qe977yM5omA5Lul5byA5YWz5pys6Lqr6L+Y5pivIE1pdWl4IOeUu+eahO+8jAogKiDlm77moIfmmK/lj6DlnKjlroPmi4fmjIfkvY3nva7kuIrnmoTkuIDlsYLjgILmlLnov5nph4zkuYvliY3lhYjnnIvmh4LkuIrpnaLpgqPnu4Tlh6DkvZXmlbDlrZfjgIIKICovCkBDb21wb3NhYmxlCmZ1biBJbmRpY2F0b3JTd2l0Y2goCiAgICBjaGVja2VkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoKEJvb2xlYW4pIC0+IFVuaXQpPywKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgY29sb3JzOiBTd2l0Y2hDb2xvcnMgPSBTd2l0Y2hEZWZhdWx0cy5zd2l0Y2hDb2xvcnMoKSwKICAgIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAopIHsKICAgIEJveChtb2RpZmllciA9IG1vZGlmaWVyKSB7CiAgICAgICAgU3dpdGNoKAogICAgICAgICAgICBjaGVja2VkID0gY2hlY2tlZCwKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gb25DaGVja2VkQ2hhbmdlLAogICAgICAgICAgICBjb2xvcnMgPSBjb2xvcnMsCiAgICAgICAgICAgIGVuYWJsZWQgPSBlbmFibGVkLAogICAgICAgICkKICAgICAgICBpZiAoU3dpdGNoSW5kaWNhdG9yLmVuYWJsZWQpIHsKICAgICAgICAgICAgdmFsIHRodW1iTGVmdCBieSBhbmltYXRlRHBBc1N0YXRlKAogICAgICAgICAgICAgICAgdGFyZ2V0VmFsdWUgPSBpZiAoY2hlY2tlZCkgVGh1bWJPbiBlbHNlIFRodW1iT2ZmLAogICAgICAgICAgICAgICAgYW5pbWF0aW9uU3BlYyA9IHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjdmLCBzdGlmZm5lc3MgPSA5ODdmKSwKICAgICAgICAgICAgKQogICAgICAgICAgICAvLyDlm77moIfnlKjlroPmiYDlpITovajpgZPnmoTpopzoibLmnaXnlLvvvIzov5nmoLfkuKTnp43mi4fmjIfkuIrpg73muIXmpZrvvIzkuI3nlKjlho3lhbvnrKzkuoznp43popzoibLjgIIKICAgICAgICAgICAgdmFsIHRpbnQgPSB3aGVuIHsKICAgICAgICAgICAgICAgIGNoZWNrZWQgJiYgZW5hYmxlZCAtPiBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkKICAgICAgICAgICAgICAgIGNoZWNrZWQgLT4gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5kaXNhYmxlZFByaW1hcnkKICAgICAgICAgICAgICAgIGVuYWJsZWQgLT4gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnkKICAgICAgICAgICAgICAgIGVsc2UgLT4gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5kaXNhYmxlZFNlY29uZGFyeQogICAgICAgICAgICB9CiAgICAgICAgICAgIEljb24oCiAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IGlmIChjaGVja2VkKSBNaXVpeEljb25zLk9rIGVsc2UgTWl1aXhJY29ucy5DbG9zZSwKICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLm9mZnNldCgKICAgICAgICAgICAgICAgICAgICAgICAgeCA9IHRodW1iTGVmdCArIChUaHVtYlNpemUgLSBJbmRpY2F0b3JTaXplKSAvIDIsCiAgICAgICAgICAgICAgICAgICAgICAgIHkgPSAoVHJhY2tIZWlnaHQgLSBJbmRpY2F0b3JTaXplKSAvIDIsCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIC5zaXplKEluZGljYXRvclNpemUpLAogICAgICAgICAgICAgICAgdGludCA9IHRpbnQsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCi8qKgogKiDmioogTWl1aXgg55qEIGBTd2l0Y2hQcmVmZXJlbmNlYCDph4znmoTlvIDlhbPmjaLmiJAgW0luZGljYXRvclN3aXRjaF3jgIIKICoKICogTWl1aXgg6YKj6KGM5rKh57uZ5byA5YWz55WZ5o+S5qe977yM5omA5Lul5pW06KGM5oyJIE1pdWl4IOeahOagt+WtkOmHjeeUu+S4gOmBje+8mwogKiDpmaTkuoblvIDlhbPmnKzouqvvvIzov57ooYzlsL7liqjkvZzlkowgYFJvbGUuU3dpdGNoYCDnmoTor7vlsY/mlrnlvI/pg73ov5jmmK8gTWl1aXgg6Ieq5bex55qE5o6S5rOV44CCCiAqLwpAQ29tcG9zYWJsZQpATm9uUmVzdGFydGFibGVDb21wb3NhYmxlCmZ1biBJbmRpY2F0b3JTd2l0Y2hQcmVmZXJlbmNlKAogICAgY2hlY2tlZDogQm9vbGVhbiwKICAgIG9uQ2hlY2tlZENoYW5nZTogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICB0aXRsZTogU3RyaW5nLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICB0aXRsZUNvbG9yOiBCYXNpY0NvbXBvbmVudENvbG9ycyA9IEJhc2ljQ29tcG9uZW50RGVmYXVsdHMudGl0bGVDb2xvcigpLAogICAgc3VtbWFyeTogU3RyaW5nPyA9IG51bGwsCiAgICBzdW1tYXJ5Q29sb3I6IEJhc2ljQ29tcG9uZW50Q29sb3JzID0gQmFzaWNDb21wb25lbnREZWZhdWx0cy5zdW1tYXJ5Q29sb3IoKSwKICAgIHN0YXJ0QWN0aW9uOiBAQ29tcG9zYWJsZSAoKCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIGVuZEFjdGlvbnM6IEBDb21wb3NhYmxlIFJvd1Njb3BlLigpIC0+IFVuaXQgPSB7fSwKICAgIGJvdHRvbUFjdGlvbjogKEBDb21wb3NhYmxlICgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBzd2l0Y2hDb2xvcnM6IFN3aXRjaENvbG9ycyA9IFN3aXRjaERlZmF1bHRzLnN3aXRjaENvbG9ycygpLAogICAgaW5zaWRlTWFyZ2luOiBQYWRkaW5nVmFsdWVzID0gQmFzaWNDb21wb25lbnREZWZhdWx0cy5JbnNpZGVNYXJnaW4sCiAgICBob2xkRG93blN0YXRlOiBCb29sZWFuID0gZmFsc2UsCiAgICBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKKSB7CiAgICB2YWwgY3VycmVudE9uQ2hlY2tlZENoYW5nZSBieSByZW1lbWJlclVwZGF0ZWRTdGF0ZShvbkNoZWNrZWRDaGFuZ2UpCiAgICBCYXNpY0NvbXBvbmVudCgKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgIGluc2lkZU1hcmdpbiA9IGluc2lkZU1hcmdpbiwKICAgICAgICB0aXRsZSA9IHRpdGxlLAogICAgICAgIHRpdGxlQ29sb3IgPSB0aXRsZUNvbG9yLAogICAgICAgIHN1bW1hcnkgPSBzdW1tYXJ5LAogICAgICAgIHN1bW1hcnlDb2xvciA9IHN1bW1hcnlDb2xvciwKICAgICAgICBzdGFydEFjdGlvbiA9IHN0YXJ0QWN0aW9uLAogICAgICAgIGVuZEFjdGlvbnMgPSB7CiAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhlbmQgPSA4LmRwKQogICAgICAgICAgICAgICAgICAgIC5hbGlnbihBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkKICAgICAgICAgICAgICAgICAgICAud2VpZ2h0KDFmLCBmaWxsID0gZmFsc2UpLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGVuZEFjdGlvbnMoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEluZGljYXRvclN3aXRjaCgKICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBjaGVja2VkLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gY3VycmVudE9uQ2hlY2tlZENoYW5nZSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBlbmFibGVkLAogICAgICAgICAgICAgICAgY29sb3JzID0gc3dpdGNoQ29sb3JzLAogICAgICAgICAgICApCiAgICAgICAgfSwKICAgICAgICBib3R0b21BY3Rpb24gPSBib3R0b21BY3Rpb24sCiAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgY3VycmVudE9uQ2hlY2tlZENoYW5nZS50YWtlSWYgeyBlbmFibGVkIH0/Lmludm9rZSghY2hlY2tlZCkKICAgICAgICB9LAogICAgICAgIHJvbGUgPSBSb2xlLlN3aXRjaCwKICAgICAgICBob2xkRG93blN0YXRlID0gaG9sZERvd25TdGF0ZSwKICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICkKfQo=
+// Adapted from Aster (LyraVoid/Aster, GPL-3.0) —— 与 Miuix 的 Switch 几何保持一致。
+package san.ci.ui.component
+
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.NonRestartableComposable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import san.ci.ui.theme.Prefs
+import top.yukonga.miuix.kmp.basic.BasicComponent
+import top.yukonga.miuix.kmp.basic.BasicComponentColors
+import top.yukonga.miuix.kmp.basic.BasicComponentDefaults
+import top.yukonga.miuix.kmp.basic.Icon
+import top.yukonga.miuix.kmp.basic.Switch
+import top.yukonga.miuix.kmp.basic.SwitchColors
+import top.yukonga.miuix.kmp.basic.SwitchDefaults
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import top.yukonga.miuix.kmp.icon.extended.Close
+import top.yukonga.miuix.kmp.icon.extended.Ok
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/**
+ * 开关拇指里要不要放个状态图标。
+ *
+ * 对齐 Aster 的 SwitchIndicator，但存储换成我们自己的 SharedPreferences，
+ * 这样外观那一行改完，后面所有页面当场生效。
+ */
+object SwitchIndicator {
+    /** 强制打开，主题页里那个「开关」分区已经删了 */
+    val enabled: Boolean get() = true
+
+    fun update(value: Boolean) {
+        // 强制打开，没得改；留着这个签名免得别处调用报错
+    }
+}
+
+// Miuix 的 Switch 是拿这几个数画出来的，而且一个都没暴露出来，所以照抄一遍：
+// 49x28 dp 的轨道，20 dp 的拇指，关时左起 4 dp、开时 25 dp，拇指垂直居中。
+private val TrackHeight = 28.dp
+private val ThumbSize = 20.dp
+private val ThumbOff = 4.dp
+private val ThumbOn = 25.dp
+private val IndicatorSize = 12.dp
+
+/**
+ * 拇指带状态图标的 Miuix [Switch]。
+ *
+ * Miuix 的开关没有给拇指留插槽，所以开关本身还是 Miuix 画的，
+ * 图标是叠在它拇指位置上的一层。改这里之前先看懂上面那组几何数字。
+ */
+@Composable
+fun IndicatorSwitch(
+    checked: Boolean,
+    onCheckedChange: ((Boolean) -> Unit)?,
+    modifier: Modifier = Modifier,
+    colors: SwitchColors = SwitchDefaults.switchColors(),
+    enabled: Boolean = true,
+) {
+    Box(modifier = modifier) {
+        Switch(
+            checked = checked,
+            onCheckedChange = onCheckedChange,
+            colors = colors,
+            enabled = enabled,
+        )
+        if (SwitchIndicator.enabled) {
+            val thumbLeft by animateDpAsState(
+                targetValue = if (checked) ThumbOn else ThumbOff,
+                animationSpec = spring(dampingRatio = 0.7f, stiffness = 987f),
+            )
+            // 图标用它所处轨道的颜色来画，这样两种拇指上都清楚，不用再养第二种颜色。
+            val tint = when {
+                checked && enabled -> MiuixTheme.colorScheme.primary
+                checked -> MiuixTheme.colorScheme.disabledPrimary
+                enabled -> MiuixTheme.colorScheme.secondary
+                else -> MiuixTheme.colorScheme.disabledSecondary
+            }
+            Icon(
+                imageVector = if (checked) MiuixIcons.Ok else MiuixIcons.Close,
+                contentDescription = null,
+                modifier = Modifier
+                    .offset(
+                        x = thumbLeft + (ThumbSize - IndicatorSize) / 2,
+                        y = (TrackHeight - IndicatorSize) / 2,
+                    )
+                    .size(IndicatorSize),
+                tint = tint,
+            )
+        }
+    }
+}
+
+/**
+ * 把 Miuix 的 `SwitchPreference` 里的开关换成 [IndicatorSwitch]。
+ *
+ * Miuix 那行没给开关留插槽，所以整行按 Miuix 的样子重画一遍；
+ * 除了开关本身，连行尾动作和 `Role.Switch` 的读屏方式都还是 Miuix 自己的排法。
+ */
+@Composable
+@NonRestartableComposable
+fun IndicatorSwitchPreference(
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    title: String,
+    modifier: Modifier = Modifier,
+    titleColor: BasicComponentColors = BasicComponentDefaults.titleColor(),
+    summary: String? = null,
+    summaryColor: BasicComponentColors = BasicComponentDefaults.summaryColor(),
+    startAction: @Composable (() -> Unit)? = null,
+    endActions: @Composable RowScope.() -> Unit = {},
+    bottomAction: (@Composable () -> Unit)? = null,
+    switchColors: SwitchColors = SwitchDefaults.switchColors(),
+    insideMargin: PaddingValues = BasicComponentDefaults.InsideMargin,
+    holdDownState: Boolean = false,
+    enabled: Boolean = true,
+) {
+    val currentOnCheckedChange by rememberUpdatedState(onCheckedChange)
+    BasicComponent(
+        modifier = modifier,
+        insideMargin = insideMargin,
+        title = title,
+        titleColor = titleColor,
+        summary = summary,
+        summaryColor = summaryColor,
+        startAction = startAction,
+        endActions = {
+            Row(
+                modifier = Modifier
+                    .padding(end = 8.dp)
+                    .align(Alignment.CenterVertically)
+                    .weight(1f, fill = false),
+            ) {
+                endActions()
+            }
+            IndicatorSwitch(
+                checked = checked,
+                onCheckedChange = currentOnCheckedChange,
+                enabled = enabled,
+                colors = switchColors,
+            )
+        },
+        bottomAction = bottomAction,
+        onClick = {
+            currentOnCheckedChange.takeIf { enabled }?.invoke(!checked)
+        },
+        role = Role.Switch,
+        holdDownState = holdDownState,
+        enabled = enabled,
+    )
+}

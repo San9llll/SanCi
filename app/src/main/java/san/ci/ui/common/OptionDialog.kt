@@ -1,1 +1,42 @@
-Ly8gQWRhcHRlZCBmcm9tIEFzdGVyIChMeXJhVm9pZC9Bc3RlciwgR1BMLTMuMCkKcGFja2FnZSBzYW4uY2kudWkuY29tbW9uCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5vdmVybGF5Lk92ZXJsYXlEaWFsb2cKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5wcmVmZXJlbmNlLlJhZGlvQnV0dG9uUHJlZmVyZW5jZQoKLyoqIOS4gOS4qumAiemhue+8mmlk44CB5pi+56S65ZCN44CB6K+05piOICovCmRhdGEgY2xhc3MgT3B0aW9uKHZhbCBpZDogU3RyaW5nLCB2YWwgbGFiZWw6IFN0cmluZywgdmFsIHN1bW1hcnk6IFN0cmluZyA9ICIiKQoKLyoqCiAqIOWNlemAieW8ueeqlyDigJTigJQg5a+56b2QIEFzdGVyIOmHjOeUqCBPdmVybGF5RGlhbG9nIOijhSBSYWRpb0J1dHRvblByZWZlcmVuY2Ug55qE5YGa5rOV44CCCiAqCiAqIOS5i+WJjeiuvue9rumhteaYr+eUqOOAjOeCueS4gOS4i+W+queOr+WIh+aNouOAjeeziuW8hOeahO+8jEFzdGVyIOaYr+ato+e7j+W8ueS4gOS4quWIl+ihqOWHuuadpeiuqeS6uuaMkeOAggogKi8KQENvbXBvc2FibGUKZnVuIE9wdGlvbkRpYWxvZygKICAgIHNob3c6IEJvb2xlYW4sCiAgICB0aXRsZTogU3RyaW5nLAogICAgb3B0aW9uczogTGlzdDxPcHRpb24+LAogICAgY3VycmVudElkOiBTdHJpbmcsCiAgICBvblBpY2s6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCikgewogICAgT3ZlcmxheURpYWxvZygKICAgICAgICBzaG93ID0gc2hvdywKICAgICAgICB0aXRsZSA9IHRpdGxlLAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICApIHsKICAgICAgICBvcHRpb25zLmZvckVhY2ggeyBvcHQgLT4KICAgICAgICAgICAgUmFkaW9CdXR0b25QcmVmZXJlbmNlKAogICAgICAgICAgICAgICAgdGl0bGUgPSBvcHQubGFiZWwsCiAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gb3B0LnN1bW1hcnksCiAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IG9wdC5pZCA9PSBjdXJyZW50SWQsCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgIG9uUGljayhvcHQuaWQpCiAgICAgICAgICAgICAgICAgICAgb25EaXNtaXNzKCkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+// Adapted from Aster (LyraVoid/Aster, GPL-3.0)
+package san.ci.ui.common
+
+import androidx.compose.runtime.Composable
+import top.yukonga.miuix.kmp.overlay.OverlayDialog
+import top.yukonga.miuix.kmp.preference.RadioButtonPreference
+
+/** 一个选项：id、显示名、说明 */
+data class Option(val id: String, val label: String, val summary: String = "")
+
+/**
+ * 单选弹窗 —— 对齐 Aster 里用 OverlayDialog 装 RadioButtonPreference 的做法。
+ *
+ * 之前设置页是用「点一下循环切换」糊弄的，Aster 是正经弹一个列表出来让人挑。
+ */
+@Composable
+fun OptionDialog(
+    show: Boolean,
+    title: String,
+    options: List<Option>,
+    currentId: String,
+    onPick: (String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    OverlayDialog(
+        show = show,
+        title = title,
+        onDismissRequest = onDismiss,
+    ) {
+        options.forEach { opt ->
+            RadioButtonPreference(
+                title = opt.label,
+                summary = opt.summary,
+                selected = opt.id == currentId,
+                onClick = {
+                    onPick(opt.id)
+                    onDismiss()
+                },
+            )
+        }
+    }
+}

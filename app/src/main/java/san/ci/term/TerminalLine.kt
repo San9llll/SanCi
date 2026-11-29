@@ -1,1 +1,83 @@
-cGFja2FnZSBzYW4uY2kudGVybQoKLyoqIOS4gOihjOOAguWtl+espiArIOWJjeaZryArIOiDjOaZryArIOWxnuaAp+WIhuW8gOWtmO+8jOe7mOWItuaXtuaMiSLlkIzmoLflvI/ov57nu63mrrUi5ZCI5bm255S744CCICovCmNsYXNzIFRlcm1pbmFsTGluZSh2YXIgY29sczogSW50KSB7CiAgICB2YXIgdGV4dCA9IENoYXJBcnJheShjb2xzKSB7ICcgJyB9CiAgICB2YXIgZmcgPSBJbnRBcnJheShjb2xzKSB7IFRlcm1pbmFsQ29sb3IuREVGQVVMVF9GRyB9CiAgICB2YXIgYmcgPSBJbnRBcnJheShjb2xzKSB7IFRlcm1pbmFsQ29sb3IuREVGQVVMVF9CRyB9CiAgICB2YXIgZmxhZ3MgPSBCeXRlQXJyYXkoY29scykKICAgIC8qKiDov5nkuIDooYzmmK/kuI3mmK/ooqvoh6rliqjmjaLooYwi5o6l5LiKIueahO+8iOWbnueci+mHjeaOkuacieeUqO+8jOWFiOeVmeedgO+8iSAqLwogICAgdmFyIHdyYXBwZWQgPSBmYWxzZQoKICAgIGZ1biByZXNpemUobmV3Q29sczogSW50KSB7CiAgICAgICAgaWYgKG5ld0NvbHMgPT0gY29scykgcmV0dXJuCiAgICAgICAgdmFsIHQgPSBDaGFyQXJyYXkobmV3Q29scykgeyAnICcgfQogICAgICAgIHZhbCBmID0gSW50QXJyYXkobmV3Q29scykgeyBUZXJtaW5hbENvbG9yLkRFRkFVTFRfRkcgfQogICAgICAgIHZhbCBiID0gSW50QXJyYXkobmV3Q29scykgeyBUZXJtaW5hbENvbG9yLkRFRkFVTFRfQkcgfQogICAgICAgIHZhbCBmbCA9IEJ5dGVBcnJheShuZXdDb2xzKQogICAgICAgIHZhbCBuID0gbWluT2YoY29scywgbmV3Q29scykKICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KHRleHQsIDAsIHQsIDAsIG4pCiAgICAgICAgU3lzdGVtLmFycmF5Y29weShmZywgMCwgZiwgMCwgbikKICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KGJnLCAwLCBiLCAwLCBuKQogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoZmxhZ3MsIDAsIGZsLCAwLCBuKQogICAgICAgIHRleHQgPSB0OyBmZyA9IGY7IGJnID0gYjsgZmxhZ3MgPSBmbAogICAgICAgIGNvbHMgPSBuZXdDb2xzCiAgICB9CgogICAgZnVuIHJlc2V0KGRlZkZnOiBJbnQsIGRlZkJnOiBJbnQpIHsKICAgICAgICBqYXZhLnV0aWwuQXJyYXlzLmZpbGwodGV4dCwgJyAnKQogICAgICAgIGphdmEudXRpbC5BcnJheXMuZmlsbChmZywgZGVmRmcpCiAgICAgICAgamF2YS51dGlsLkFycmF5cy5maWxsKGJnLCBkZWZCZykKICAgICAgICBqYXZhLnV0aWwuQXJyYXlzLmZpbGwoZmxhZ3MsIDApCiAgICAgICAgd3JhcHBlZCA9IGZhbHNlCiAgICB9Cn0KCi8qKiDpopzoibLjgILliY0gMTYg5Liq5piv5qCH5YeG6Imy77yM5ZCO6Z2i5oyJIHh0ZXJtIOeahCAyNTYg6Imy566X44CCICovCm9iamVjdCBUZXJtaW5hbENvbG9yIHsKCiAgICBjb25zdCB2YWwgREVGQVVMVF9GRyA9IDB4RkZFNkU2RTYudG9JbnQoKQogICAgY29uc3QgdmFsIERFRkFVTFRfQkcgPSAweEZGMTAxMDE0LnRvSW50KCkKICAgIGNvbnN0IHZhbCBERUZBVUxUX0NVUlNPUiA9IDB4RkY3RkQxRkYudG9JbnQoKQoKICAgIC8qKiBWUyBDb2RlIOaal+iJsumCo+WllyAxNiDoibLvvIznnIvnnYDoiJLmnI0gKi8KICAgIHZhbCBCQVNFMTYgPSBpbnRBcnJheU9mKAogICAgICAgIDB4RkYwMDAwMDAudG9JbnQoKSwgMHhGRkNEMzEzMS50b0ludCgpLCAweEZGMERCQzc5LnRvSW50KCksIDB4RkZFNUU1MTAudG9JbnQoKSwKICAgICAgICAweEZGMjQ3MkM4LnRvSW50KCksIDB4RkZCQzNGQkMudG9JbnQoKSwgMHhGRjExQThDRC50b0ludCgpLCAweEZGRTVFNUU1LnRvSW50KCksCiAgICAgICAgMHhGRjY2NjY2Ni50b0ludCgpLCAweEZGRjE0QzRDLnRvSW50KCksIDB4RkYyM0QxOEIudG9JbnQoKSwgMHhGRkY1RjU0My50b0ludCgpLAogICAgICAgIDB4RkYzQjhFRUEudG9JbnQoKSwgMHhGRkQ2NzBENi50b0ludCgpLCAweEZGMjlCOERCLnRvSW50KCksIDB4RkZGRkZGRkYudG9JbnQoKSwKICAgICkKCiAgICAvKiogMTYg5Y+35LmL5ZCO55qE6KGo77yaMjE2IOiJsueri+aWuSArIDI0IOeBsOmYtuOAguWJjSAxNiDkuKrnlKjnlKjmiLfpgInnmoTpgqPlpZfphY3oibLjgIIgKi8KICAgIHZhbCBFWFRFTkRFRDogSW50QXJyYXkgPSBJbnRBcnJheSgyNTYpLmFsc28geyB0IC0+CiAgICAgICAgZm9yIChpIGluIDAgdW50aWwgMTYpIHRbaV0gPSBCQVNFMTZbaV0KICAgICAgICB2YXIgaSA9IDE2CiAgICAgICAgZm9yIChyIGluIDAgdW50aWwgNikgZm9yIChnIGluIDAgdW50aWwgNikgZm9yIChiIGluIDAgdW50aWwgNikgewogICAgICAgICAgICB2YWwgcnYgPSBpZiAociA9PSAwKSAwIGVsc2UgNTUgKyByICogNDAKICAgICAgICAgICAgdmFsIGd2ID0gaWYgKGcgPT0gMCkgMCBlbHNlIDU1ICsgZyAqIDQwCiAgICAgICAgICAgIHZhbCBidiA9IGlmIChiID09IDApIDAgZWxzZSA1NSArIGIgKiA0MAogICAgICAgICAgICB0W2krK10gPSAoMHhGRiBzaGwgMjQpIG9yIChydiBzaGwgMTYpIG9yIChndiBzaGwgOCkgb3IgYnYKICAgICAgICB9CiAgICAgICAgZm9yIChrIGluIDAgdW50aWwgMjQpIHsKICAgICAgICAgICAgdmFsIHYgPSA4ICsgayAqIDEwCiAgICAgICAgICAgIHRbaSsrXSA9ICgweEZGIHNobCAyNCkgb3IgKHYgc2hsIDE2KSBvciAodiBzaGwgOCkgb3IgdgogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb2YoaW5kZXg6IEludCk6IEludCA9IEVYVEVOREVEW2luZGV4IGFuZCAweEZGXQoKICAgIGZ1biByZ2IocjogSW50LCBnOiBJbnQsIGI6IEludCk6IEludCA9CiAgICAgICAgKDB4RkYgc2hsIDI0KSBvciAoKHIgYW5kIDB4RkYpIHNobCAxNikgb3IgKChnIGFuZCAweEZGKSBzaGwgOCkgb3IgKGIgYW5kIDB4RkYpCn0KCi8qKiDlsZ7mgKfnmoTkvY3moIforrAgKi8Kb2JqZWN0IEF0dHIgewogICAgY29uc3QgdmFsIEJPTEQgPSAxCiAgICBjb25zdCB2YWwgRElNID0gMgogICAgY29uc3QgdmFsIElUQUxJQyA9IDQKICAgIGNvbnN0IHZhbCBVTkRFUkxJTkUgPSA4CiAgICBjb25zdCB2YWwgQkxJTksgPSAxNgogICAgY29uc3QgdmFsIFJFVkVSU0UgPSAzMgogICAgY29uc3QgdmFsIEhJRERFTiA9IDY0CiAgICBjb25zdCB2YWwgU1RSSUtFID0gMTI4Cn0K
+package san.ci.term
+
+/** 一行。字符 + 前景 + 背景 + 属性分开存，绘制时按"同样式连续段"合并画。 */
+class TerminalLine(var cols: Int) {
+    var text = CharArray(cols) { ' ' }
+    var fg = IntArray(cols) { TerminalColor.DEFAULT_FG }
+    var bg = IntArray(cols) { TerminalColor.DEFAULT_BG }
+    var flags = ByteArray(cols)
+    /** 这一行是不是被自动换行"接上"的（回看重排有用，先留着） */
+    var wrapped = false
+
+    fun resize(newCols: Int) {
+        if (newCols == cols) return
+        val t = CharArray(newCols) { ' ' }
+        val f = IntArray(newCols) { TerminalColor.DEFAULT_FG }
+        val b = IntArray(newCols) { TerminalColor.DEFAULT_BG }
+        val fl = ByteArray(newCols)
+        val n = minOf(cols, newCols)
+        System.arraycopy(text, 0, t, 0, n)
+        System.arraycopy(fg, 0, f, 0, n)
+        System.arraycopy(bg, 0, b, 0, n)
+        System.arraycopy(flags, 0, fl, 0, n)
+        text = t; fg = f; bg = b; flags = fl
+        cols = newCols
+    }
+
+    fun reset(defFg: Int, defBg: Int) {
+        java.util.Arrays.fill(text, ' ')
+        java.util.Arrays.fill(fg, defFg)
+        java.util.Arrays.fill(bg, defBg)
+        java.util.Arrays.fill(flags, 0)
+        wrapped = false
+    }
+}
+
+/** 颜色。前 16 个是标准色，后面按 xterm 的 256 色算。 */
+object TerminalColor {
+
+    const val DEFAULT_FG = 0xFFE6E6E6.toInt()
+    const val DEFAULT_BG = 0xFF101014.toInt()
+    const val DEFAULT_CURSOR = 0xFF7FD1FF.toInt()
+
+    /** VS Code 暗色那套 16 色，看着舒服 */
+    val BASE16 = intArrayOf(
+        0xFF000000.toInt(), 0xFFCD3131.toInt(), 0xFF0DBC79.toInt(), 0xFFE5E510.toInt(),
+        0xFF2472C8.toInt(), 0xFFBC3FBC.toInt(), 0xFF11A8CD.toInt(), 0xFFE5E5E5.toInt(),
+        0xFF666666.toInt(), 0xFFF14C4C.toInt(), 0xFF23D18B.toInt(), 0xFFF5F543.toInt(),
+        0xFF3B8EEA.toInt(), 0xFFD670D6.toInt(), 0xFF29B8DB.toInt(), 0xFFFFFFFF.toInt(),
+    )
+
+    /** 16 号之后的表：216 色立方 + 24 灰阶。前 16 个用用户选的那套配色。 */
+    val EXTENDED: IntArray = IntArray(256).also { t ->
+        for (i in 0 until 16) t[i] = BASE16[i]
+        var i = 16
+        for (r in 0 until 6) for (g in 0 until 6) for (b in 0 until 6) {
+            val rv = if (r == 0) 0 else 55 + r * 40
+            val gv = if (g == 0) 0 else 55 + g * 40
+            val bv = if (b == 0) 0 else 55 + b * 40
+            t[i++] = (0xFF shl 24) or (rv shl 16) or (gv shl 8) or bv
+        }
+        for (k in 0 until 24) {
+            val v = 8 + k * 10
+            t[i++] = (0xFF shl 24) or (v shl 16) or (v shl 8) or v
+        }
+    }
+
+    fun of(index: Int): Int = EXTENDED[index and 0xFF]
+
+    fun rgb(r: Int, g: Int, b: Int): Int =
+        (0xFF shl 24) or ((r and 0xFF) shl 16) or ((g and 0xFF) shl 8) or (b and 0xFF)
+}
+
+/** 属性的位标记 */
+object Attr {
+    const val BOLD = 1
+    const val DIM = 2
+    const val ITALIC = 4
+    const val UNDERLINE = 8
+    const val BLINK = 16
+    const val REVERSE = 32
+    const val HIDDEN = 64
+    const val STRIKE = 128
+}

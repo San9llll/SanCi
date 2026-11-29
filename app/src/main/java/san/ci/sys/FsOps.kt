@@ -1,1 +1,177 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBFbnRyeQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CgovKioKICog5paH5Lu25pON5L2c44CCCiAqCiAqIOaciSByb290IC8gU2hpenVrdSDlsLHotbAgc2hlbGzvvIjog73norAgL2RhdGEg6YKj56eN5Zyw5pa577yJ77yMCiAqIOWPquacieaZrumAmuadg+mZkOWwsemAgOWbniBqYXZhLmlvLkZpbGXvvIjlj6rlnKjoh6rlt7Hog73nnIvnmoTojIPlm7Tph4zliqjvvInjgIIKICog6ZW/5oyJ6I+c5Y2V6YeM55qE5aSN5Yi2IC8g56e75YqoIC8g5Y6L57yp77yM55uu5qCH55uu5b2V6buY6K6k5pivKirlj6bkuIDmoI8qKuW9k+WJjeeahOS9jee9ruOAggogKi8Kb2JqZWN0IEZzT3BzIHsKCiAgICBmdW4gbmFtZShwYXRoOiBTdHJpbmcpOiBTdHJpbmcgPSBwYXRoLnRyaW1FbmQoJy8nKS5zdWJzdHJpbmdBZnRlckxhc3QoJy8nKQoKICAgIGZ1biBwYXJlbnRPZihwYXRoOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCB0ID0gcGF0aC50cmltRW5kKCcvJykKICAgICAgICB2YWwgaSA9IHQubGFzdEluZGV4T2YoJy8nKQogICAgICAgIHJldHVybiBpZiAoaSA8PSAwKSAiLyIgZWxzZSB0LnN1YnN0cmluZygwLCBpKQogICAgfQoKICAgIGZ1biBqb2luKGRpcjogU3RyaW5nLCBuYW1lOiBTdHJpbmcpOiBTdHJpbmcgPQogICAgICAgIGlmIChkaXIuZW5kc1dpdGgoIi8iKSkgZGlyICsgbmFtZSBlbHNlIGRpciArICIvIiArIG5hbWUKCiAgICAvKiog55uu5qCH55uu5b2V6YeM5bey57uP5pyJ5ZCM5ZCN55qE6K+d77yM5Yqg5LiqICgyKSDkuYvnsbvnmoTlkI7nvIAgKi8KICAgIGZ1biB1bmlxdWVUYXJnZXQoZGlyOiBTdHJpbmcsIG5hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFyIHRhcmdldCA9IGpvaW4oZGlyLCBuYW1lKQogICAgICAgIGlmICghRmlsZSh0YXJnZXQpLmV4aXN0cygpKSByZXR1cm4gdGFyZ2V0CiAgICAgICAgdmFsIGRvdCA9IG5hbWUubGFzdEluZGV4T2YoJy4nKQogICAgICAgIHZhbCBiYXNlID0gaWYgKGRvdCA+IDApIG5hbWUuc3Vic3RyaW5nKDAsIGRvdCkgZWxzZSBuYW1lCiAgICAgICAgdmFsIGV4dCA9IGlmIChkb3QgPiAwKSBuYW1lLnN1YnN0cmluZyhkb3QpIGVsc2UgIiIKICAgICAgICB2YXIgaSA9IDIKICAgICAgICB3aGlsZSAoRmlsZSh0YXJnZXQpLmV4aXN0cygpICYmIGkgPCA5OTkpIHsKICAgICAgICAgICAgdGFyZ2V0ID0gam9pbihkaXIsIGJhc2UgKyAiKCIgKyBpICsgIikiICsgZXh0KQogICAgICAgICAgICBpKysKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRhcmdldAogICAgfQoKICAgIHByaXZhdGUgZnVuIHEocDogU3RyaW5nKSA9ICInIiArIHAucmVwbGFjZSgiJyIsICInXFwnJyIpICsgIiciCgogICAgLyoqIOacieadg+mZkOWwseeUqCBzaGVsbCDlubLvvJvov5Tlm54gdHJ1ZSDooajnpLrlkb3ku6Tot5HpgJrkuoYgKi8KICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gc2hlbGwoY3R4OiBDb250ZXh0LCBjbWQ6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIGlmIChQcml2aWxlZ2UubGV2ZWwoY3R4KSA9PSBQcml2TGV2ZWwuTm9ybWFsKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgb3V0ID0gUHJpdmlsZWdlLmV4ZWMoY3R4LCAiKCIgKyBjbWQgKyAiKSA+L2Rldi9udWxsIDI+JjEgJiYgZWNobyBfX09LX18iKQogICAgICAgIHJldHVybiBvdXQ/LmNvbnRhaW5zKCJfX09LX18iKSA9PSB0cnVlCiAgICB9CgogICAgc3VzcGVuZCBmdW4gY29weShjdHg6IENvbnRleHQsIHNyYzogU3RyaW5nLCBkZXN0RGlyOiBTdHJpbmcpOiBCb29sZWFuID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICB2YWwgdGFyZ2V0ID0gdW5pcXVlVGFyZ2V0KGRlc3REaXIsIG5hbWUoc3JjKSkKICAgICAgICBpZiAoc2hlbGwoY3R4LCAiY3AgLXJmICIgKyBxKHNyYykgKyAiICIgKyBxKHRhcmdldCkpKSByZXR1cm5Ad2l0aENvbnRleHQgdHJ1ZQogICAgICAgIGxvY2FsQ29weShGaWxlKHNyYyksIEZpbGUodGFyZ2V0KSkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBtb3ZlKGN0eDogQ29udGV4dCwgc3JjOiBTdHJpbmcsIGRlc3REaXI6IFN0cmluZyk6IEJvb2xlYW4gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIHZhbCB0YXJnZXQgPSB1bmlxdWVUYXJnZXQoZGVzdERpciwgbmFtZShzcmMpKQogICAgICAgIGlmIChzaGVsbChjdHgsICJtdiAtZiAiICsgcShzcmMpICsgIiAiICsgcSh0YXJnZXQpKSkgcmV0dXJuQHdpdGhDb250ZXh0IHRydWUKICAgICAgICBydW5DYXRjaGluZyB7IEZpbGUoc3JjKS5yZW5hbWVUbyhGaWxlKHRhcmdldCkpIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGRlbGV0ZShjdHg6IENvbnRleHQsIHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIGlmIChzaGVsbChjdHgsICJybSAtcmYgIiArIHEocGF0aCkpKSByZXR1cm5Ad2l0aENvbnRleHQgdHJ1ZQogICAgICAgIHJ1bkNhdGNoaW5nIHsgRmlsZShwYXRoKS5kZWxldGVSZWN1cnNpdmVseSgpIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHJlbmFtZShjdHg6IENvbnRleHQsIHBhdGg6IFN0cmluZywgbmV3TmFtZTogU3RyaW5nKTogQm9vbGVhbiA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIHRhcmdldCA9IGpvaW4ocGFyZW50T2YocGF0aCksIG5ld05hbWUpCiAgICAgICAgaWYgKHNoZWxsKGN0eCwgIm12IC1mICIgKyBxKHBhdGgpICsgIiAiICsgcSh0YXJnZXQpKSkgcmV0dXJuQHdpdGhDb250ZXh0IHRydWUKICAgICAgICBydW5DYXRjaGluZyB7IEZpbGUocGF0aCkucmVuYW1lVG8oRmlsZSh0YXJnZXQpKSB9LmdldE9yRGVmYXVsdChmYWxzZSkKICAgIH0KCiAgICAvKioKICAgICAqIOWOi+e8qeaIkOS4gOS4qiAudGFyLmd6IOaUvuWIsCBbZGVzdERpcl3jgIIKICAgICAqIOeUqCB0YXIg5LiN55SoIHppcCDigJTigJQgQW5kcm9pZCDoh6rluKbnmoTmmK8gdG95Ym9477yM6YeM5aS05rKh5pyJIHppcCDlj6rmnIkgdGFy44CCCiAgICAgKi8KICAgIHN1c3BlbmQgZnVuIGFyY2hpdmUoY3R4OiBDb250ZXh0LCBwYXRoczogTGlzdDxTdHJpbmc+LCBkZXN0RGlyOiBTdHJpbmcpOiBCb29sZWFuID0KICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICBpZiAocGF0aHMuaXNFbXB0eSgpKSByZXR1cm5Ad2l0aENvbnRleHQgZmFsc2UKICAgICAgICAgICAgdmFsIHN0YW1wTmFtZSA9IGlmIChwYXRocy5zaXplID09IDEpIHsKICAgICAgICAgICAgICAgIG5hbWUocGF0aHNbMF0pLnN1YnN0cmluZ0JlZm9yZUxhc3QoJy4nKSArICIudGFyLmd6IgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgImFyY2hpdmVfIiArIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpICsgIi50YXIuZ3oiCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGRlc3QgPSB1bmlxdWVUYXJnZXQoZGVzdERpciwgc3RhbXBOYW1lKQoKICAgICAgICAgICAgdmFsIGNtZCA9IGlmIChwYXRocy5zaXplID09IDEpIHsKICAgICAgICAgICAgICAgIHZhbCBwID0gcGF0aHNbMF0KICAgICAgICAgICAgICAgICJ0YXIgLWN6ZiAiICsgcShkZXN0KSArICIgLUMgIiArIHEocGFyZW50T2YocCkpICsgIiAiICsgcShuYW1lKHApKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgInRhciAtY3pmICIgKyBxKGRlc3QpICsgIiAiICsgcGF0aHMuam9pblRvU3RyaW5nKCIgIikgeyBxKGl0KSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHNoZWxsKGN0eCwgY21kKSkgcmV0dXJuQHdpdGhDb250ZXh0IHRydWUKCiAgICAgICAgICAgIC8vIOayoeadg+mZkO+8muaLvyBqYXZhIOiHquW3seaJk+S4qiB6aXDvvIjlkI7nvIDot5/nnYDmjaLvvIkKICAgICAgICAgICAgdmFsIHppcERlc3QgPSBkZXN0LnJlbW92ZVN1ZmZpeCgiLnRhci5neiIpICsgIi56aXAiCiAgICAgICAgICAgIGxvY2FsWmlwKHBhdGhzLCB6aXBEZXN0KQogICAgICAgIH0KCiAgICAvKiog5bGe5oCn56qX5Y+j6KaB55qE6YKj5Yeg6KGMICovCiAgICBzdXNwZW5kIGZ1biBzdGF0KGN0eDogQ29udGV4dCwgcGF0aDogU3RyaW5nKTogTGlzdDxQYWlyPFN0cmluZywgU3RyaW5nPj4gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIHZhbCBvdXQgPSBtdXRhYmxlTGlzdE9mPFBhaXI8U3RyaW5nLCBTdHJpbmc+PigpCiAgICAgICAgb3V0ICs9ICLot6/lvoQiIHRvIHBhdGgKICAgICAgICBvdXQgKz0gIuWQjeensCIgdG8gbmFtZShwYXRoKQoKICAgICAgICB2YWwgZiA9IEZpbGUocGF0aCkKICAgICAgICBpZiAoZi5jYW5SZWFkKCkpIHsKICAgICAgICAgICAgb3V0ICs9ICLnsbvlnosiIHRvIGlmIChmLmlzRGlyZWN0b3J5KSAi55uu5b2VIiBlbHNlIChwYXRoLnN1YnN0cmluZ0FmdGVyTGFzdCgnLicsICIiKS5pZkJsYW5rIHsgIuaWh+S7tiIgfSkKICAgICAgICAgICAgb3V0ICs9ICLkv67mlLnml7bpl7QiIHRvIGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0KCJ5eXl5LU1NLWRkIEhIOm1tIiwgamF2YS51dGlsLkxvY2FsZS5nZXREZWZhdWx0KCkpCiAgICAgICAgICAgICAgICAuZm9ybWF0KGphdmEudXRpbC5EYXRlKGYubGFzdE1vZGlmaWVkKCkpKQogICAgICAgIH0KCiAgICAgICAgLy8g55uu5b2V5aSn5bCP6KaBIGR177yM5paH5Lu255u05o6lIGxlbmd0aAogICAgICAgIHZhbCBzaXplVGV4dCA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgaWYgKFByaXZpbGVnZS5sZXZlbChjdHgpICE9IFByaXZMZXZlbC5Ob3JtYWwpIHsKICAgICAgICAgICAgICAgIFByaXZpbGVnZS5leGVjKGN0eCwgImR1IC1zaCAiICsgcShwYXRoKSArICIgMj4vZGV2L251bGwiKT8udHJpbSgpPy5zdWJzdHJpbmdCZWZvcmUoJ1x0JykKICAgICAgICAgICAgfSBlbHNlIG51bGwKICAgICAgICB9LmdldE9yTnVsbCgpCiAgICAgICAgaWYgKCFzaXplVGV4dC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgb3V0ICs9ICLlpKflsI8iIHRvIHNpemVUZXh0CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgb3V0ICs9ICLlpKflsI8iIHRvIChpZiAoZi5pc0RpcmVjdG9yeSkgIuKAlCIgZWxzZSBmLmxlbmd0aCgpLnRvU3RyaW5nKCkgKyAiIEIiKQogICAgICAgIH0KCiAgICAgICAgdmFsIHBlcm0gPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIFByaXZpbGVnZS5leGVjKGN0eCwgImxzIC1sZCAiICsgcShwYXRoKSArICIgMj4vZGV2L251bGwiKT8udHJpbSgpCiAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgIGlmICghcGVybS5pc051bGxPckJsYW5rKCkpIG91dCArPSAi5p2D6ZmQIiB0byBwZXJtCgogICAgICAgIG91dAogICAgfQoKICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0g5rKh5p2D6ZmQ5pe255qE5pys5Zyw5a6e546wIC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgICBwcml2YXRlIGZ1biBsb2NhbENvcHkoc3JjOiBGaWxlLCBkZXN0OiBGaWxlKTogQm9vbGVhbiA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICBpZiAoc3JjLmlzRGlyZWN0b3J5KSB7CiAgICAgICAgICAgIGlmICghZGVzdC5leGlzdHMoKSkgZGVzdC5ta2RpcnMoKQogICAgICAgICAgICBzcmMubGlzdEZpbGVzKCk/LmZvckVhY2ggeyBjIC0+IGxvY2FsQ29weShjLCBGaWxlKGRlc3QsIGMubmFtZSkpIH0KICAgICAgICAgICAgdHJ1ZQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGRlc3QucGFyZW50RmlsZT8ubWtkaXJzKCkKICAgICAgICAgICAgRmlsZUlucHV0U3RyZWFtKHNyYykudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZGVzdCkudXNlIHsgb3V0cHV0IC0+IGlucHV0LmNvcHlUbyhvdXRwdXQpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB0cnVlCiAgICAgICAgfQogICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpCgogICAgcHJpdmF0ZSBmdW4gbG9jYWxaaXAocGF0aHM6IExpc3Q8U3RyaW5nPiwgZGVzdDogU3RyaW5nKTogQm9vbGVhbiA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICBaaXBPdXRwdXRTdHJlYW0oRmlsZU91dHB1dFN0cmVhbShkZXN0KSkudXNlIHsgem9zIC0+CiAgICAgICAgICAgIHBhdGhzLmZvckVhY2ggeyBwIC0+CiAgICAgICAgICAgICAgICB2YWwgcm9vdCA9IEZpbGUocCkKICAgICAgICAgICAgICAgIHZhbCBiYXNlID0gcGFyZW50T2YocCkKICAgICAgICAgICAgICAgIGZ1biB3YWxrKGY6IEZpbGUpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZW50cnlOYW1lID0gZi5hYnNvbHV0ZVBhdGgucmVtb3ZlUHJlZml4KGJhc2UpLnRyaW1TdGFydCgnLycpCiAgICAgICAgICAgICAgICAgICAgaWYgKGYuaXNEaXJlY3RvcnkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgem9zLnB1dE5leHRFbnRyeShaaXBFbnRyeShlbnRyeU5hbWUgKyAiLyIpKQogICAgICAgICAgICAgICAgICAgICAgICB6b3MuY2xvc2VFbnRyeSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGYubGlzdEZpbGVzKCk/LmZvckVhY2ggeyB3YWxrKGl0KSB9CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgem9zLnB1dE5leHRFbnRyeShaaXBFbnRyeShlbnRyeU5hbWUpKQogICAgICAgICAgICAgICAgICAgICAgICBGaWxlSW5wdXRTdHJlYW0oZikudXNlIHsgaXQuY29weVRvKHpvcykgfQogICAgICAgICAgICAgICAgICAgICAgICB6b3MuY2xvc2VFbnRyeSgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgd2Fsayhyb290KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRydWUKICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQp9Cg==
+package san.ci.sys
+
+import android.content.Context
+import java.io.File
+import java.io.FileInputStream
+import java.io.FileOutputStream
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+/**
+ * 文件操作。
+ *
+ * 有 root / Shizuku 就走 shell（能碰 /data 那种地方），
+ * 只有普通权限就退回 java.io.File（只在自己能看的范围里动）。
+ * 长按菜单里的复制 / 移动 / 压缩，目标目录默认是**另一栏**当前的位置。
+ */
+object FsOps {
+
+    fun name(path: String): String = path.trimEnd('/').substringAfterLast('/')
+
+    fun parentOf(path: String): String {
+        val t = path.trimEnd('/')
+        val i = t.lastIndexOf('/')
+        return if (i <= 0) "/" else t.substring(0, i)
+    }
+
+    fun join(dir: String, name: String): String =
+        if (dir.endsWith("/")) dir + name else dir + "/" + name
+
+    /** 目标目录里已经有同名的话，加个 (2) 之类的后缀 */
+    fun uniqueTarget(dir: String, name: String): String {
+        var target = join(dir, name)
+        if (!File(target).exists()) return target
+        val dot = name.lastIndexOf('.')
+        val base = if (dot > 0) name.substring(0, dot) else name
+        val ext = if (dot > 0) name.substring(dot) else ""
+        var i = 2
+        while (File(target).exists() && i < 999) {
+            target = join(dir, base + "(" + i + ")" + ext)
+            i++
+        }
+        return target
+    }
+
+    private fun q(p: String) = "'" + p.replace("'", "'\\''") + "'"
+
+    /** 有权限就用 shell 干；返回 true 表示命令跑通了 */
+    private suspend fun shell(ctx: Context, cmd: String): Boolean {
+        if (Privilege.level(ctx) == PrivLevel.Normal) return false
+        val out = Privilege.exec(ctx, "(" + cmd + ") >/dev/null 2>&1 && echo __OK__")
+        return out?.contains("__OK__") == true
+    }
+
+    suspend fun copy(ctx: Context, src: String, destDir: String): Boolean = withContext(Dispatchers.IO) {
+        val target = uniqueTarget(destDir, name(src))
+        if (shell(ctx, "cp -rf " + q(src) + " " + q(target))) return@withContext true
+        localCopy(File(src), File(target))
+    }
+
+    suspend fun move(ctx: Context, src: String, destDir: String): Boolean = withContext(Dispatchers.IO) {
+        val target = uniqueTarget(destDir, name(src))
+        if (shell(ctx, "mv -f " + q(src) + " " + q(target))) return@withContext true
+        runCatching { File(src).renameTo(File(target)) }.getOrDefault(false)
+    }
+
+    suspend fun delete(ctx: Context, path: String): Boolean = withContext(Dispatchers.IO) {
+        if (shell(ctx, "rm -rf " + q(path))) return@withContext true
+        runCatching { File(path).deleteRecursively() }.getOrDefault(false)
+    }
+
+    suspend fun rename(ctx: Context, path: String, newName: String): Boolean = withContext(Dispatchers.IO) {
+        val target = join(parentOf(path), newName)
+        if (shell(ctx, "mv -f " + q(path) + " " + q(target))) return@withContext true
+        runCatching { File(path).renameTo(File(target)) }.getOrDefault(false)
+    }
+
+    /**
+     * 压缩成一个 .tar.gz 放到 [destDir]。
+     * 用 tar 不用 zip —— Android 自带的是 toybox，里头没有 zip 只有 tar。
+     */
+    suspend fun archive(ctx: Context, paths: List<String>, destDir: String): Boolean =
+        withContext(Dispatchers.IO) {
+            if (paths.isEmpty()) return@withContext false
+            val stampName = if (paths.size == 1) {
+                name(paths[0]).substringBeforeLast('.') + ".tar.gz"
+            } else {
+                "archive_" + System.currentTimeMillis() + ".tar.gz"
+            }
+            val dest = uniqueTarget(destDir, stampName)
+
+            val cmd = if (paths.size == 1) {
+                val p = paths[0]
+                "tar -czf " + q(dest) + " -C " + q(parentOf(p)) + " " + q(name(p))
+            } else {
+                "tar -czf " + q(dest) + " " + paths.joinToString(" ") { q(it) }
+            }
+            if (shell(ctx, cmd)) return@withContext true
+
+            // 没权限：拿 java 自己打个 zip（后缀跟着换）
+            val zipDest = dest.removeSuffix(".tar.gz") + ".zip"
+            localZip(paths, zipDest)
+        }
+
+    /** 属性窗口要的那几行 */
+    suspend fun stat(ctx: Context, path: String): List<Pair<String, String>> = withContext(Dispatchers.IO) {
+        val out = mutableListOf<Pair<String, String>>()
+        out += "路径" to path
+        out += "名称" to name(path)
+
+        val f = File(path)
+        if (f.canRead()) {
+            out += "类型" to if (f.isDirectory) "目录" else (path.substringAfterLast('.', "").ifBlank { "文件" })
+            out += "修改时间" to java.text.SimpleDateFormat("yyyy-MM-dd HH:mm", java.util.Locale.getDefault())
+                .format(java.util.Date(f.lastModified()))
+        }
+
+        // 目录大小要 du，文件直接 length
+        val sizeText = runCatching {
+            if (Privilege.level(ctx) != PrivLevel.Normal) {
+                Privilege.exec(ctx, "du -sh " + q(path) + " 2>/dev/null")?.trim()?.substringBefore('\t')
+            } else null
+        }.getOrNull()
+        if (!sizeText.isNullOrBlank()) {
+            out += "大小" to sizeText
+        } else {
+            out += "大小" to (if (f.isDirectory) "—" else f.length().toString() + " B")
+        }
+
+        val perm = runCatching {
+            Privilege.exec(ctx, "ls -ld " + q(path) + " 2>/dev/null")?.trim()
+        }.getOrNull()
+        if (!perm.isNullOrBlank()) out += "权限" to perm
+
+        out
+    }
+
+    /* ---------------- 没权限时的本地实现 ---------------- */
+
+    private fun localCopy(src: File, dest: File): Boolean = runCatching {
+        if (src.isDirectory) {
+            if (!dest.exists()) dest.mkdirs()
+            src.listFiles()?.forEach { c -> localCopy(c, File(dest, c.name)) }
+            true
+        } else {
+            dest.parentFile?.mkdirs()
+            FileInputStream(src).use { input ->
+                FileOutputStream(dest).use { output -> input.copyTo(output) }
+            }
+            true
+        }
+    }.getOrDefault(false)
+
+    private fun localZip(paths: List<String>, dest: String): Boolean = runCatching {
+        ZipOutputStream(FileOutputStream(dest)).use { zos ->
+            paths.forEach { p ->
+                val root = File(p)
+                val base = parentOf(p)
+                fun walk(f: File) {
+                    val entryName = f.absolutePath.removePrefix(base).trimStart('/')
+                    if (f.isDirectory) {
+                        zos.putNextEntry(ZipEntry(entryName + "/"))
+                        zos.closeEntry()
+                        f.listFiles()?.forEach { walk(it) }
+                    } else {
+                        zos.putNextEntry(ZipEntry(entryName))
+                        FileInputStream(f).use { it.copyTo(zos) }
+                        zos.closeEntry()
+                    }
+                }
+                walk(root)
+            }
+        }
+        true
+    }.getOrDefault(false)
+}

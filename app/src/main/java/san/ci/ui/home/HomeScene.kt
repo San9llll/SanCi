@@ -1,1 +1,215 @@
-cGFja2FnZSBzYW4uY2kudWkuaG9tZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5JbWFnZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLlNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4SGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmRyYXdXaXRoQ29udGVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5CbGVuZE1vZGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQnJ1c2gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29tcG9zaXRpbmdTdHJhdGVneQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5JbWFnZUJpdG1hcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5Db250ZW50U2NhbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuVGV4dAppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLnRoZW1lLk1pdWl4VGhlbWUKCi8qKiDlnLrmma/lm77mr5TljaHniYfpq5jlh7rnmoTkuIDmiKrvvIznlKjmnaXlgZrop4blt67lrrnplJnvvIjlr7npvZAgQXN0ZXIg55qEIFNjZW5lUGFyYWxsYXhPdmVyc2Nhbu+8iSAqLwpwcml2YXRlIGNvbnN0IHZhbCBTY2VuZVBhcmFsbGF4T3ZlcnNjYW4gPSAxLjEyZgoKLyoqIOa7muWKqOaXtuWjgee6uOebuOWvuemhtemdouenu+WKqOWkmuWwkeWAjSAqLwpwcml2YXRlIGNvbnN0IHZhbCBTY2VuZVBhcmFsbGF4UmF0ZSA9IDAuMjhmCgovKioKICog5Zy65pmv5Li75Y2h77ya5aOB57q4ICsg5bqV6YOo5riQ6ZqQICsg54q25oCB5a2X44CCCiAqCiAqIOe7k+aehOWSjCBBc3RlciDnmoQgU2NlbmVIZXJvIOS4gOagtyDigJTigJQg5aOB57q444CB5oqK54Wn54mH5reh6L+b6Z2i5p2/6Imy55qE56uW5ZCR5riQ5Y+Y44CBCiAqIOmaj+a7muWKqOWKoOa3seeahOmhtumDqOa0l+iJsu+8jOacgOWQjuaJjeaYr+ermeWcqOS4iumdoueahOeKtuaAgeaWh+Wtl+OAggogKi8KQENvbXBvc2FibGUKZnVuIFNjZW5lSGVybygKICAgIHdhbGxwYXBlcjogSW1hZ2VCaXRtYXA/LAogICAgdGl0bGU6IFN0cmluZywKICAgIHN1YnRpdGxlOiBTdHJpbmcsCiAgICBiYWRnZTogU3RyaW5nPywKICAgIHNjcm9sbFN0YXRlOiBTY3JvbGxTdGF0ZSwKICAgIHNoYXBlOiBSb3VuZGVkQ29ybmVyU2hhcGUsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHNjcm9sbHNXaXRoUGFnZTogQm9vbGVhbiA9IHRydWUsCiAgICB0b3BDb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0ID0ge30sCiAgICAvKiog5Y+z5LiL6KeS6YKj5Z2X77yI5pS+6YeN5ZCv5ZyI6L+Z56eN77yJICovCiAgICBib3R0b21FbmRDb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0ID0ge30sCikgewogICAgQm94KAogICAgICAgIE1vZGlmaWVyCiAgICAgICAgICAgIC50aGVuKG1vZGlmaWVyKQogICAgICAgICAgICAuY2xpcChzaGFwZSksCiAgICApIHsKICAgICAgICAvLyBDcm9zc2ZhZGXvvJrmjaLlpKflm77nmoTml7blgJnmt6Hov4fljrvvvIzkuI3mmK/llarkuIDkuIvot7PjgIIKICAgICAgICAvLyDnlKjmiLfopoHnmoQi5LiK5ruR5Yi35paw5pe26KaB5riQ5Y+YIuWwseaYr+Wug+OAggogICAgICAgIGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkNyb3NzZmFkZSgKICAgICAgICAgICAgdGFyZ2V0U3RhdGUgPSB3YWxscGFwZXIsCiAgICAgICAgICAgIGFuaW1hdGlvblNwZWMgPSBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnR3ZWVuKDQyMCksCiAgICAgICAgICAgIGxhYmVsID0gImhlcm9fd2FsbCIsCiAgICAgICAgKSB7IGJtcCAtPgogICAgICAgIGlmIChibXAgIT0gbnVsbCkgewogICAgICAgICAgICBJbWFnZSgKICAgICAgICAgICAgICAgIGJpdG1hcCA9IGJtcCwKICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsCiAgICAgICAgICAgICAgICBjb250ZW50U2NhbGUgPSBDb250ZW50U2NhbGUuQ3JvcCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAuZmlsbE1heEhlaWdodChTY2VuZVBhcmFsbGF4T3ZlcnNjYW4pCiAgICAgICAgICAgICAgICAgICAgLmdyYXBoaWNzTGF5ZXIgewogICAgICAgICAgICAgICAgICAgICAgICB0cmFuc2xhdGlvblkgPSAoaWYgKHNjcm9sbHNXaXRoUGFnZSkgc2Nyb2xsU3RhdGUudmFsdWUgKiBTY2VuZVBhcmFsbGF4UmF0ZSBlbHNlIDBmKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmNvZXJjZUF0TW9zdChzaXplLmhlaWdodCAqIFNjZW5lUGFyYWxsYXhSYXRlIC8gU2NlbmVQYXJhbGxheE92ZXJzY2FuKQogICAgICAgICAgICAgICAgICAgICAgICAvLyDnprvlsY/lkIjmiJDvvIzkuIvpnaLpgqPkuKogYWxwaGEg6YGu572p5omN55Sf5pWICiAgICAgICAgICAgICAgICAgICAgICAgIGNvbXBvc2l0aW5nU3RyYXRlZ3kgPSBDb21wb3NpdGluZ1N0cmF0ZWd5Lk9mZnNjcmVlbgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAvLyDlupXpg6gqKuebtOaOpea3oeWHuuaIkOmAj+aYjioq77yM6Zyy5Ye65LiL5bGC55S76Z2iIOKAlOKAlCDkuI3mmK/nm5bkuIDlsYLngbDoibIKICAgICAgICAgICAgICAgICAgICAuZHJhd1dpdGhDb250ZW50IHsKICAgICAgICAgICAgICAgICAgICAgICAgZHJhd0NvbnRlbnQoKQogICAgICAgICAgICAgICAgICAgICAgICBkcmF3UmVjdCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJydXNoID0gQnJ1c2gudmVydGljYWxHcmFkaWVudCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwZiB0byBDb2xvci5CbGFjaywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwLjYyZiB0byBDb2xvci5CbGFjaywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAxZiB0byBDb2xvci5UcmFuc3BhcmVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBibGVuZE1vZGUgPSBCbGVuZE1vZGUuRHN0SW4sCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICApCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQm94KAogICAgICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKAogICAgICAgICAgICAgICAgICAgICAgICBCcnVzaC5saW5lYXJHcmFkaWVudCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnlDb250YWluZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnlDb250YWluZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgfQoKCiAgICAgICAgLy8g5Y2h54mH5b6A5LiK5ruR55qE5pe25YCZ5Lya6Zyy5Ye66KKr5YiH5byA55qE54Wn54mH6L6577yM5omA5Lul5oyJ5rua5Yqo5q+U5L6L57uZ5a6D6Ieq5bex55qE6aG26YOo5rSX5LiA5bGC6Z2i5p2/6Imy77yMCiAgICAgICAgLy8g6K6p5a6D5YyW5byA6ICM5LiN5piv6KKr5YiH5pat44CC6Z2Z5q2i5pe26L+Z5bGC5YWo5piv6YCP5piO55qE44CCCiAgICAgICAgQm94KAogICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgICAgIC5ncmFwaGljc0xheWVyIHsKICAgICAgICAgICAgICAgICAgICBhbHBoYSA9IGlmIChzY3JvbGxzV2l0aFBhZ2UpIHsKICAgICAgICAgICAgICAgICAgICAgICAgKHNjcm9sbFN0YXRlLnZhbHVlIC8gc2l6ZS5oZWlnaHQpLmNvZXJjZUluKDBmLCAxZikgKiAwLjk1ZgogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIDBmCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoCiAgICAgICAgICAgICAgICAgICAgQnJ1c2gudmVydGljYWxHcmFkaWVudCgKICAgICAgICAgICAgICAgICAgICAgICAgMGYgdG8gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLAogICAgICAgICAgICAgICAgICAgICAgICAwLjQyZiB0byBDb2xvci5UcmFuc3BhcmVudCwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApCiAgICAgICAgKQoKICAgICAgICAvLyDnq5nlnKjnhafniYfkuIrnmoTpobbpg6jlhoXlrrnvvIjlnLrmma/ml7bpkp/vvIkKICAgICAgICBCb3goCiAgICAgICAgICAgIE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuYWxpZ24oQWxpZ25tZW50LlRvcFN0YXJ0KQogICAgICAgICAgICAgICAgLnBhZGRpbmcoc3RhcnQgPSAyMC5kcCwgdG9wID0gMTguZHApLAogICAgICAgICkgewogICAgICAgICAgICB0b3BDb250ZW50KCkKCiAgICAgICAgLy8g5Y+z5LiL6KeS77ya5Y+g5Zyo5aSn5Zu+5LiK77yI56m655qE5pe25YCZ5LiN5Y2g5Zyw5pa577yJCiAgICAgICAgQm94KAogICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgLmFsaWduKEFsaWdubWVudC5Cb3R0b21FbmQpCiAgICAgICAgICAgICAgICAucGFkZGluZyhlbmQgPSAxOC5kcCwgYm90dG9tID0gMjIuZHApLAogICAgICAgICkgeyBib3R0b21FbmRDb250ZW50KCkgfQogICAgICAgIH0KCiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgLmFsaWduKEFsaWdubWVudC5Cb3R0b21TdGFydCkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gMjAuZHAsIGVuZCA9IDIwLmRwLCBib3R0b20gPSAxOC5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKSwKICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIHRleHQgPSB0aXRsZSwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWl1aXhUaGVtZS50ZXh0U3R5bGVzLnRpdGxlMywKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMjQuc3AsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZCwKICAgICAgICAgICAgKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9IHN1YnRpdGxlLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNaXVpeFRoZW1lLnRleHRTdHlsZXMuZm9vdG5vdGUxLAogICAgICAgICAgICAgICAgY29sb3IgPSBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnRTdW1tYXJ5LAogICAgICAgICAgICApCiAgICAgICAgICAgIGlmIChiYWRnZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDIuZHApKQogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gYmFkZ2UsCiAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1pdWl4VGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKLyoqCiAqIOmXruWAme+8muS4iumdouS4gOihjOWwj+eahO+8iOmXruWAmeivrSDCtyDnjq/looPvvInvvIzkuIvpnaLkuIDooYzlpKfnmoTvvIjku4rlpKnnmoTlj6XlrZDvvInjgIIKICog5a+56b2QIEFzdGVyIOeahCBTY2VuZUdyZWV0aW5n77yIZm9vdG5vdGUxICsgOGRwICsgdGl0bGUzICsgMThkcO+8ieOAggogKi8KQENvbXBvc2FibGUKZnVuIFNjZW5lR3JlZXRpbmcoCiAgICBncmVldGluZ0xpbmU6IFN0cmluZywKICAgIHF1b3RlOiBTdHJpbmcsCiAgICAvKiog5pel6K+t5LiL6Z2i6YKj6KGM5Lit5paH5bCP5a2X77yM5L2O6YCP5piO5bqmICovCiAgICB0cmFuc2xhdGlvbjogU3RyaW5nID0gIiIsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKKSB7CiAgICBDb2x1bW4obW9kaWZpZXIpIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gZ3JlZXRpbmdMaW5lLAogICAgICAgICAgICBzdHlsZSA9IE1pdWl4VGhlbWUudGV4dFN0eWxlcy5mb290bm90ZTEsCiAgICAgICAgICAgIGNvbG9yID0gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50U3VtbWFyeSwKICAgICAgICApCiAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gcXVvdGUsCiAgICAgICAgICAgIHN0eWxlID0gTWl1aXhUaGVtZS50ZXh0U3R5bGVzLnRpdGxlMywKICAgICAgICApCiAgICAgICAgaWYgKHRyYW5zbGF0aW9uLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDUuZHApKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9IHRyYW5zbGF0aW9uLAogICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi5zcCwKICAgICAgICAgICAgICAgIC8vIOS9jumAj+aYjuW6pueahOWwj+Wtl++8jOmdoOW3puWvuem9kAogICAgICAgICAgICAgICAgY29sb3IgPSBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnRTdW1tYXJ5LmNvcHkoYWxwaGEgPSAwLjU1ZiksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgxOC5kcCkpCiAgICB9Cn0K
+package san.ci.ui.home
+
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.ScrollState
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.BlendMode
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.CompositingStrategy
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import top.yukonga.miuix.kmp.basic.Text
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/** 场景图比卡片高出的一截，用来做视差容错（对齐 Aster 的 SceneParallaxOverscan） */
+private const val SceneParallaxOverscan = 1.12f
+
+/** 滚动时壁纸相对页面移动多少倍 */
+private const val SceneParallaxRate = 0.28f
+
+/**
+ * 场景主卡：壁纸 + 底部渐隐 + 状态字。
+ *
+ * 结构和 Aster 的 SceneHero 一样 —— 壁纸、把照片淡进面板色的竖向渐变、
+ * 随滚动加深的顶部洗色，最后才是站在上面的状态文字。
+ */
+@Composable
+fun SceneHero(
+    wallpaper: ImageBitmap?,
+    title: String,
+    subtitle: String,
+    badge: String?,
+    scrollState: ScrollState,
+    shape: RoundedCornerShape,
+    modifier: Modifier = Modifier,
+    scrollsWithPage: Boolean = true,
+    topContent: @Composable () -> Unit = {},
+    /** 右下角那块（放重启圈这种） */
+    bottomEndContent: @Composable () -> Unit = {},
+) {
+    Box(
+        Modifier
+            .then(modifier)
+            .clip(shape),
+    ) {
+        // Crossfade：换大图的时候淡过去，不是啪一下跳。
+        // 用户要的"上滑刷新时要渐变"就是它。
+        androidx.compose.animation.Crossfade(
+            targetState = wallpaper,
+            animationSpec = androidx.compose.animation.core.tween(420),
+            label = "hero_wall",
+        ) { bmp ->
+        if (bmp != null) {
+            Image(
+                bitmap = bmp,
+                contentDescription = null,
+                contentScale = ContentScale.Crop,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .fillMaxHeight(SceneParallaxOverscan)
+                    .graphicsLayer {
+                        translationY = (if (scrollsWithPage) scrollState.value * SceneParallaxRate else 0f)
+                            .coerceAtMost(size.height * SceneParallaxRate / SceneParallaxOverscan)
+                        // 离屏合成，下面那个 alpha 遮罩才生效
+                        compositingStrategy = CompositingStrategy.Offscreen
+                    }
+                    // 底部**直接淡出成透明**，露出下层画面 —— 不是盖一层灰色
+                    .drawWithContent {
+                        drawContent()
+                        drawRect(
+                            brush = Brush.verticalGradient(
+                                0f to Color.Black,
+                                0.62f to Color.Black,
+                                1f to Color.Transparent,
+                            ),
+                            blendMode = BlendMode.DstIn,
+                        )
+                    },
+            )
+        } else {
+            Box(
+                Modifier
+                    .fillMaxSize()
+                    .background(
+                        Brush.linearGradient(
+                            listOf(
+                                MiuixTheme.colorScheme.primaryContainer,
+                                MiuixTheme.colorScheme.secondaryContainer,
+                            )
+                        )
+                    )
+            )
+        }
+        }
+
+
+        // 卡片往上滑的时候会露出被切开的照片边，所以按滚动比例给它自己的顶部洗一层面板色，
+        // 让它化开而不是被切断。静止时这层全是透明的。
+        Box(
+            Modifier
+                .fillMaxSize()
+                .graphicsLayer {
+                    alpha = if (scrollsWithPage) {
+                        (scrollState.value / size.height).coerceIn(0f, 1f) * 0.95f
+                    } else {
+                        0f
+                    }
+                }
+                .background(
+                    Brush.verticalGradient(
+                        0f to MiuixTheme.colorScheme.surface,
+                        0.42f to Color.Transparent,
+                    )
+                )
+        )
+
+        // 站在照片上的顶部内容（场景时钟）
+        Box(
+            Modifier
+                .align(Alignment.TopStart)
+                .padding(start = 20.dp, top = 18.dp),
+        ) {
+            topContent()
+
+        // 右下角：叠在大图上（空的时候不占地方）
+        Box(
+            Modifier
+                .align(Alignment.BottomEnd)
+                .padding(end = 18.dp, bottom = 22.dp),
+        ) { bottomEndContent() }
+        }
+
+        Column(
+            Modifier
+                .align(Alignment.BottomStart)
+                .padding(start = 20.dp, end = 20.dp, bottom = 18.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp),
+        ) {
+            Text(
+                text = title,
+                style = MiuixTheme.textStyles.title3,
+                fontSize = 24.sp,
+                fontWeight = FontWeight.SemiBold,
+            )
+            Text(
+                text = subtitle,
+                style = MiuixTheme.textStyles.footnote1,
+                color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
+            )
+            if (badge != null) {
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    text = badge,
+                    fontSize = 13.sp,
+                    color = MiuixTheme.colorScheme.primary,
+                )
+            }
+        }
+    }
+}
+
+/**
+ * 问候：上面一行小的（问候语 · 环境），下面一行大的（今天的句子）。
+ * 对齐 Aster 的 SceneGreeting（footnote1 + 8dp + title3 + 18dp）。
+ */
+@Composable
+fun SceneGreeting(
+    greetingLine: String,
+    quote: String,
+    /** 日语下面那行中文小字，低透明度 */
+    translation: String = "",
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier) {
+        Text(
+            text = greetingLine,
+            style = MiuixTheme.textStyles.footnote1,
+            color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
+        )
+        Spacer(Modifier.height(8.dp))
+        Text(
+            text = quote,
+            style = MiuixTheme.textStyles.title3,
+        )
+        if (translation.isNotBlank()) {
+            Spacer(Modifier.height(5.dp))
+            Text(
+                text = translation,
+                fontSize = 12.sp,
+                // 低透明度的小字，靠左对齐
+                color = MiuixTheme.colorScheme.onSurfaceVariantSummary.copy(alpha = 0.55f),
+            )
+        }
+        Spacer(Modifier.height(18.dp))
+    }
+}

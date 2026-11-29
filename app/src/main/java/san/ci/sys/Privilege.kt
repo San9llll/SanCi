@@ -1,1 +1,254 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCByaWtrYS5zaGl6dWt1LlNoaXp1a3UKCi8qKiDov5nlj7DmnLrlmajkuIrog73mi7/liLDnmoTmnIDpq5jmnYPpmZAgKi8KZW51bSBjbGFzcyBQcml2TGV2ZWwodmFsIGxhYmVsOiBTdHJpbmcsIHZhbCByYW5rOiBJbnQpIHsKICAgIFJvb3QoInJvb3QiLCAyKSwKICAgIFNoaXp1a3UoIlNoaXp1a3UiLCAxKSwKICAgIE5vcm1hbCgi5pmu6YCa55So5oi3IiwgMCksCn0KCi8qKiDkuIDooYzmlofku7Yv55uu5b2VICovCmRhdGEgY2xhc3MgRnNFbnRyeSgKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIGlzRGlyOiBCb29sZWFuLAogICAgdmFsIHNpemU6IExvbmcsCikKCi8qKiDkuLvpobXopoHlsZXnpLrnmoTpgqPmnaHjgIzlvZPliY3mnIDpq5jmnYPpmZDjgI0gKi8KZGF0YSBjbGFzcyBUb3BQcml2aWxlZ2UoCiAgICB2YWwgbGV2ZWw6IFByaXZMZXZlbCwKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIHN1YnRpdGxlOiBTdHJpbmcsCikKCi8qKgogKiDmnYPpmZDliIblsYLjgIIKICoKICog5ZCM5LiA5Liq5Yqo5L2c5oyJ44CM5b2T5YmN6IO95ou/5Yiw55qE5pyA6auY5p2D6ZmQ44CN5Y675omn6KGM77yaCiAqICAgcm9vdCAgIOKGkiBgc3UgLWNgCiAqICAgU2hpenVrdeKGkiBgU2hpenVrdS5uZXdQcm9jZXNzYO+8iGFkYiDlhY0gcm9vdO+8iQogKiAgIOaZrumAmiAgIOKGkiDnm7TmjqUgamF2YS5pby5GaWxlCiAqCiAqIOmrmOS4gOWxguaLv+S4jeWIsOWwseiHquWKqOW+gOS4i+S4gOWxgumAgO+8jOiwg+eUqOaWueS4jeeUqOeuoeOAggogKi8Kb2JqZWN0IFByaXZpbGVnZSB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgRVhFQ19USU1FT1VUX01TID0gNDAwMEwKCiAgICBAVm9sYXRpbGUgcHJpdmF0ZSB2YXIgY2FjaGVkTGV2ZWw6IFByaXZMZXZlbD8gPSBudWxsCiAgICBAVm9sYXRpbGUgcHJpdmF0ZSB2YXIgbGV2ZWxBdCA9IDBMCgogICAgZnVuIHJlc2V0Q2FjaGUoKSB7CiAgICAgICAgY2FjaGVkTGV2ZWwgPSBudWxsCiAgICB9CgogICAgLyoqIFNoaXp1a3Ug5pyN5Yqh5Zyo6LeR44CB6ICM5LiU57uZ6L+H5pys5bqU55So5p2D6ZmQICovCiAgICBmdW4gc2hpenVrdVJlYWR5KCk6IEJvb2xlYW4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgU2hpenVrdS5waW5nQmluZGVyKCkgJiYKICAgICAgICAgICAgU2hpenVrdS5jaGVja1NlbGZQZXJtaXNzaW9uKCkgPT0gYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyLlBFUk1JU1NJT05fR1JBTlRFRAogICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpCgogICAgLyoqCiAgICAgKiDlvZPliY3mnIDpq5jmnYPpmZDjgIIKICAgICAqCiAgICAgKiDmi7/liLAgUm9vdCAvIFNoaXp1a3Ug5bCx57yT5a2Y5L2P77ybKirlj6rmi7/liLDmma7pgJrnlKjmiLfkuI3nvJPlrZgqKu+8iOWHoOenkuWQjumHjeeul++8ie+8jAogICAgICog5YWN5b6X55So5oi35Yia5ZyoIHN1IOaOiOadg+ahhuS4iueCueWujCLlhYHorrgi77yM6L+Z6L656L+Y5ZKs5a6a6Ieq5bex5piv5pmu6YCa55So5oi344CCCiAgICAgKi8KICAgIHN1c3BlbmQgZnVuIGxldmVsKGN0eDogQ29udGV4dCwgZm9yY2U6IEJvb2xlYW4gPSBmYWxzZSk6IFByaXZMZXZlbCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIGMgPSBjYWNoZWRMZXZlbAogICAgICAgIGlmICghZm9yY2UgJiYgYyAhPSBudWxsICYmIGMgIT0gUHJpdkxldmVsLk5vcm1hbCkgcmV0dXJuQHdpdGhDb250ZXh0IGMKICAgICAgICBpZiAoIWZvcmNlICYmIGMgPT0gUHJpdkxldmVsLk5vcm1hbCAmJiBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSAtIGxldmVsQXQgPCA1XzAwMEwpIHsKICAgICAgICAgICAgcmV0dXJuQHdpdGhDb250ZXh0IFByaXZMZXZlbC5Ob3JtYWwKICAgICAgICB9CiAgICAgICAgdmFsIGwgPSB3aGVuIHsKICAgICAgICAgICAgTWV0cmljcy5yb290QXZhaWxhYmxlKCkgLT4gUHJpdkxldmVsLlJvb3QKICAgICAgICAgICAgc2hpenVrdVJlYWR5KCkgLT4gUHJpdkxldmVsLlNoaXp1a3UKICAgICAgICAgICAgZWxzZSAtPiBQcml2TGV2ZWwuTm9ybWFsCiAgICAgICAgfQogICAgICAgIGNhY2hlZExldmVsID0gbAogICAgICAgIGxldmVsQXQgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIGwKICAgIH0KCiAgICAvKiog5Li76aG16YKj5p2h77ya5Y+q6K+05b2T5YmN5pyA6auY55qE6YKj5Liq77yM5pmu6YCa55So5oi36L+U5ZueIG51bGzvvIjkuI3lsZXnpLrvvIkgKi8KICAgIHN1c3BlbmQgZnVuIHRvcEluZm8oY3R4OiBDb250ZXh0KTogVG9wUHJpdmlsZWdlPyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGxldmVsKGN0eCkpIHsKICAgICAgICAgICAgUHJpdkxldmVsLk5vcm1hbCAtPiBudWxsCiAgICAgICAgICAgIFByaXZMZXZlbC5TaGl6dWt1IC0+IHsKICAgICAgICAgICAgICAgIHZhbCBzID0gU2hpenVrdVN0YXRlLmluZm8oY3R4KQogICAgICAgICAgICAgICAgVG9wUHJpdmlsZWdlKAogICAgICAgICAgICAgICAgICAgIGxldmVsID0gUHJpdkxldmVsLlNoaXp1a3UsCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSAiU2hpenVrdSIsCiAgICAgICAgICAgICAgICAgICAgc3VidGl0bGUgPSBpZiAocy5hcHBWZXJzaW9uLmlzQmxhbmsoKSkgImFkYiIgZWxzZSAiYWRiIMK3IHYiICsgcy5hcHBWZXJzaW9uLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFByaXZMZXZlbC5Sb290IC0+IHsKICAgICAgICAgICAgICAgIHZhbCByID0gTWV0cmljcy5yb290SW5mbygpCiAgICAgICAgICAgICAgICB2YWwgbmFtZSA9IHIubmFtZQogICAgICAgICAgICAgICAgdmFsIGJpbiA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIG5hbWUuc3RhcnRzV2l0aCgiQVBhdGNoIikgLT4gImFwZCIKICAgICAgICAgICAgICAgICAgICBuYW1lLnN0YXJ0c1dpdGgoIktlcm5lbFNVIikgLT4gImtzdWQiCiAgICAgICAgICAgICAgICAgICAgbmFtZS5zdGFydHNXaXRoKCJNYWdpc2siKSAtPiAibWFnaXNrIgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gInN1IgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVG9wUHJpdmlsZWdlKAogICAgICAgICAgICAgICAgICAgIGxldmVsID0gUHJpdkxldmVsLlJvb3QsCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBuYW1lLAogICAgICAgICAgICAgICAgICAgIHN1YnRpdGxlID0gaWYgKHIudmVyc2lvbi5pc0JsYW5rKCkpIGJpbiBlbHNlIGJpbiArICIgIiArIHIudmVyc2lvbiwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKiAtLS0tLS0tLS0tLS0tLS0tIOaJp+ihjCAtLS0tLS0tLS0tLS0tLS0tICovCgogICAgc3VzcGVuZCBmdW4gZXhlYyhjdHg6IENvbnRleHQsIGNtZDogU3RyaW5nKTogU3RyaW5nPyA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgd2hlbiAobGV2ZWwoY3R4KSkgewogICAgICAgICAgICBQcml2TGV2ZWwuUm9vdCAtPiByb290RXhlYyhjbWQpCiAgICAgICAgICAgIFByaXZMZXZlbC5TaGl6dWt1IC0+IHNoaXp1a3VFeGVjKGNtZCkKICAgICAgICAgICAgUHJpdkxldmVsLk5vcm1hbCAtPiBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJvb3RFeGVjKGNtZDogU3RyaW5nKTogU3RyaW5nPyA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgcCA9IFByb2Nlc3NCdWlsZGVyKCJzdSIsICItYyIsIGNtZCkucmVkaXJlY3RFcnJvclN0cmVhbSh0cnVlKS5zdGFydCgpCiAgICAgICAgdmFsIGRvbmUgPSBwLndhaXRGb3IoRVhFQ19USU1FT1VUX01TLCBUaW1lVW5pdC5NSUxMSVNFQ09ORFMpCiAgICAgICAgaWYgKCFkb25lKSB7CiAgICAgICAgICAgIHAuZGVzdHJveSgpCiAgICAgICAgICAgIG51bGwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwLmlucHV0U3RyZWFtLmJ1ZmZlcmVkUmVhZGVyKCkucmVhZFRleHQoKQogICAgICAgIH0KICAgIH0uZ2V0T3JOdWxsKCkKCiAgICAvKioKICAgICAqIOeUqCBTaGl6dWt1IOi1t+S4gOS4qiBzaGVsbOOAggogICAgICoKICAgICAqIOS4jeiDveebtOaOpeWGmSBgU2hpenVrdS5uZXdQcm9jZXNzYCDigJTigJQgMTMuMS41IOmHjOWug+aYryAqKnByaXZhdGUqKiDnmoTvvIwKICAgICAqIOWGmeS4iuWOu+e8luivkeebtOaOpee6ou+8iENJIOWwseaYr+i/meS5iOe6oueahO+8ieOAguaJgOS7peWPjeWwhOWOu+aRuAogICAgICogYHJpa2thLnNoaXp1a3UuU2hlbGwubmV3UHJvY2VzcyguLi4pYO+8jOaRuOS4jeWIsOWwseiAgeWunui/lOWbniBudWxs77yMCiAgICAgKiDorqnkuIrlsYLpgIDliLDkuIvkuIDnuqfmnYPpmZDvvIzkuI3noazmkpHnnYDjgIIKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gc2hpenVrdUV4ZWMoY21kOiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBzaGVsbCA9IENsYXNzLmZvck5hbWUoInJpa2thLnNoaXp1a3UuU2hlbGwiKQogICAgICAgIHZhbCBtZXRob2QgPSBzaGVsbC5nZXRNZXRob2QoCiAgICAgICAgICAgICJuZXdQcm9jZXNzIiwKICAgICAgICAgICAgQXJyYXk8U3RyaW5nPjo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgQXJyYXk8U3RyaW5nPjo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgU3RyaW5nOjpjbGFzcy5qYXZhLAogICAgICAgICkKICAgICAgICB2YWwgcHJvY2VzcyA9IG1ldGhvZC5pbnZva2UobnVsbCwgYXJyYXlPZigic2giLCAiLWMiLCBjbWQpLCBudWxsLCBudWxsKSBhcz8gUHJvY2VzcwogICAgICAgICAgICA/OiByZXR1cm5AcnVuQ2F0Y2hpbmcgbnVsbAogICAgICAgIHZhbCBvdXQgPSBwcm9jZXNzLmlucHV0U3RyZWFtLmJ1ZmZlcmVkUmVhZGVyKCkucmVhZFRleHQoKQogICAgICAgIHByb2Nlc3Mud2FpdEZvcihFWEVDX1RJTUVPVVRfTVMsIFRpbWVVbml0Lk1JTExJU0VDT05EUykKICAgICAgICBwcm9jZXNzLmRlc3Ryb3koKQogICAgICAgIG91dAogICAgfS5nZXRPck51bGwoKQoKICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0g5paH5Lu2IC0tLS0tLS0tLS0tLS0tLS0gKi8KCiAgICBzdXNwZW5kIGZ1biBsaXN0RGlyKGN0eDogQ29udGV4dCwgcGF0aDogU3RyaW5nKTogTGlzdDxGc0VudHJ5PiA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIGx2ID0gbGV2ZWwoY3R4KQogICAgICAgIGlmIChsdiA9PSBQcml2TGV2ZWwuTm9ybWFsKSByZXR1cm5Ad2l0aENvbnRleHQgcGxhaW5MaXN0KHBhdGgpCgogICAgICAgIHZhbCBxdW90ZWQgPSBwYXRoLnJlcGxhY2UoIiciLCAiJ1xcJyciKQogICAgICAgIHZhbCBvdXQgPSBleGVjKGN0eCwgc2hlbGxMaXN0Q21kKHF1b3RlZCkpCiAgICAgICAgaWYgKG91dC5pc051bGxPckJsYW5rKCkpIHJldHVybkB3aXRoQ29udGV4dCBwbGFpbkxpc3QocGF0aCkKICAgICAgICB2YWwgcGFyc2VkID0gcGFyc2VMaXN0aW5nKG91dCwgcGF0aCkKICAgICAgICBpZiAocGFyc2VkLmlzTm90RW1wdHkoKSkgcGFyc2VkIGVsc2UgcGxhaW5MaXN0KHBhdGgpCiAgICB9CgogICAgLyoqCiAgICAgKiDliJfnm67lvZXnlKjnmoQgc2hlbGzjgIIKICAgICAqCiAgICAgKiDkuI3nlKggYGxzIC1sYCDigJTigJQg5a6D55qE5YiX5pWw5pivKirnnIvns7vnu58qKueahO+8iOacieeahCA4IOWIl+OAgeacieeahOW4piBTRUxpbnV4IGNvbnRleHQg5Y+YIDkg5YiX77yJ77yMCiAgICAgKiDkuYvliY3mjIkgOSDliJfljrvliIfvvIznu5PmnpzkuIDooYzpg73msqHop6PmnpDlh7rmnaXvvIznlKjmiLfnnIvotbfmnaXlsLHlg48icm9vdCDmsqHnlJ/mlYgi44CCCiAgICAgKiDov5nph4zoh6rlt7Hmi7wgYGR85aSn5bCPfOWQjeWtl2Ag6L+Z56eN5Zu65a6a5qC85byP77yM6Lef57O757uf5peg5YWz44CCCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIHNoZWxsTGlzdENtZChxdW90ZWQ6IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgImNkICckcXVvdGVkJyAyPi9kZXYvbnVsbCAmJiBmb3IgZiBpbiAqIC5bIS5dKiAuLj8qOyBkbyBbIC1lIFwiJHsnJCd9ZlwiIF0gfHwgY29udGludWU7ICIgKwogICAgICAgICAgICAiaWYgWyAtZCBcIiR7JyQnfWZcIiBdOyB0aGVuIGVjaG8gXCJkfDB8JHsnJCd9ZlwiOyAiICsKICAgICAgICAgICAgImVsc2UgZWNobyBcImZ8XCQod2MgLWMgPCBcIiR7JyQnfWZcIiAyPi9kZXYvbnVsbCB8fCBlY2hvIDApfCR7JyQnfWZcIjsgZmk7IGRvbmUiCgogICAgLyoqIOino+aekOS4iumdoumCo+enjSBgZHzlpKflsI985ZCN5a2XYO+8m+WQjeWtl+mHjOaciSB8IOS5n+S4jeaAle+8iGxpbWl0ID0gM++8iSAqLwogICAgcHJpdmF0ZSBmdW4gcGFyc2VMaXN0aW5nKG91dDogU3RyaW5nLCBiYXNlOiBTdHJpbmcpOiBMaXN0PEZzRW50cnk+IHsKICAgICAgICB2YWwgbGlzdCA9IG11dGFibGVMaXN0T2Y8RnNFbnRyeT4oKQogICAgICAgIG91dC5saW5lU2VxdWVuY2UoKS5mb3JFYWNoIHsgbGluZSAtPgogICAgICAgICAgICB2YWwgdCA9IGxpbmUudHJpbSgpCiAgICAgICAgICAgIGlmICh0LmlzRW1wdHkoKSkgcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgdmFsIHBhcnRzID0gdC5zcGxpdCgifCIsIGxpbWl0ID0gMykKICAgICAgICAgICAgaWYgKHBhcnRzLnNpemUgPCAzKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICB2YWwgbmFtZSA9IHBhcnRzWzJdCiAgICAgICAgICAgIGlmIChuYW1lLmlzQmxhbmsoKSB8fCBuYW1lID09ICIuIiB8fCBuYW1lID09ICIuLiIpIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIHZhbCBpc0RpciA9IHBhcnRzWzBdID09ICJkIgogICAgICAgICAgICBsaXN0ICs9IEZzRW50cnkoCiAgICAgICAgICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICAgICAgICAgIHBhdGggPSBpZiAoYmFzZS5lbmRzV2l0aCgiLyIpKSBiYXNlICsgbmFtZSBlbHNlIGJhc2UgKyAiLyIgKyBuYW1lLAogICAgICAgICAgICAgICAgaXNEaXIgPSBpc0RpciwKICAgICAgICAgICAgICAgIHNpemUgPSBpZiAoaXNEaXIpIDBMIGVsc2UgKHBhcnRzWzFdLnRvTG9uZ09yTnVsbCgpID86IDBMKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbGlzdC5zb3J0ZWRXaXRoKGNvbXBhcmVCeURlc2NlbmRpbmc8RnNFbnRyeT4geyBpdC5pc0RpciB9LnRoZW5CeSB7IGl0Lm5hbWUubG93ZXJjYXNlKCkgfSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwbGFpbkxpc3QocGF0aDogU3RyaW5nKTogTGlzdDxGc0VudHJ5PiB7CiAgICAgICAgdmFsIGYgPSBGaWxlKHBhdGgpCiAgICAgICAgdmFsIGtpZHMgPSBydW5DYXRjaGluZyB7IGYubGlzdEZpbGVzKCkgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICByZXR1cm4ga2lkcy5tYXAgewogICAgICAgICAgICBGc0VudHJ5KAogICAgICAgICAgICAgICAgbmFtZSA9IGl0Lm5hbWUsCiAgICAgICAgICAgICAgICBwYXRoID0gaXQuYWJzb2x1dGVQYXRoLAogICAgICAgICAgICAgICAgaXNEaXIgPSBpdC5pc0RpcmVjdG9yeSwKICAgICAgICAgICAgICAgIHNpemUgPSBpZiAoaXQuaXNEaXJlY3RvcnkpIDBMIGVsc2UgcnVuQ2F0Y2hpbmcgeyBpdC5sZW5ndGgoKSB9LmdldE9yRGVmYXVsdCgwTCksCiAgICAgICAgICAgICkKICAgICAgICB9LnNvcnRlZFdpdGgoY29tcGFyZUJ5RGVzY2VuZGluZzxGc0VudHJ5PiB7IGl0LmlzRGlyIH0udGhlbkJ5IHsgaXQubmFtZS5sb3dlcmNhc2UoKSB9KQogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6QIGBscyAtbEFg44CCCiAgICAgKiDlvaLlpoLvvJpkcnd4ci14ci14IDIgcm9vdCByb290IDQwOTYgMjAyNC0wMS0wMSAxMjowMCBuYW1lCiAgICAgKiDlkI3lrZfph4zmnInnqbrmoLzkuZ/og73lkIPkuIvmnaXvvIhsaW1pdCA9IDnvvIzliankuIvnmoTmlbTmrrXpg73mmK/lkI3lrZfvvInjgIIKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gcGFyc2VMcyhvdXQ6IFN0cmluZywgYmFzZTogU3RyaW5nKTogTGlzdDxGc0VudHJ5PiB7CiAgICAgICAgdmFsIGxpc3QgPSBtdXRhYmxlTGlzdE9mPEZzRW50cnk+KCkKICAgICAgICBvdXQubGluZVNlcXVlbmNlKCkuZm9yRWFjaCB7IGxpbmUgLT4KICAgICAgICAgICAgdmFsIHQgPSBsaW5lLnRyaW0oKQogICAgICAgICAgICBpZiAodC5pc0VtcHR5KCkgfHwgdC5zdGFydHNXaXRoKCJ0b3RhbCIpKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICB2YWwgcGFydHMgPSB0LnNwbGl0KFJlZ2V4KCJcXHMrIiksIGxpbWl0ID0gOSkKICAgICAgICAgICAgaWYgKHBhcnRzLnNpemUgPCA5KSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICB2YWwgcGVybXMgPSBwYXJ0c1swXQogICAgICAgICAgICBpZiAocGVybXMubGVuZ3RoIDwgMTApIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIHZhbCBuYW1lID0gcGFydHNbOF0KICAgICAgICAgICAgaWYgKG5hbWUgPT0gIi4iIHx8IG5hbWUgPT0gIi4uIikgcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgdmFsIGlzRGlyID0gcGVybXNbMF0gPT0gJ2QnCiAgICAgICAgICAgIGxpc3QgKz0gRnNFbnRyeSgKICAgICAgICAgICAgICAgIG5hbWUgPSBuYW1lLAogICAgICAgICAgICAgICAgcGF0aCA9IGlmIChiYXNlLmVuZHNXaXRoKCIvIikpIGJhc2UgKyBuYW1lIGVsc2UgYmFzZSArICIvIiArIG5hbWUsCiAgICAgICAgICAgICAgICBpc0RpciA9IGlzRGlyLAogICAgICAgICAgICAgICAgc2l6ZSA9IGlmIChpc0RpcikgMEwgZWxzZSAocGFydHNbNF0udG9Mb25nT3JOdWxsKCkgPzogMEwpLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHJldHVybiBsaXN0LnNvcnRlZFdpdGgoY29tcGFyZUJ5RGVzY2VuZGluZzxGc0VudHJ5PiB7IGl0LmlzRGlyIH0udGhlbkJ5IHsgaXQubmFtZS5sb3dlcmNhc2UoKSB9KQogICAgfQoKICAgIC8qKiDor7vmlofmnKzvvIjnu5kgQWdlbnQg5Lyg6ZmE5Lu255So77yJ77yM5pmu6YCa5p2D6ZmQ6K+75LiN5LqG5bCx6YCA5Zue5p2lICovCiAgICBzdXNwZW5kIGZ1biByZWFkVGV4dChjdHg6IENvbnRleHQsIHBhdGg6IFN0cmluZywgbWF4Qnl0ZXM6IEludCA9IDI1NiAqIDEwMjQpOiBTdHJpbmc/ID0KICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICB2YWwgZiA9IEZpbGUocGF0aCkKICAgICAgICAgICAgaWYgKGYuY2FuUmVhZCgpKSB7CiAgICAgICAgICAgICAgICByZXR1cm5Ad2l0aENvbnRleHQgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIGYucmVhZFRleHQoKS50YWtlKG1heEJ5dGVzKQogICAgICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzbmlwcGV0ID0gZXhlYyhjdHgsICJoZWFkIC1jICRtYXhCeXRlcyAnJHBhdGgnIDI+L2Rldi9udWxsIikKICAgICAgICAgICAgc25pcHBldD8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICB9Cn0K
+package san.ci.sys
+
+import android.content.Context
+import java.io.File
+import java.util.concurrent.TimeUnit
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import rikka.shizuku.Shizuku
+
+/** 这台机器上能拿到的最高权限 */
+enum class PrivLevel(val label: String, val rank: Int) {
+    Root("root", 2),
+    Shizuku("Shizuku", 1),
+    Normal("普通用户", 0),
+}
+
+/** 一行文件/目录 */
+data class FsEntry(
+    val name: String,
+    val path: String,
+    val isDir: Boolean,
+    val size: Long,
+)
+
+/** 主页要展示的那条「当前最高权限」 */
+data class TopPrivilege(
+    val level: PrivLevel,
+    val title: String,
+    val subtitle: String,
+)
+
+/**
+ * 权限分层。
+ *
+ * 同一个动作按「当前能拿到的最高权限」去执行：
+ *   root   → `su -c`
+ *   Shizuku→ `Shizuku.newProcess`（adb 免 root）
+ *   普通   → 直接 java.io.File
+ *
+ * 高一层拿不到就自动往下一层退，调用方不用管。
+ */
+object Privilege {
+
+    private const val EXEC_TIMEOUT_MS = 4000L
+
+    @Volatile private var cachedLevel: PrivLevel? = null
+    @Volatile private var levelAt = 0L
+
+    fun resetCache() {
+        cachedLevel = null
+    }
+
+    /** Shizuku 服务在跑、而且给过本应用权限 */
+    fun shizukuReady(): Boolean = runCatching {
+        Shizuku.pingBinder() &&
+            Shizuku.checkSelfPermission() == android.content.pm.PackageManager.PERMISSION_GRANTED
+    }.getOrDefault(false)
+
+    /**
+     * 当前最高权限。
+     *
+     * 拿到 Root / Shizuku 就缓存住；**只拿到普通用户不缓存**（几秒后重算），
+     * 免得用户刚在 su 授权框上点完"允许"，这边还咬定自己是普通用户。
+     */
+    suspend fun level(ctx: Context, force: Boolean = false): PrivLevel = withContext(Dispatchers.IO) {
+        val c = cachedLevel
+        if (!force && c != null && c != PrivLevel.Normal) return@withContext c
+        if (!force && c == PrivLevel.Normal && System.currentTimeMillis() - levelAt < 5_000L) {
+            return@withContext PrivLevel.Normal
+        }
+        val l = when {
+            Metrics.rootAvailable() -> PrivLevel.Root
+            shizukuReady() -> PrivLevel.Shizuku
+            else -> PrivLevel.Normal
+        }
+        cachedLevel = l
+        levelAt = System.currentTimeMillis()
+        l
+    }
+
+    /** 主页那条：只说当前最高的那个，普通用户返回 null（不展示） */
+    suspend fun topInfo(ctx: Context): TopPrivilege? {
+        return when (level(ctx)) {
+            PrivLevel.Normal -> null
+            PrivLevel.Shizuku -> {
+                val s = ShizukuState.info(ctx)
+                TopPrivilege(
+                    level = PrivLevel.Shizuku,
+                    title = "Shizuku",
+                    subtitle = if (s.appVersion.isBlank()) "adb" else "adb · v" + s.appVersion,
+                )
+            }
+            PrivLevel.Root -> {
+                val r = Metrics.rootInfo()
+                val name = r.name
+                val bin = when {
+                    name.startsWith("APatch") -> "apd"
+                    name.startsWith("KernelSU") -> "ksud"
+                    name.startsWith("Magisk") -> "magisk"
+                    else -> "su"
+                }
+                TopPrivilege(
+                    level = PrivLevel.Root,
+                    title = name,
+                    subtitle = if (r.version.isBlank()) bin else bin + " " + r.version,
+                )
+            }
+        }
+    }
+
+    /* ---------------- 执行 ---------------- */
+
+    suspend fun exec(ctx: Context, cmd: String): String? = withContext(Dispatchers.IO) {
+        when (level(ctx)) {
+            PrivLevel.Root -> rootExec(cmd)
+            PrivLevel.Shizuku -> shizukuExec(cmd)
+            PrivLevel.Normal -> null
+        }
+    }
+
+    private fun rootExec(cmd: String): String? = runCatching {
+        val p = ProcessBuilder("su", "-c", cmd).redirectErrorStream(true).start()
+        val done = p.waitFor(EXEC_TIMEOUT_MS, TimeUnit.MILLISECONDS)
+        if (!done) {
+            p.destroy()
+            null
+        } else {
+            p.inputStream.bufferedReader().readText()
+        }
+    }.getOrNull()
+
+    /**
+     * 用 Shizuku 起一个 shell。
+     *
+     * 不能直接写 `Shizuku.newProcess` —— 13.1.5 里它是 **private** 的，
+     * 写上去编译直接红（CI 就是这么红的）。所以反射去摸
+     * `rikka.shizuku.Shell.newProcess(...)`，摸不到就老实返回 null，
+     * 让上层退到下一级权限，不硬撑着。
+     */
+    private fun shizukuExec(cmd: String): String? = runCatching {
+        val shell = Class.forName("rikka.shizuku.Shell")
+        val method = shell.getMethod(
+            "newProcess",
+            Array<String>::class.java,
+            Array<String>::class.java,
+            String::class.java,
+        )
+        val process = method.invoke(null, arrayOf("sh", "-c", cmd), null, null) as? Process
+            ?: return@runCatching null
+        val out = process.inputStream.bufferedReader().readText()
+        process.waitFor(EXEC_TIMEOUT_MS, TimeUnit.MILLISECONDS)
+        process.destroy()
+        out
+    }.getOrNull()
+
+    /* ---------------- 文件 ---------------- */
+
+    suspend fun listDir(ctx: Context, path: String): List<FsEntry> = withContext(Dispatchers.IO) {
+        val lv = level(ctx)
+        if (lv == PrivLevel.Normal) return@withContext plainList(path)
+
+        val quoted = path.replace("'", "'\\''")
+        val out = exec(ctx, shellListCmd(quoted))
+        if (out.isNullOrBlank()) return@withContext plainList(path)
+        val parsed = parseListing(out, path)
+        if (parsed.isNotEmpty()) parsed else plainList(path)
+    }
+
+    /**
+     * 列目录用的 shell。
+     *
+     * 不用 `ls -l` —— 它的列数是**看系统**的（有的 8 列、有的带 SELinux context 变 9 列），
+     * 之前按 9 列去切，结果一行都没解析出来，用户看起来就像"root 没生效"。
+     * 这里自己拼 `d|大小|名字` 这种固定格式，跟系统无关。
+     */
+    private fun shellListCmd(quoted: String): String =
+        "cd '$quoted' 2>/dev/null && for f in * .[!.]* ..?*; do [ -e \"${'$'}f\" ] || continue; " +
+            "if [ -d \"${'$'}f\" ]; then echo \"d|0|${'$'}f\"; " +
+            "else echo \"f|\$(wc -c < \"${'$'}f\" 2>/dev/null || echo 0)|${'$'}f\"; fi; done"
+
+    /** 解析上面那种 `d|大小|名字`；名字里有 | 也不怕（limit = 3） */
+    private fun parseListing(out: String, base: String): List<FsEntry> {
+        val list = mutableListOf<FsEntry>()
+        out.lineSequence().forEach { line ->
+            val t = line.trim()
+            if (t.isEmpty()) return@forEach
+            val parts = t.split("|", limit = 3)
+            if (parts.size < 3) return@forEach
+            val name = parts[2]
+            if (name.isBlank() || name == "." || name == "..") return@forEach
+            val isDir = parts[0] == "d"
+            list += FsEntry(
+                name = name,
+                path = if (base.endsWith("/")) base + name else base + "/" + name,
+                isDir = isDir,
+                size = if (isDir) 0L else (parts[1].toLongOrNull() ?: 0L),
+            )
+        }
+        return list.sortedWith(compareByDescending<FsEntry> { it.isDir }.thenBy { it.name.lowercase() })
+    }
+
+    private fun plainList(path: String): List<FsEntry> {
+        val f = File(path)
+        val kids = runCatching { f.listFiles() }.getOrNull() ?: return emptyList()
+        return kids.map {
+            FsEntry(
+                name = it.name,
+                path = it.absolutePath,
+                isDir = it.isDirectory,
+                size = if (it.isDirectory) 0L else runCatching { it.length() }.getOrDefault(0L),
+            )
+        }.sortedWith(compareByDescending<FsEntry> { it.isDir }.thenBy { it.name.lowercase() })
+    }
+
+    /**
+     * 解析 `ls -lA`。
+     * 形如：drwxr-xr-x 2 root root 4096 2024-01-01 12:00 name
+     * 名字里有空格也能吃下来（limit = 9，剩下的整段都是名字）。
+     */
+    private fun parseLs(out: String, base: String): List<FsEntry> {
+        val list = mutableListOf<FsEntry>()
+        out.lineSequence().forEach { line ->
+            val t = line.trim()
+            if (t.isEmpty() || t.startsWith("total")) return@forEach
+            val parts = t.split(Regex("\\s+"), limit = 9)
+            if (parts.size < 9) return@forEach
+            val perms = parts[0]
+            if (perms.length < 10) return@forEach
+            val name = parts[8]
+            if (name == "." || name == "..") return@forEach
+            val isDir = perms[0] == 'd'
+            list += FsEntry(
+                name = name,
+                path = if (base.endsWith("/")) base + name else base + "/" + name,
+                isDir = isDir,
+                size = if (isDir) 0L else (parts[4].toLongOrNull() ?: 0L),
+            )
+        }
+        return list.sortedWith(compareByDescending<FsEntry> { it.isDir }.thenBy { it.name.lowercase() })
+    }
+
+    /** 读文本（给 Agent 传附件用），普通权限读不了就退回来 */
+    suspend fun readText(ctx: Context, path: String, maxBytes: Int = 256 * 1024): String? =
+        withContext(Dispatchers.IO) {
+            val f = File(path)
+            if (f.canRead()) {
+                return@withContext runCatching {
+                    f.readText().take(maxBytes)
+                }.getOrNull()
+            }
+            val snippet = exec(ctx, "head -c $maxBytes '$path' 2>/dev/null")
+            snippet?.takeIf { it.isNotBlank() }
+        }
+}

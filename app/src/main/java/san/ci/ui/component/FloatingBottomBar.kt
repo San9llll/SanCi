@@ -1,1 +1,378 @@
-Ly8gQWRhcHRlZCBmcm9tIEZvbGtQYXRjaC1taXVpeDsgc2VlIHRoZSByZXBvc2l0b3J5IEdQTC0zLjAgbGljZW5zZS4KcGFja2FnZSBzYW4uY2kudWkuY29tcG9uZW50CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5BbmltYXRhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLkVhc2VPdXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuc3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uaW50ZXJhY3Rpb24uTXV0YWJsZUludGVyYWN0aW9uU291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuSW50cmluc2ljU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93U2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heEhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmRlcml2ZWRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlRmxvYXRTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zdGF0aWNDb21wb3NpdGlvbkxvY2FsT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuYWxwaGEKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvckZpbHRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5vbkdsb2JhbGx5UG9zaXRpb25lZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxMYXlvdXREaXJlY3Rpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLlJvbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLmNsZWFyQW5kU2V0U2VtYW50aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuTGF5b3V0RGlyZWN0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudXRpbC5mYXN0Q29lcmNlSW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudXRpbC5mYXN0Um91bmRUb0ludAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51dGlsLmxlcnAKaW1wb3J0IGNvbS5reWFudC5iYWNrZHJvcC5CYWNrZHJvcAppbXBvcnQgY29tLmt5YW50LmJhY2tkcm9wLmJhY2tkcm9wcy5sYXllckJhY2tkcm9wCmltcG9ydCBjb20ua3lhbnQuYmFja2Ryb3AuYmFja2Ryb3BzLnJlbWVtYmVyQ29tYmluZWRCYWNrZHJvcAppbXBvcnQgY29tLmt5YW50LmJhY2tkcm9wLmJhY2tkcm9wcy5yZW1lbWJlckxheWVyQmFja2Ryb3AKaW1wb3J0IGNvbS5reWFudC5iYWNrZHJvcC5kcmF3QmFja2Ryb3AKaW1wb3J0IGNvbS5reWFudC5iYWNrZHJvcC5lZmZlY3RzLmJsdXIKaW1wb3J0IGNvbS5reWFudC5iYWNrZHJvcC5lZmZlY3RzLmxlbnMKaW1wb3J0IGNvbS5reWFudC5iYWNrZHJvcC5lZmZlY3RzLnZpYnJhbmN5CmltcG9ydCBjb20ua3lhbnQuYmFja2Ryb3AuaGlnaGxpZ2h0LkhpZ2hsaWdodAppbXBvcnQgY29tLmt5YW50LmJhY2tkcm9wLnNoYWRvdy5Jbm5lclNoYWRvdwppbXBvcnQgY29tLmt5YW50LmJhY2tkcm9wLnNoYWRvdy5TaGFkb3cKaW1wb3J0IGNvbS5reWFudC5jYXBzdWxlLkNvbnRpbnVvdXNDYXBzdWxlCmltcG9ydCBzYW4uY2kudWkuYW5pbWF0aW9uLkRhbXBlZERyYWdBbmltYXRpb24KaW1wb3J0IHNhbi5jaS51aS5hbmltYXRpb24uSW50ZXJhY3RpdmVIaWdobGlnaHQKaW1wb3J0IHNhbi5jaS51aS50aGVtZS5Mb2NhbFRoZW1lTW9kZVN0YXRlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAudGhlbWUuTWl1aXhUaGVtZQppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5zaWduCgp2YWwgTG9jYWxGbG9hdGluZ0JvdHRvbUJhclRhYlNjYWxlID0gc3RhdGljQ29tcG9zaXRpb25Mb2NhbE9mIHsgeyAxZiB9IH0KCkBDb21wb3NhYmxlCmZ1biBSb3dTY29wZS5GbG9hdGluZ0JvdHRvbUJhckl0ZW0oCiAgICBvbkNsaWNrOiAoKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlIENvbHVtblNjb3BlLigpIC0+IFVuaXQKKSB7CiAgICB2YWwgc2NhbGUgPSBMb2NhbEZsb2F0aW5nQm90dG9tQmFyVGFiU2NhbGUuY3VycmVudAogICAgQ29sdW1uKAogICAgICAgIG1vZGlmaWVyCiAgICAgICAgICAgIC5jbGlwKENvbnRpbnVvdXNDYXBzdWxlKQogICAgICAgICAgICAuY2xpY2thYmxlKAogICAgICAgICAgICAgICAgaW50ZXJhY3Rpb25Tb3VyY2UgPSBudWxsLAogICAgICAgICAgICAgICAgaW5kaWNhdGlvbiA9IG51bGwsCiAgICAgICAgICAgICAgICByb2xlID0gUm9sZS5UYWIsCiAgICAgICAgICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSBvbkNsaWNrCiAgICAgICAgICAgICkKICAgICAgICAgICAgLmZpbGxNYXhIZWlnaHQoKQogICAgICAgICAgICAud2VpZ2h0KDFmKQogICAgICAgICAgICAuZ3JhcGhpY3NMYXllciB7CiAgICAgICAgICAgICAgICB2YWwgc2NhbGUgPSBzY2FsZSgpCiAgICAgICAgICAgICAgICBzY2FsZVggPSBzY2FsZQogICAgICAgICAgICAgICAgc2NhbGVZID0gc2NhbGUKICAgICAgICAgICAgfSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMS5kcCwgQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpLAogICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5LAogICAgICAgIGNvbnRlbnQgPSBjb250ZW50CiAgICApCn0KCkBDb21wb3NhYmxlCmZ1biBGbG9hdGluZ0JvdHRvbUJhcigKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgc2VsZWN0ZWRJbmRleDogKCkgLT4gSW50LAogICAgb25TZWxlY3RlZDogKGluZGV4OiBJbnQpIC0+IFVuaXQsCiAgICBiYWNrZHJvcDogQmFja2Ryb3AsCiAgICB0YWJzQ291bnQ6IEludCwKICAgIGNhblNlbGVjdDogKEludCkgLT4gQm9vbGVhbiA9IHsgdHJ1ZSB9LAogICAgaXNCYWNrZHJvcEJsdXJFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIGlzTGlxdWlkR2xhc3NFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlIFJvd1Njb3BlLigpIC0+IFVuaXQKKSB7CiAgICB2YWwgY3VycmVudENhblNlbGVjdCBieSBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJVcGRhdGVkU3RhdGUoY2FuU2VsZWN0KQogICAgdmFsIGN1cnJlbnRTZWxlY3RlZEluZGV4IGJ5IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlclVwZGF0ZWRTdGF0ZShzZWxlY3RlZEluZGV4KQogICAgdmFsIGN1cnJlbnRPblNlbGVjdGVkIGJ5IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlclVwZGF0ZWRTdGF0ZShvblNlbGVjdGVkKQogICAgdmFsIGlzSW5MaWdodFRoZW1lID0gIUxvY2FsVGhlbWVNb2RlU3RhdGUuY3VycmVudC5pc0RhcmsKICAgIHZhbCBhY2NlbnRDb2xvciA9IE1pdWl4VGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeQogICAgdmFsIGNvbnRhaW5lckNvbG9yID0gaWYgKGlzQmFja2Ryb3BCbHVyRW5hYmxlZCkgewogICAgICAgIE1pdWl4VGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZUNvbnRhaW5lci5jb3B5KDAuNGYpCiAgICB9IGVsc2UgewogICAgICAgIE1pdWl4VGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZUNvbnRhaW5lcgogICAgfQoKICAgIHZhbCB0YWJzQmFja2Ryb3AgPSByZW1lbWJlckxheWVyQmFja2Ryb3AoKQogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudAogICAgdmFsIGlzTHRyID0gTG9jYWxMYXlvdXREaXJlY3Rpb24uY3VycmVudCA9PSBMYXlvdXREaXJlY3Rpb24uTHRyCiAgICB2YWwgYW5pbWF0aW9uU2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKCiAgICB2YXIgdGFiV2lkdGhQeCBieSByZW1lbWJlciB7IG11dGFibGVGbG9hdFN0YXRlT2YoMGYpIH0KICAgIHZhciB0b3RhbFdpZHRoUHggYnkgcmVtZW1iZXIgeyBtdXRhYmxlRmxvYXRTdGF0ZU9mKDBmKSB9CgogICAgdmFsIG9mZnNldEFuaW1hdGlvbiA9IHJlbWVtYmVyIHsgQW5pbWF0YWJsZSgwZikgfQogICAgdmFsIHBhbmVsT2Zmc2V0IGJ5IHJlbWVtYmVyKGRlbnNpdHkpIHsKICAgICAgICBkZXJpdmVkU3RhdGVPZiB7CiAgICAgICAgICAgIGlmICh0b3RhbFdpZHRoUHggPT0gMGYpIDBmIGVsc2UgewogICAgICAgICAgICAgICAgdmFsIGZyYWN0aW9uID0gKG9mZnNldEFuaW1hdGlvbi52YWx1ZSAvIHRvdGFsV2lkdGhQeCkuZmFzdENvZXJjZUluKC0xZiwgMWYpCiAgICAgICAgICAgICAgICB3aXRoKGRlbnNpdHkpIHsKICAgICAgICAgICAgICAgICAgICA0Zi5kcC50b1B4KCkgKiBmcmFjdGlvbi5zaWduICogRWFzZU91dC50cmFuc2Zvcm0oYWJzKGZyYWN0aW9uKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBjbGFzcyBEYW1wZWREcmFnQW5pbWF0aW9uSG9sZGVyIHsKICAgICAgICB2YXIgaW5zdGFuY2U6IERhbXBlZERyYWdBbmltYXRpb24/ID0gbnVsbAogICAgfQoKICAgIHZhbCBob2xkZXIgPSByZW1lbWJlciB7IERhbXBlZERyYWdBbmltYXRpb25Ib2xkZXIoKSB9CgogICAgdmFsIGRhbXBlZERyYWdBbmltYXRpb24gPSByZW1lbWJlcihhbmltYXRpb25TY29wZSwgdGFic0NvdW50LCBkZW5zaXR5LCBpc0x0cikgewogICAgICAgIERhbXBlZERyYWdBbmltYXRpb24oCiAgICAgICAgICAgIGFuaW1hdGlvblNjb3BlID0gYW5pbWF0aW9uU2NvcGUsCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IHNlbGVjdGVkSW5kZXgoKS50b0Zsb2F0KCksCiAgICAgICAgICAgIHZhbHVlUmFuZ2UgPSAwZi4uKHRhYnNDb3VudCAtIDEpLnRvRmxvYXQoKSwKICAgICAgICAgICAgdmlzaWJpbGl0eVRocmVzaG9sZCA9IDAuMDAxZiwKICAgICAgICAgICAgaW5pdGlhbFNjYWxlID0gMWYsCiAgICAgICAgICAgIHByZXNzZWRTY2FsZSA9IDc4ZiAvIDU2ZiwKICAgICAgICAgICAgY2FuRHJhZyA9IHsgb2Zmc2V0IC0+CiAgICAgICAgICAgICAgICB2YWwgYW5pbSA9IGhvbGRlci5pbnN0YW5jZSA/OiByZXR1cm5ARGFtcGVkRHJhZ0FuaW1hdGlvbiB0cnVlCiAgICAgICAgICAgICAgICBpZiAodGFiV2lkdGhQeCA9PSAwZikgcmV0dXJuQERhbXBlZERyYWdBbmltYXRpb24gZmFsc2UKCiAgICAgICAgICAgICAgICB2YWwgY3VycmVudFZhbHVlID0gYW5pbS52YWx1ZQogICAgICAgICAgICAgICAgdmFsIGluZGljYXRvclggPSBjdXJyZW50VmFsdWUgKiB0YWJXaWR0aFB4CiAgICAgICAgICAgICAgICB2YWwgcGFkZGluZyA9IHdpdGgoZGVuc2l0eSkgeyA0LmRwLnRvUHgoKSB9CiAgICAgICAgICAgICAgICB2YWwgZ2xvYmFsVG91Y2hYID0gaWYgKGlzTHRyKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHRvdWNoWCA9IGluZGljYXRvclggKyBvZmZzZXQueAogICAgICAgICAgICAgICAgICAgIHBhZGRpbmcgKyB0b3VjaFgKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHRvdWNoWCA9IHRvdGFsV2lkdGhQeCAtIHBhZGRpbmcgLSB0YWJXaWR0aFB4IC0gaW5kaWNhdG9yWCArIG9mZnNldC54CiAgICAgICAgICAgICAgICAgICAgdG91Y2hYCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBnbG9iYWxUb3VjaFggaW4gMGYuLnRvdGFsV2lkdGhQeAogICAgICAgICAgICB9LAogICAgICAgICAgICBvbkRyYWdTdGFydGVkID0ge30sCiAgICAgICAgICAgIG9uRHJhZ0NhbmNlbGxlZCA9IHsKICAgICAgICAgICAgICAgIGFuaW1hdGVUb1ZhbHVlKGN1cnJlbnRTZWxlY3RlZEluZGV4KCkudG9GbG9hdCgpKQogICAgICAgICAgICAgICAgYW5pbWF0aW9uU2NvcGUubGF1bmNoIHsgb2Zmc2V0QW5pbWF0aW9uLmFuaW1hdGVUbygwZikgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBvbkRyYWdTdG9wcGVkID0gewogICAgICAgICAgICAgICAgdmFsIGNhbmRpZGF0ZSA9IHRhcmdldFZhbHVlLmZhc3RSb3VuZFRvSW50KCkuZmFzdENvZXJjZUluKDAsIHRhYnNDb3VudCAtIDEpCiAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0SW5kZXggPSBpZiAoY3VycmVudENhblNlbGVjdChjYW5kaWRhdGUpKSBjYW5kaWRhdGUgZWxzZSBjdXJyZW50U2VsZWN0ZWRJbmRleCgpCiAgICAgICAgICAgICAgICBhbmltYXRlVG9WYWx1ZSh0YXJnZXRJbmRleC50b0Zsb2F0KCkpCiAgICAgICAgICAgICAgICBjdXJyZW50T25TZWxlY3RlZCh0YXJnZXRJbmRleCkKICAgICAgICAgICAgICAgIGFuaW1hdGlvblNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgb2Zmc2V0QW5pbWF0aW9uLmFuaW1hdGVUbygwZiwgc3ByaW5nKDFmLCAzMDBmLCAwLjVmKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgb25EcmFnID0geyBfLCBkcmFnQW1vdW50IC0+CiAgICAgICAgICAgICAgICBpZiAodGFiV2lkdGhQeCA+IDApIHsKICAgICAgICAgICAgICAgICAgICB1cGRhdGVWYWx1ZSgKICAgICAgICAgICAgICAgICAgICAgICAgKHRhcmdldFZhbHVlICsgZHJhZ0Ftb3VudC54IC8gdGFiV2lkdGhQeCAqIGlmIChpc0x0cikgMWYgZWxzZSAtMWYpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmFzdENvZXJjZUluKDBmLCAodGFic0NvdW50IC0gMSkudG9GbG9hdCgpKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBhbmltYXRpb25TY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBvZmZzZXRBbmltYXRpb24uc25hcFRvKG9mZnNldEFuaW1hdGlvbi52YWx1ZSArIGRyYWdBbW91bnQueCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICApLmFsc28geyBob2xkZXIuaW5zdGFuY2UgPSBpdCB9CiAgICB9CgogICAgTGF1bmNoZWRFZmZlY3QoZGFtcGVkRHJhZ0FuaW1hdGlvbiwgc2VsZWN0ZWRJbmRleCgpKSB7CiAgICAgICAgZGFtcGVkRHJhZ0FuaW1hdGlvbi5hbmltYXRlVG9WYWx1ZShzZWxlY3RlZEluZGV4KCkudG9GbG9hdCgpKQogICAgfQoKICAgIHZhbCBpbnRlcmFjdGl2ZUhpZ2hsaWdodCA9IHJlbWVtYmVyKGFuaW1hdGlvblNjb3BlLCBkYW1wZWREcmFnQW5pbWF0aW9uKSB7CiAgICAgICAgSW50ZXJhY3RpdmVIaWdobGlnaHQoCiAgICAgICAgICAgIGFuaW1hdGlvblNjb3BlID0gYW5pbWF0aW9uU2NvcGUsCiAgICAgICAgICAgIHBvc2l0aW9uID0geyBzaXplLCBfIC0+CiAgICAgICAgICAgICAgICBPZmZzZXQoCiAgICAgICAgICAgICAgICAgICAgaWYgKGlzTHRyKSAoZGFtcGVkRHJhZ0FuaW1hdGlvbi52YWx1ZSArIDAuNWYpICogdGFiV2lkdGhQeCArIHBhbmVsT2Zmc2V0CiAgICAgICAgICAgICAgICAgICAgZWxzZSBzaXplLndpZHRoIC0gKGRhbXBlZERyYWdBbmltYXRpb24udmFsdWUgKyAwLjVmKSAqIHRhYldpZHRoUHggKyBwYW5lbE9mZnNldCwKICAgICAgICAgICAgICAgICAgICBzaXplLmhlaWdodCAvIDJmCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgQm94KAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIud2lkdGgoSW50cmluc2ljU2l6ZS5NaW4pLAogICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyU3RhcnQKICAgICkgewogICAgICAgIFJvdygKICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgIC5vbkdsb2JhbGx5UG9zaXRpb25lZCB7IGNvb3JkcyAtPgogICAgICAgICAgICAgICAgICAgIHRvdGFsV2lkdGhQeCA9IGNvb3Jkcy5zaXplLndpZHRoLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgICAgIHZhbCBjb250ZW50V2lkdGhQeCA9IHRvdGFsV2lkdGhQeCAtIHdpdGgoZGVuc2l0eSkgeyA4LmRwLnRvUHgoKSB9CiAgICAgICAgICAgICAgICAgICAgdGFiV2lkdGhQeCA9IGNvbnRlbnRXaWR0aFB4IC8gdGFic0NvdW50CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuZ3JhcGhpY3NMYXllciB7IHRyYW5zbGF0aW9uWCA9IHBhbmVsT2Zmc2V0IH0KICAgICAgICAgICAgICAgIC5jbGlja2FibGUoCiAgICAgICAgICAgICAgICAgICAgaW50ZXJhY3Rpb25Tb3VyY2UgPSByZW1lbWJlciB7IE11dGFibGVJbnRlcmFjdGlvblNvdXJjZSgpIH0sCiAgICAgICAgICAgICAgICAgICAgaW5kaWNhdGlvbiA9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHt9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAuZHJhd0JhY2tkcm9wKAogICAgICAgICAgICAgICAgICAgIGJhY2tkcm9wID0gYmFja2Ryb3AsCiAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSB7IENvbnRpbnVvdXNDYXBzdWxlIH0sCiAgICAgICAgICAgICAgICAgICAgZWZmZWN0cyA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGlzQmFja2Ryb3BCbHVyRW5hYmxlZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmx1cig4Zi5kcC50b1B4KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGlzTGlxdWlkR2xhc3NFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWJyYW5jeSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsZW5zKDI0Zi5kcC50b1B4KCksIDI0Zi5kcC50b1B4KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGhpZ2hsaWdodCA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgSGlnaGxpZ2h0LkRlZmF1bHQuY29weShhbHBoYSA9IGlmIChpc0xpcXVpZEdsYXNzRW5hYmxlZCkgMWYgZWxzZSAwZikKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIHNoYWRvdyA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgU2hhZG93LkRlZmF1bHQuY29weSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ29sb3IuQmxhY2suY29weShpZiAoaXNJbkxpZ2h0VGhlbWUpIDAuMWYgZWxzZSAwLjJmKSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgbGF5ZXJCbG9jayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGlzTGlxdWlkR2xhc3NFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBkYW1wZWREcmFnQW5pbWF0aW9uLnByZXNzUHJvZ3Jlc3MKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzY2FsZSA9IGxlcnAoMWYsIDFmICsgMTZmLmRwLnRvUHgoKSAvIHNpemUud2lkdGgsIHByb2dyZXNzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NhbGVYID0gc2NhbGUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjYWxlWSA9IHNjYWxlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG9uRHJhd1N1cmZhY2UgPSB7IGRyYXdSZWN0KGNvbnRhaW5lckNvbG9yKSB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAudGhlbihpZiAoaXNMaXF1aWRHbGFzc0VuYWJsZWQpIGludGVyYWN0aXZlSGlnaGxpZ2h0Lm1vZGlmaWVyIGVsc2UgTW9kaWZpZXIpCiAgICAgICAgICAgICAgICAuaGVpZ2h0KDY0LmRwKQogICAgICAgICAgICAgICAgLnBhZGRpbmcoNC5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgIGNvbnRlbnQgPSBjb250ZW50CiAgICAgICAgKQoKICAgICAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoCiAgICAgICAgICAgIExvY2FsRmxvYXRpbmdCb3R0b21CYXJUYWJTY2FsZSBwcm92aWRlcyB7CiAgICAgICAgICAgICAgICBpZiAoaXNMaXF1aWRHbGFzc0VuYWJsZWQpIGxlcnAoMWYsIDEuMmYsIGRhbXBlZERyYWdBbmltYXRpb24ucHJlc3NQcm9ncmVzcykKICAgICAgICAgICAgICAgIGVsc2UgMWYKICAgICAgICAgICAgfQogICAgICAgICkgewogICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC5jbGVhckFuZFNldFNlbWFudGljcyB7fQogICAgICAgICAgICAgICAgICAgIC5hbHBoYSgwZikKICAgICAgICAgICAgICAgICAgICAubGF5ZXJCYWNrZHJvcCh0YWJzQmFja2Ryb3ApCiAgICAgICAgICAgICAgICAgICAgLmdyYXBoaWNzTGF5ZXIgeyB0cmFuc2xhdGlvblggPSBwYW5lbE9mZnNldCB9CiAgICAgICAgICAgICAgICAgICAgLmRyYXdCYWNrZHJvcCgKICAgICAgICAgICAgICAgICAgICAgICAgYmFja2Ryb3AgPSBiYWNrZHJvcCwKICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSB7IENvbnRpbnVvdXNDYXBzdWxlIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGVmZmVjdHMgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXNCYWNrZHJvcEJsdXJFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYmx1cig4Zi5kcC50b1B4KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXNMaXF1aWRHbGFzc0VuYWJsZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBkYW1wZWREcmFnQW5pbWF0aW9uLnByZXNzUHJvZ3Jlc3MKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWJyYW5jeSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGVucygyNGYuZHAudG9QeCgpICogcHJvZ3Jlc3MsIDI0Zi5kcC50b1B4KCkgKiBwcm9ncmVzcykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgaGlnaGxpZ2h0ID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgSGlnaGxpZ2h0LkRlZmF1bHQuY29weShhbHBoYSA9IGlmIChpc0xpcXVpZEdsYXNzRW5hYmxlZCkgZGFtcGVkRHJhZ0FuaW1hdGlvbi5wcmVzc1Byb2dyZXNzIGVsc2UgMGYpCiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uRHJhd1N1cmZhY2UgPSB7IGRyYXdSZWN0KGNvbnRhaW5lckNvbG9yKSB9CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIC50aGVuKGlmIChpc0xpcXVpZEdsYXNzRW5hYmxlZCkgaW50ZXJhY3RpdmVIaWdobGlnaHQubW9kaWZpZXIgZWxzZSBNb2RpZmllcikKICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KDU2LmRwKQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA0LmRwKQogICAgICAgICAgICAgICAgICAgIC5ncmFwaGljc0xheWVyKGNvbG9yRmlsdGVyID0gQ29sb3JGaWx0ZXIudGludChhY2NlbnRDb2xvcikpLAogICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSBjb250ZW50CiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGlmICh0YWJXaWR0aFB4ID4gMGYpIHsKICAgICAgICAgICAgQm94KAogICAgICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gNC5kcCkKICAgICAgICAgICAgICAgICAgICAuZ3JhcGhpY3NMYXllciB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb250ZW50V2lkdGggPSB0b3RhbFdpZHRoUHggLSB3aXRoKGRlbnNpdHkpIHsgOC5kcC50b1B4KCkgfQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc2luZ2xlVGFiV2lkdGggPSBjb250ZW50V2lkdGggLyB0YWJzQ291bnQKCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwcm9ncmVzc09mZnNldCA9IGRhbXBlZERyYWdBbmltYXRpb24udmFsdWUgKiBzaW5nbGVUYWJXaWR0aAoKICAgICAgICAgICAgICAgICAgICAgICAgdHJhbnNsYXRpb25YID0gaWYgKGlzTHRyKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm9ncmVzc09mZnNldCArIHBhbmVsT2Zmc2V0CiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAtcHJvZ3Jlc3NPZmZzZXQgKyBwYW5lbE9mZnNldAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC50aGVuKGlmIChpc0xpcXVpZEdsYXNzRW5hYmxlZCkgaW50ZXJhY3RpdmVIaWdobGlnaHQuZ2VzdHVyZU1vZGlmaWVyIGVsc2UgTW9kaWZpZXIpCiAgICAgICAgICAgICAgICAgICAgLnRoZW4oZGFtcGVkRHJhZ0FuaW1hdGlvbi5tb2RpZmllcikKICAgICAgICAgICAgICAgICAgICAuZHJhd0JhY2tkcm9wKAogICAgICAgICAgICAgICAgICAgICAgICBiYWNrZHJvcCA9IHJlbWVtYmVyQ29tYmluZWRCYWNrZHJvcChiYWNrZHJvcCwgdGFic0JhY2tkcm9wKSwKICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSB7IENvbnRpbnVvdXNDYXBzdWxlIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGVmZmVjdHMgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXNMaXF1aWRHbGFzc0VuYWJsZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBkYW1wZWREcmFnQW5pbWF0aW9uLnByZXNzUHJvZ3Jlc3MKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsZW5zKDEwZi5kcC50b1B4KCkgKiBwcm9ncmVzcywgMTRmLmRwLnRvUHgoKSAqIHByb2dyZXNzLCB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICBoaWdobGlnaHQgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBIaWdobGlnaHQuRGVmYXVsdC5jb3B5KGFscGhhID0gaWYgKGlzTGlxdWlkR2xhc3NFbmFibGVkKSBkYW1wZWREcmFnQW5pbWF0aW9uLnByZXNzUHJvZ3Jlc3MgZWxzZSAwZikKICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgc2hhZG93ID0geyBTaGFkb3coYWxwaGEgPSBpZiAoaXNMaXF1aWRHbGFzc0VuYWJsZWQpIGRhbXBlZERyYWdBbmltYXRpb24ucHJlc3NQcm9ncmVzcyBlbHNlIDBmKSB9LAogICAgICAgICAgICAgICAgICAgICAgICBpbm5lclNoYWRvdyA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIElubmVyU2hhZG93KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJhZGl1cyA9IDhmLmRwICogZGFtcGVkRHJhZ0FuaW1hdGlvbi5wcmVzc1Byb2dyZXNzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFscGhhID0gaWYgKGlzTGlxdWlkR2xhc3NFbmFibGVkKSBkYW1wZWREcmFnQW5pbWF0aW9uLnByZXNzUHJvZ3Jlc3MgZWxzZSAwZgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICBsYXllckJsb2NrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGlzTGlxdWlkR2xhc3NFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NhbGVYID0gZGFtcGVkRHJhZ0FuaW1hdGlvbi5zY2FsZVgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY2FsZVkgPSBkYW1wZWREcmFnQW5pbWF0aW9uLnNjYWxlWQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB2ZWxvY2l0eSA9IGRhbXBlZERyYWdBbmltYXRpb24udmVsb2NpdHkgLyAxMGYKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY2FsZVggLz0gMWYgLSAodmVsb2NpdHkgKiAwLjc1ZikuZmFzdENvZXJjZUluKC0wLjJmLCAwLjJmKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjYWxlWSAqPSAxZiAtICh2ZWxvY2l0eSAqIDAuMjVmKS5mYXN0Q29lcmNlSW4oLTAuMmYsIDAuMmYpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uRHJhd1N1cmZhY2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBpZiAoaXNMaXF1aWRHbGFzc0VuYWJsZWQpIGRhbXBlZERyYWdBbmltYXRpb24ucHJlc3NQcm9ncmVzcyBlbHNlIDBmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkcmF3UmVjdCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IGlmIChpc0luTGlnaHRUaGVtZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb2xvci5CbGFjay5jb3B5KDAuMWYpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQ29sb3IuV2hpdGUuY29weSgwLjFmKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWxwaGEgPSAxZiAtIHByb2dyZXNzCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkcmF3UmVjdCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb2xvci5CbGFjay5jb3B5KGFscGhhID0gMC4wM2YgKiBwcm9ncmVzcykKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KDU2LmRwKQogICAgICAgICAgICAgICAgICAgIC53aWR0aCh3aXRoKGRlbnNpdHkpIHsgKCh0b3RhbFdpZHRoUHggLSA4LmRwLnRvUHgoKSkgLyB0YWJzQ291bnQpLnRvRHAoKSB9KQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+// Adapted from FolkPatch-miuix; see the repository GPL-3.0 license.
+package san.ci.ui.component
+
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.EaseOut
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.util.fastCoerceIn
+import androidx.compose.ui.util.fastRoundToInt
+import androidx.compose.ui.util.lerp
+import com.kyant.backdrop.Backdrop
+import com.kyant.backdrop.backdrops.layerBackdrop
+import com.kyant.backdrop.backdrops.rememberCombinedBackdrop
+import com.kyant.backdrop.backdrops.rememberLayerBackdrop
+import com.kyant.backdrop.drawBackdrop
+import com.kyant.backdrop.effects.blur
+import com.kyant.backdrop.effects.lens
+import com.kyant.backdrop.effects.vibrancy
+import com.kyant.backdrop.highlight.Highlight
+import com.kyant.backdrop.shadow.InnerShadow
+import com.kyant.backdrop.shadow.Shadow
+import com.kyant.capsule.ContinuousCapsule
+import san.ci.ui.animation.DampedDragAnimation
+import san.ci.ui.animation.InteractiveHighlight
+import san.ci.ui.theme.LocalThemeModeState
+import kotlinx.coroutines.launch
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+import kotlin.math.abs
+import kotlin.math.sign
+
+val LocalFloatingBottomBarTabScale = staticCompositionLocalOf { { 1f } }
+
+@Composable
+fun RowScope.FloatingBottomBarItem(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    content: @Composable ColumnScope.() -> Unit
+) {
+    val scale = LocalFloatingBottomBarTabScale.current
+    Column(
+        modifier
+            .clip(ContinuousCapsule)
+            .clickable(
+                interactionSource = null,
+                indication = null,
+                role = Role.Tab,
+                enabled = enabled,
+                onClick = onClick
+            )
+            .fillMaxHeight()
+            .weight(1f)
+            .graphicsLayer {
+                val scale = scale()
+                scaleX = scale
+                scaleY = scale
+            },
+        verticalArrangement = Arrangement.spacedBy(1.dp, Alignment.CenterVertically),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        content = content
+    )
+}
+
+@Composable
+fun FloatingBottomBar(
+    modifier: Modifier = Modifier,
+    selectedIndex: () -> Int,
+    onSelected: (index: Int) -> Unit,
+    backdrop: Backdrop,
+    tabsCount: Int,
+    canSelect: (Int) -> Boolean = { true },
+    isBackdropBlurEnabled: Boolean = true,
+    isLiquidGlassEnabled: Boolean = true,
+    content: @Composable RowScope.() -> Unit
+) {
+    val currentCanSelect by androidx.compose.runtime.rememberUpdatedState(canSelect)
+    val currentSelectedIndex by androidx.compose.runtime.rememberUpdatedState(selectedIndex)
+    val currentOnSelected by androidx.compose.runtime.rememberUpdatedState(onSelected)
+    val isInLightTheme = !LocalThemeModeState.current.isDark
+    val accentColor = MiuixTheme.colorScheme.primary
+    val containerColor = if (isBackdropBlurEnabled) {
+        MiuixTheme.colorScheme.surfaceContainer.copy(0.4f)
+    } else {
+        MiuixTheme.colorScheme.surfaceContainer
+    }
+
+    val tabsBackdrop = rememberLayerBackdrop()
+    val density = LocalDensity.current
+    val isLtr = LocalLayoutDirection.current == LayoutDirection.Ltr
+    val animationScope = rememberCoroutineScope()
+
+    var tabWidthPx by remember { mutableFloatStateOf(0f) }
+    var totalWidthPx by remember { mutableFloatStateOf(0f) }
+
+    val offsetAnimation = remember { Animatable(0f) }
+    val panelOffset by remember(density) {
+        derivedStateOf {
+            if (totalWidthPx == 0f) 0f else {
+                val fraction = (offsetAnimation.value / totalWidthPx).fastCoerceIn(-1f, 1f)
+                with(density) {
+                    4f.dp.toPx() * fraction.sign * EaseOut.transform(abs(fraction))
+                }
+            }
+        }
+    }
+
+    class DampedDragAnimationHolder {
+        var instance: DampedDragAnimation? = null
+    }
+
+    val holder = remember { DampedDragAnimationHolder() }
+
+    val dampedDragAnimation = remember(animationScope, tabsCount, density, isLtr) {
+        DampedDragAnimation(
+            animationScope = animationScope,
+            initialValue = selectedIndex().toFloat(),
+            valueRange = 0f..(tabsCount - 1).toFloat(),
+            visibilityThreshold = 0.001f,
+            initialScale = 1f,
+            pressedScale = 78f / 56f,
+            canDrag = { offset ->
+                val anim = holder.instance ?: return@DampedDragAnimation true
+                if (tabWidthPx == 0f) return@DampedDragAnimation false
+
+                val currentValue = anim.value
+                val indicatorX = currentValue * tabWidthPx
+                val padding = with(density) { 4.dp.toPx() }
+                val globalTouchX = if (isLtr) {
+                    val touchX = indicatorX + offset.x
+                    padding + touchX
+                } else {
+                    val touchX = totalWidthPx - padding - tabWidthPx - indicatorX + offset.x
+                    touchX
+                }
+                globalTouchX in 0f..totalWidthPx
+            },
+            onDragStarted = {},
+            onDragCancelled = {
+                animateToValue(currentSelectedIndex().toFloat())
+                animationScope.launch { offsetAnimation.animateTo(0f) }
+            },
+            onDragStopped = {
+                val candidate = targetValue.fastRoundToInt().fastCoerceIn(0, tabsCount - 1)
+                val targetIndex = if (currentCanSelect(candidate)) candidate else currentSelectedIndex()
+                animateToValue(targetIndex.toFloat())
+                currentOnSelected(targetIndex)
+                animationScope.launch {
+                    offsetAnimation.animateTo(0f, spring(1f, 300f, 0.5f))
+                }
+            },
+            onDrag = { _, dragAmount ->
+                if (tabWidthPx > 0) {
+                    updateValue(
+                        (targetValue + dragAmount.x / tabWidthPx * if (isLtr) 1f else -1f)
+                            .fastCoerceIn(0f, (tabsCount - 1).toFloat())
+                    )
+                    animationScope.launch {
+                        offsetAnimation.snapTo(offsetAnimation.value + dragAmount.x)
+                    }
+                }
+            }
+        ).also { holder.instance = it }
+    }
+
+    LaunchedEffect(dampedDragAnimation, selectedIndex()) {
+        dampedDragAnimation.animateToValue(selectedIndex().toFloat())
+    }
+
+    val interactiveHighlight = remember(animationScope, dampedDragAnimation) {
+        InteractiveHighlight(
+            animationScope = animationScope,
+            position = { size, _ ->
+                Offset(
+                    if (isLtr) (dampedDragAnimation.value + 0.5f) * tabWidthPx + panelOffset
+                    else size.width - (dampedDragAnimation.value + 0.5f) * tabWidthPx + panelOffset,
+                    size.height / 2f
+                )
+            }
+        )
+    }
+
+    Box(
+        modifier = modifier.width(IntrinsicSize.Min),
+        contentAlignment = Alignment.CenterStart
+    ) {
+        Row(
+            Modifier
+                .onGloballyPositioned { coords ->
+                    totalWidthPx = coords.size.width.toFloat()
+                    val contentWidthPx = totalWidthPx - with(density) { 8.dp.toPx() }
+                    tabWidthPx = contentWidthPx / tabsCount
+                }
+                .graphicsLayer { translationX = panelOffset }
+                .clickable(
+                    interactionSource = remember { MutableInteractionSource() },
+                    indication = null,
+                    onClick = {}
+                )
+                .drawBackdrop(
+                    backdrop = backdrop,
+                    shape = { ContinuousCapsule },
+                    effects = {
+                        if (isBackdropBlurEnabled) {
+                            blur(8f.dp.toPx())
+                        }
+                        if (isLiquidGlassEnabled) {
+                            vibrancy()
+                            lens(24f.dp.toPx(), 24f.dp.toPx())
+                        }
+                    },
+                    highlight = {
+                        Highlight.Default.copy(alpha = if (isLiquidGlassEnabled) 1f else 0f)
+                    },
+                    shadow = {
+                        Shadow.Default.copy(
+                            color = Color.Black.copy(if (isInLightTheme) 0.1f else 0.2f),
+                        )
+                    },
+                    layerBlock = {
+                        if (isLiquidGlassEnabled) {
+                            val progress = dampedDragAnimation.pressProgress
+                            val scale = lerp(1f, 1f + 16f.dp.toPx() / size.width, progress)
+                            scaleX = scale
+                            scaleY = scale
+                        }
+                    },
+                    onDrawSurface = { drawRect(containerColor) }
+                )
+                .then(if (isLiquidGlassEnabled) interactiveHighlight.modifier else Modifier)
+                .height(64.dp)
+                .padding(4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            content = content
+        )
+
+        CompositionLocalProvider(
+            LocalFloatingBottomBarTabScale provides {
+                if (isLiquidGlassEnabled) lerp(1f, 1.2f, dampedDragAnimation.pressProgress)
+                else 1f
+            }
+        ) {
+            Row(
+                Modifier
+                    .clearAndSetSemantics {}
+                    .alpha(0f)
+                    .layerBackdrop(tabsBackdrop)
+                    .graphicsLayer { translationX = panelOffset }
+                    .drawBackdrop(
+                        backdrop = backdrop,
+                        shape = { ContinuousCapsule },
+                        effects = {
+                            if (isBackdropBlurEnabled) {
+                                blur(8f.dp.toPx())
+                            }
+                            if (isLiquidGlassEnabled) {
+                                val progress = dampedDragAnimation.pressProgress
+                                vibrancy()
+                                lens(24f.dp.toPx() * progress, 24f.dp.toPx() * progress)
+                            }
+                        },
+                        highlight = {
+                            Highlight.Default.copy(alpha = if (isLiquidGlassEnabled) dampedDragAnimation.pressProgress else 0f)
+                        },
+                        onDrawSurface = { drawRect(containerColor) }
+                    )
+                    .then(if (isLiquidGlassEnabled) interactiveHighlight.modifier else Modifier)
+                    .height(56.dp)
+                    .padding(horizontal = 4.dp)
+                    .graphicsLayer(colorFilter = ColorFilter.tint(accentColor)),
+                verticalAlignment = Alignment.CenterVertically,
+                content = content
+            )
+        }
+
+        if (tabWidthPx > 0f) {
+            Box(
+                Modifier
+                    .padding(horizontal = 4.dp)
+                    .graphicsLayer {
+                        val contentWidth = totalWidthPx - with(density) { 8.dp.toPx() }
+                        val singleTabWidth = contentWidth / tabsCount
+
+                        val progressOffset = dampedDragAnimation.value * singleTabWidth
+
+                        translationX = if (isLtr) {
+                            progressOffset + panelOffset
+                        } else {
+                            -progressOffset + panelOffset
+                        }
+                    }
+                    .then(if (isLiquidGlassEnabled) interactiveHighlight.gestureModifier else Modifier)
+                    .then(dampedDragAnimation.modifier)
+                    .drawBackdrop(
+                        backdrop = rememberCombinedBackdrop(backdrop, tabsBackdrop),
+                        shape = { ContinuousCapsule },
+                        effects = {
+                            if (isLiquidGlassEnabled) {
+                                val progress = dampedDragAnimation.pressProgress
+                                lens(10f.dp.toPx() * progress, 14f.dp.toPx() * progress, true)
+                            }
+                        },
+                        highlight = {
+                            Highlight.Default.copy(alpha = if (isLiquidGlassEnabled) dampedDragAnimation.pressProgress else 0f)
+                        },
+                        shadow = { Shadow(alpha = if (isLiquidGlassEnabled) dampedDragAnimation.pressProgress else 0f) },
+                        innerShadow = {
+                            InnerShadow(
+                                radius = 8f.dp * dampedDragAnimation.pressProgress,
+                                alpha = if (isLiquidGlassEnabled) dampedDragAnimation.pressProgress else 0f
+                            )
+                        },
+                        layerBlock = {
+                            if (isLiquidGlassEnabled) {
+                                scaleX = dampedDragAnimation.scaleX
+                                scaleY = dampedDragAnimation.scaleY
+                                val velocity = dampedDragAnimation.velocity / 10f
+                                scaleX /= 1f - (velocity * 0.75f).fastCoerceIn(-0.2f, 0.2f)
+                                scaleY *= 1f - (velocity * 0.25f).fastCoerceIn(-0.2f, 0.2f)
+                            }
+                        },
+                        onDrawSurface = {
+                            val progress = if (isLiquidGlassEnabled) dampedDragAnimation.pressProgress else 0f
+                            drawRect(
+                                color = if (isInLightTheme) {
+                                    Color.Black.copy(0.1f)
+                                } else {
+                                    Color.White.copy(0.1f)
+                                },
+                                alpha = 1f - progress
+                            )
+                            drawRect(
+                                Color.Black.copy(alpha = 0.03f * progress)
+                            )
+                        }
+                    )
+                    .height(56.dp)
+                    .width(with(density) { ((totalWidthPx - 8.dp.toPx()) / tabsCount).toDp() })
+            )
+        }
+    }
+}

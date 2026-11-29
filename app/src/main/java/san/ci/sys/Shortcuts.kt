@@ -1,1 +1,70 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IG9yZy5qc29uLkpTT05BcnJheQppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKLyoqIOS+p+agj+mHjOmCo+S4quW/q+aNt+aWueW8j++8muaMh+WQkeWKn+iDvemhtemHjOeahOafkOS4quWtkOmhtemdoiAqLwpkYXRhIGNsYXNzIFNob3J0Y3V0KAogICAgdmFsIGtleTogU3RyaW5nLAogICAgdmFsIHRpdGxlOiBTdHJpbmcsCikKCi8qKiDkvqfmoI/lv6vmjbfmoI/mnIDlpJrmlL7lh6DkuKogKi8KY29uc3QgdmFsIE1BWF9TSE9SVENVVFMgPSAyMAoKLyoqCiAqIOS+p+i+ueagj+eahOOAjOWKn+iDveW/q+aNt+agj+OAjeOAggogKgogKiDlnKjlip/og73pobXph4zlkIzml7bmjInpn7Pph4/kuIor5LiL5bCx5oqK5b2T5YmN6aG16ZKJ5Yiw5bem5qCP77yb5Zyo6L+Z5Liq6aG16Z2i5YaN5oyJ5LiA5qyh5bCx5pGY5o6J44CCCiAqIOWtmOacrOacuu+8jOmHjeWQr+i/mOWcqOOAggogKi8Kb2JqZWN0IFNob3J0Y3V0cyB7CgogICAgcHJpdmF0ZSB2YXIgc3A6IGFuZHJvaWQuY29udGVudC5TaGFyZWRQcmVmZXJlbmNlcz8gPSBudWxsCgogICAgdmFyIGl0ZW1zIGJ5IG11dGFibGVTdGF0ZU9mPExpc3Q8U2hvcnRjdXQ+PihlbXB0eUxpc3QoKSkKICAgICAgICBwcml2YXRlIHNldAoKICAgIGZ1biBpbml0KGN0eDogQ29udGV4dCkgewogICAgICAgIGlmIChzcCAhPSBudWxsKSByZXR1cm4KICAgICAgICB2YWwgcCA9IGN0eC5nZXRTaGFyZWRQcmVmZXJlbmNlcygibmFrb3VyX3Nob3J0Y3V0cyIsIENvbnRleHQuTU9ERV9QUklWQVRFKQogICAgICAgIHNwID0gcAogICAgICAgIGl0ZW1zID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgYXJyID0gSlNPTkFycmF5KHAuZ2V0U3RyaW5nKCJpdGVtcyIsICJbXSIpID86ICJbXSIpCiAgICAgICAgICAgICgwIHVudGlsIGFyci5sZW5ndGgoKSkubWFwTm90TnVsbCB7IGkgLT4KICAgICAgICAgICAgICAgIHZhbCBvID0gYXJyLm9wdEpTT05PYmplY3QoaSkgPzogcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgICAgICAgICAgdmFsIGsgPSBvLm9wdFN0cmluZygia2V5IiwgIiIpCiAgICAgICAgICAgICAgICBpZiAoay5pc0JsYW5rKCkpIG51bGwgZWxzZSBTaG9ydGN1dChrLCBvLm9wdFN0cmluZygidGl0bGUiLCBrKSkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGVtcHR5TGlzdCgpKQogICAgfQoKICAgIGZ1biBoYXMoa2V5OiBTdHJpbmcpOiBCb29sZWFuID0gaXRlbXMuYW55IHsgaXQua2V5ID09IGtleSB9CgogICAgZnVuIGFkZChrZXk6IFN0cmluZywgdGl0bGU6IFN0cmluZykgewogICAgICAgIGlmIChoYXMoa2V5KSB8fCBpdGVtcy5zaXplID49IE1BWF9TSE9SVENVVFMpIHJldHVybgogICAgICAgIGl0ZW1zID0gaXRlbXMgKyBTaG9ydGN1dChrZXksIHRpdGxlKQogICAgICAgIHBlcnNpc3QoKQogICAgfQoKICAgIGZ1biByZW1vdmUoa2V5OiBTdHJpbmcpIHsKICAgICAgICBpdGVtcyA9IGl0ZW1zLmZpbHRlciB7IGl0LmtleSAhPSBrZXkgfQogICAgICAgIHBlcnNpc3QoKQogICAgfQoKICAgIGZ1biB0b2dnbGUoa2V5OiBTdHJpbmcsIHRpdGxlOiBTdHJpbmcpIHsKICAgICAgICBpZiAoaGFzKGtleSkpIHJlbW92ZShrZXkpIGVsc2UgYWRkKGtleSwgdGl0bGUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGVyc2lzdCgpIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBhcnIgPSBKU09OQXJyYXkoKQogICAgICAgICAgICBpdGVtcy5mb3JFYWNoIHsgYXJyLnB1dChKU09OT2JqZWN0KCkucHV0KCJrZXkiLCBpdC5rZXkpLnB1dCgidGl0bGUiLCBpdC50aXRsZSkpIH0KICAgICAgICAgICAgc3A/LmVkaXQoKT8ucHV0U3RyaW5nKCJpdGVtcyIsIGFyci50b1N0cmluZygpKT8uYXBwbHkoKQogICAgICAgIH0KICAgIH0KfQo=
+package san.ci.sys
+
+import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import org.json.JSONArray
+import org.json.JSONObject
+
+/** 侧栏里那个快捷方式：指向功能页里的某个子页面 */
+data class Shortcut(
+    val key: String,
+    val title: String,
+)
+
+/** 侧栏快捷栏最多放几个 */
+const val MAX_SHORTCUTS = 20
+
+/**
+ * 侧边栏的「功能快捷栏」。
+ *
+ * 在功能页里同时按音量上+下就把当前页钉到左栏；在这个页面再按一次就摘掉。
+ * 存本机，重启还在。
+ */
+object Shortcuts {
+
+    private var sp: android.content.SharedPreferences? = null
+
+    var items by mutableStateOf<List<Shortcut>>(emptyList())
+        private set
+
+    fun init(ctx: Context) {
+        if (sp != null) return
+        val p = ctx.getSharedPreferences("nakour_shortcuts", Context.MODE_PRIVATE)
+        sp = p
+        items = runCatching {
+            val arr = JSONArray(p.getString("items", "[]") ?: "[]")
+            (0 until arr.length()).mapNotNull { i ->
+                val o = arr.optJSONObject(i) ?: return@mapNotNull null
+                val k = o.optString("key", "")
+                if (k.isBlank()) null else Shortcut(k, o.optString("title", k))
+            }
+        }.getOrDefault(emptyList())
+    }
+
+    fun has(key: String): Boolean = items.any { it.key == key }
+
+    fun add(key: String, title: String) {
+        if (has(key) || items.size >= MAX_SHORTCUTS) return
+        items = items + Shortcut(key, title)
+        persist()
+    }
+
+    fun remove(key: String) {
+        items = items.filter { it.key != key }
+        persist()
+    }
+
+    fun toggle(key: String, title: String) {
+        if (has(key)) remove(key) else add(key, title)
+    }
+
+    private fun persist() {
+        runCatching {
+            val arr = JSONArray()
+            items.forEach { arr.put(JSONObject().put("key", it.key).put("title", it.title)) }
+            sp?.edit()?.putString("items", arr.toString())?.apply()
+        }
+    }
+}

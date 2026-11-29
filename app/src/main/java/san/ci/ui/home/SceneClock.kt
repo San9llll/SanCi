@@ -1,1 +1,259 @@
-Ly8gQWRhcHRlZCBmcm9tIEFzdGVyIChMeXJhVm9pZC9Bc3RlciwgR1BMLTMuMCkKcGFja2FnZSBzYW4uY2kudWkuaG9tZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmRhdGFiYXNlLkNvbnRlbnRPYnNlcnZlcgppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5TZXR0aW5ncwppbXBvcnQgYW5kcm9pZC50ZXh0LmZvcm1hdC5EYXRlRm9ybWF0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQ2FudmFzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5TdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5wcm9kdWNlU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuU2hhZG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlN0cm9rZUNhcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29uZmlndXJhdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0QWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5UZXh0VW5pdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3AKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQgamF2YS50aW1lLkxvY2FsRGF0ZVRpbWUKaW1wb3J0IGphdmEudGltZS5Mb2NhbFRpbWUKaW1wb3J0IGphdmEudGltZS5mb3JtYXQuRGF0ZVRpbWVGb3JtYXR0ZXIKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwppbXBvcnQga290bGluLm1hdGguc2luCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuVGV4dAoKLyoqIOermeWcqOWjgee6uOS4iueahOWtl++8iOWvuem9kCBBc3RlciDnmoQgU2NlbmVPbldhbGxwYXBlciAvIFNjZW5lVGV4dFNoYWRvd++8iSAqLwpwcml2YXRlIHZhbCBTY2VuZU9uV2FsbHBhcGVyID0gQ29sb3IuV2hpdGUKcHJpdmF0ZSB2YWwgU2NlbmVUZXh0U2hhZG93ID0gU2hhZG93KAogICAgY29sb3IgPSBDb2xvci5CbGFjay5jb3B5KGFscGhhID0gMC4zMmYpLAogICAgb2Zmc2V0ID0gT2Zmc2V0KDBmLCAxLjVmKSwKICAgIGJsdXJSYWRpdXMgPSA2ZiwKKQoKcHJpdmF0ZSB2YWwgQ2xvY2tGb3JtYXR0ZXJIb3VyID0gRGF0ZVRpbWVGb3JtYXR0ZXIub2ZQYXR0ZXJuKCJISCIpCnByaXZhdGUgdmFsIENsb2NrRm9ybWF0dGVySG91cjEyID0gRGF0ZVRpbWVGb3JtYXR0ZXIub2ZQYXR0ZXJuKCJoIikKcHJpdmF0ZSB2YWwgQ2xvY2tGb3JtYXR0ZXJNaW51dGUgPSBEYXRlVGltZUZvcm1hdHRlci5vZlBhdHRlcm4oIm1tIikKcHJpdmF0ZSB2YWwgQ2xvY2tGb3JtYXR0ZXJUaW1lID0gRGF0ZVRpbWVGb3JtYXR0ZXIub2ZQYXR0ZXJuKCJISDptbSIpCnByaXZhdGUgdmFsIENsb2NrRm9ybWF0dGVyVGltZTEyID0gRGF0ZVRpbWVGb3JtYXR0ZXIub2ZQYXR0ZXJuKCJoOm1tIikKCi8qKiDljZXni6znmoTlsI/ml7bvvIzmjIkgW2lzMjRIb3VyXSDnmoTlvaLnirYgKi8KZnVuIHNjZW5lSG91clRleHQodGltZTogTG9jYWxUaW1lLCBpczI0SG91cjogQm9vbGVhbik6IFN0cmluZyA9CiAgICB0aW1lLmZvcm1hdChpZiAoaXMyNEhvdXIpIENsb2NrRm9ybWF0dGVySG91ciBlbHNlIENsb2NrRm9ybWF0dGVySG91cjEyKQoKLyoqIOWujOaVtOaXtumXtO+8jOaMiSBbaXMyNEhvdXJdIOeahOW9oueKtiAqLwpmdW4gc2NlbmVUaW1lVGV4dCh0aW1lOiBMb2NhbFRpbWUsIGlzMjRIb3VyOiBCb29sZWFuKTogU3RyaW5nID0KICAgIHRpbWUuZm9ybWF0KGlmIChpczI0SG91cikgQ2xvY2tGb3JtYXR0ZXJUaW1lIGVsc2UgQ2xvY2tGb3JtYXR0ZXJUaW1lMTIpCgovKiog5LiK5LiL5Y2I77yMMjQg5bCP5pe25Yi25LiL5pivIG51bGzvvIjpgqPkuKrmlbDlrZflt7Lnu4/or7TlrozkuobvvIkgKi8KZnVuIHNjZW5lTWVyaWRpZW1UZXh0KHRpbWU6IExvY2FsVGltZSwgaXMyNEhvdXI6IEJvb2xlYW4sIGxvY2FsZTogTG9jYWxlKTogU3RyaW5nPyA9CiAgICBpZiAoaXMyNEhvdXIpIG51bGwgZWxzZSB0aW1lLmZvcm1hdChEYXRlVGltZUZvcm1hdHRlci5vZlBhdHRlcm4oImEiLCBsb2NhbGUpKQoKLyoqCiAqIOaJi+acuuivu+S4jeivuyAxMiDlsI/ml7bliLbjgILov5nmmK/nlKjmiLfog73lnKjlnLrmma/lt7Lnu4/mmL7npLrnnYDnmoTml7blgJnpmo/miYvmlLnnmoTorr7nva7vvIwKICog5omA5Lul5piv55uv552A5a6D6ICM5LiN5piv5Zyo57uE5ZCI5pe26K+75LiA5qyh44CCCiAqLwpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biByZW1lbWJlclN5c3RlbTI0SG91cigpOiBCb29sZWFuIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhciBpczI0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoRGF0ZUZvcm1hdC5pczI0SG91ckZvcm1hdChjb250ZXh0KSkgfQogICAgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkRpc3Bvc2FibGVFZmZlY3QoY29udGV4dCkgewogICAgICAgIHZhbCBvYnNlcnZlciA9IG9iamVjdCA6IENvbnRlbnRPYnNlcnZlcihIYW5kbGVyKExvb3Blci5nZXRNYWluTG9vcGVyKCkpKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkNoYW5nZShzZWxmQ2hhbmdlOiBCb29sZWFuKSB7CiAgICAgICAgICAgICAgICBpczI0ID0gRGF0ZUZvcm1hdC5pczI0SG91ckZvcm1hdChjb250ZXh0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCByZWdpc3RlcmVkID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5yZWdpc3RlckNvbnRlbnRPYnNlcnZlcigKICAgICAgICAgICAgICAgIFNldHRpbmdzLlN5c3RlbS5nZXRVcmlGb3IoU2V0dGluZ3MuU3lzdGVtLlRJTUVfMTJfMjQpLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICBvYnNlcnZlciwKICAgICAgICAgICAgKQogICAgICAgIH0uaXNTdWNjZXNzCiAgICAgICAgb25EaXNwb3NlIHsKICAgICAgICAgICAgaWYgKHJlZ2lzdGVyZWQpIHsKICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgY29udGV4dC5jb250ZW50UmVzb2x2ZXIudW5yZWdpc3RlckNvbnRlbnRPYnNlcnZlcihvYnNlcnZlcikgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIGlzMjQKfQoKLyoqCiAqIOWcuuaZr+aXtumSn+OAguWbm+enjeW9oueKtuW3ruWIq+aYr+ecn+W3ruWIq++8jOiAjOS4jeaYr+S4gOS4quiuvuiuoeWKoOWHoOS4quW8gOWFs++8mgogKiDkuKTooYzmlbDlrZcgLyDljZXooYzmlbDlrZcgLyDmjIfpkoggLyDlj6rnlLvml6XmnJ/jgIIKICovCkBDb21wb3NhYmxlCmZ1biBTY2VuZUNsb2NrKHN0eWxlOiBzYW4uY2kudWkudGhlbWUuQ2xvY2tTdHlsZSwgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpIHsKICAgIHZhbCBub3cgYnkgcHJvZHVjZVN0YXRlKGluaXRpYWxWYWx1ZSA9IExvY2FsRGF0ZVRpbWUubm93KCksIGtleTEgPSBVbml0KSB7CiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgdmFsdWUgPSBMb2NhbERhdGVUaW1lLm5vdygpCiAgICAgICAgICAgIGRlbGF5KDIwXzAwMCkKICAgICAgICB9CiAgICB9CiAgICB2YWwgbG9jYWxlID0gTG9jYWxDb25maWd1cmF0aW9uLmN1cnJlbnQubG9jYWxlc1swXQogICAgdmFsIGlzMjRIb3VyID0gcmVtZW1iZXJTeXN0ZW0yNEhvdXIoKQogICAgdmFsIHdlZWtkYXkgPSByZW1lbWJlcihub3cuZGF5T2ZXZWVrLCBsb2NhbGUpIHsKICAgICAgICBub3cuZGF5T2ZXZWVrLmdldERpc3BsYXlOYW1lKGphdmEudGltZS5mb3JtYXQuVGV4dFN0eWxlLlNIT1JULCBsb2NhbGUpCiAgICB9CiAgICB2YWwgZGF0ZSA9IHJlbWVtYmVyKG5vdy50b0xvY2FsRGF0ZSgpLCBsb2NhbGUpIHsgc2NlbmVEYXRlKG5vdywgbG9jYWxlKSB9CiAgICB2YWwgaG91ciA9IHJlbWVtYmVyKG5vdywgaXMyNEhvdXIpIHsgc2NlbmVIb3VyVGV4dChub3cudG9Mb2NhbFRpbWUoKSwgaXMyNEhvdXIpIH0KICAgIHZhbCB0aW1lID0gcmVtZW1iZXIobm93LCBpczI0SG91cikgeyBzY2VuZVRpbWVUZXh0KG5vdy50b0xvY2FsVGltZSgpLCBpczI0SG91cikgfQogICAgdmFsIG1lcmlkaWVtID0gcmVtZW1iZXIobm93LCBpczI0SG91ciwgbG9jYWxlKSB7CiAgICAgICAgc2NlbmVNZXJpZGllbVRleHQobm93LnRvTG9jYWxUaW1lKCksIGlzMjRIb3VyLCBsb2NhbGUpCiAgICB9CiAgICAvLyAxMiDlsI/ml7bliLblpJrkuIDku7bkuovopoHor7TvvIzogIzov5nmnaHnq5bmjpLlvojnqoTvvIzloZ7kuI3ov5vmlbDlrZfpgqPkuIDooYzvvJsKICAgIC8vIOS6juaYr+Wug+i3n+aXpeacn+W5tuaOkiDigJTigJQg5Zub56eN5qC35a2Q6YeM5pyJ5LiJ56eN5pys5p2l5bCx5Zyo5pWw5a2X5LiL6Z2i55S75pel5pyf44CCCiAgICB2YWwgZGF0ZUxpbmUgPSBpZiAobWVyaWRpZW0gPT0gbnVsbCkgZGF0ZSBlbHNlIG1lcmlkaWVtICsgIiAiICsgZGF0ZQoKICAgIENvbHVtbigKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5LAogICAgKSB7CiAgICAgICAgd2hlbiAoc3R5bGUpIHsKICAgICAgICAgICAgc2FuLmNpLnVpLnRoZW1lLkNsb2NrU3R5bGUuU3RhY2tlZCAtPiB7CiAgICAgICAgICAgICAgICBpZiAobWVyaWRpZW0gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIFNjZW5lQ2xvY2tMaW5lKG1lcmlkaWVtLCAxMS5zcCwgYWxwaGEgPSAwLjgyZikKICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDQuZHApKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgU2NlbmVDbG9ja0xpbmUoaG91ciwgMzAuc3ApCiAgICAgICAgICAgICAgICBCb3goCiAgICAgICAgICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSA2LmRwKQogICAgICAgICAgICAgICAgICAgICAgICAud2lkdGgoMTYuZHApCiAgICAgICAgICAgICAgICAgICAgICAgIC5oZWlnaHQoMS5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoU2NlbmVPbldhbGxwYXBlci5jb3B5KGFscGhhID0gMC40MmYpKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgU2NlbmVDbG9ja0xpbmUobm93LmZvcm1hdChDbG9ja0Zvcm1hdHRlck1pbnV0ZSksIDMwLnNwKQogICAgICAgICAgICB9CgogICAgICAgICAgICBzYW4uY2kudWkudGhlbWUuQ2xvY2tTdHlsZS5JbmxpbmUgLT4gewogICAgICAgICAgICAgICAgU2NlbmVDbG9ja0xpbmUodGltZSwgMjIuc3ApCiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDQuZHApKQogICAgICAgICAgICAgICAgU2NlbmVDbG9ja0xpbmUoZGF0ZUxpbmUsIDExLnNwLCBhbHBoYSA9IDAuODJmKQogICAgICAgICAgICB9CgogICAgICAgICAgICBzYW4uY2kudWkudGhlbWUuQ2xvY2tTdHlsZS5BbmFsb2cgLT4gewogICAgICAgICAgICAgICAgU2NlbmVDbG9ja0RpYWwobm93LnRvTG9jYWxUaW1lKCkpCiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDYuZHApKQogICAgICAgICAgICAgICAgU2NlbmVDbG9ja0xpbmUoZGF0ZUxpbmUsIDExLnNwLCBhbHBoYSA9IDAuODJmKQogICAgICAgICAgICB9CgogICAgICAgICAgICBzYW4uY2kudWkudGhlbWUuQ2xvY2tTdHlsZS5EYXRlIC0+IHsKICAgICAgICAgICAgICAgIFNjZW5lQ2xvY2tMaW5lKHdlZWtkYXksIDIwLnNwKQogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgyLmRwKSkKICAgICAgICAgICAgICAgIFNjZW5lQ2xvY2tMaW5lKGRhdGUsIDExLnNwLCBhbHBoYSA9IDAuODJmKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKioKICog5pe26ZKf55qE5LiA6KGM44CC5a6D5Y2g5ruh5pW05p2h5a695bqm77yM5aW96K6p6ZW/5pel5pyf6KKr5oiq5pat6ICM5LiN5piv55S75Yiw5Yir5Lq66Lqr5LiK77yMCiAqIOS5n+WboOatpOaYr+WxheS4reeahOOAggogKi8KQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU2NlbmVDbG9ja0xpbmUodGV4dDogU3RyaW5nLCBmb250U2l6ZTogVGV4dFVuaXQsIGFscGhhOiBGbG9hdCA9IDAuOTZmKSB7CiAgICBUZXh0KAogICAgICAgIHRleHQgPSB0ZXh0LAogICAgICAgIHN0eWxlID0gVGV4dFN0eWxlKAogICAgICAgICAgICBmb250U2l6ZSA9IGZvbnRTaXplLAogICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5MaWdodCwKICAgICAgICAgICAgY29sb3IgPSBTY2VuZU9uV2FsbHBhcGVyLmNvcHkoYWxwaGEgPSBhbHBoYSksCiAgICAgICAgICAgIHNoYWRvdyA9IFNjZW5lVGV4dFNoYWRvdywKICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICApLAogICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgKQp9CgovKioKICog5LiA5Z2X6KGo55uY77ya5LiA5ZyI5reh5reh55qE546v44CB5Zub5Liq5Yi75bqm44CB5Lik5qC55oyH6ZKI44CCCiAqIOeOr+WSjOWIu+W6pumDveWOi+W+l+W+iOi9u++8jOi/meagt+ecn+ato+eUqOadpeivu+aXtumXtOeahOaMh+mSiOaJjeaYr+aVtOWdl+ihqOS4iuWUr+S4gOWunueahOS4nOilv+OAggogKi8KQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU2NlbmVDbG9ja0RpYWwodGltZTogTG9jYWxUaW1lKSB7CiAgICBDYW52YXMoTW9kaWZpZXIuc2l6ZSg0Ni5kcCkpIHsKICAgICAgICB2YWwgcmluZyA9IDEuNC5kcC50b1B4KCkKICAgICAgICB2YWwgcmFkaXVzID0gc2l6ZS5taW5EaW1lbnNpb24gLyAyZiAtIHJpbmcKICAgICAgICB2YWwgY2VudGVyID0gT2Zmc2V0KHNpemUud2lkdGggLyAyZiwgc2l6ZS5oZWlnaHQgLyAyZikKCiAgICAgICAgZHJhd0NpcmNsZSgKICAgICAgICAgICAgY29sb3IgPSBTY2VuZU9uV2FsbHBhcGVyLmNvcHkoYWxwaGEgPSAwLjVmKSwKICAgICAgICAgICAgcmFkaXVzID0gcmFkaXVzLAogICAgICAgICAgICBjZW50ZXIgPSBjZW50ZXIsCiAgICAgICAgICAgIHN0eWxlID0gU3Ryb2tlKHdpZHRoID0gcmluZyksCiAgICAgICAgKQogICAgICAgIHJlcGVhdCg0KSB7IGluZGV4IC0+CiAgICAgICAgICAgIHZhbCBhbmdsZSA9IE1hdGgudG9SYWRpYW5zKChpbmRleCAqIDkwZiAtIDkwZikudG9Eb3VibGUoKSkKICAgICAgICAgICAgZHJhd0NpcmNsZSgKICAgICAgICAgICAgICAgIGNvbG9yID0gU2NlbmVPbldhbGxwYXBlci5jb3B5KGFscGhhID0gMC41NWYpLAogICAgICAgICAgICAgICAgcmFkaXVzID0gMS5kcC50b1B4KCksCiAgICAgICAgICAgICAgICBjZW50ZXIgPSBjZW50ZXIgKyBPZmZzZXQoCiAgICAgICAgICAgICAgICAgICAgKGNvcyhhbmdsZSkgKiAocmFkaXVzIC0gNS5kcC50b1B4KCkpKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICAgICAgKHNpbihhbmdsZSkgKiAocmFkaXVzIC0gNS5kcC50b1B4KCkpKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICAvLyDml7bpkojot5/nnYDliIbpkp/mhaLmhaLmjKrvvIzov5nmoLfooajnm5jkuI3kvJrnnIvotbfmnaXlgZzkvY/kuobjgIIKICAgICAgICB2YWwgbWludXRlQW5nbGUgPSBNYXRoLnRvUmFkaWFucygodGltZS5taW51dGUgKiA2ZiAtIDkwZikudG9Eb3VibGUoKSkKICAgICAgICB2YWwgaG91ckFuZ2xlID0gTWF0aC50b1JhZGlhbnMoCiAgICAgICAgICAgICgodGltZS5ob3VyICUgMTIpICogMzBmICsgdGltZS5taW51dGUgKiAwLjVmIC0gOTBmKS50b0RvdWJsZSgpCiAgICAgICAgKQogICAgICAgIGRyYXdMaW5lKAogICAgICAgICAgICBjb2xvciA9IFNjZW5lT25XYWxscGFwZXIuY29weShhbHBoYSA9IDAuOTRmKSwKICAgICAgICAgICAgc3RhcnQgPSBjZW50ZXIsCiAgICAgICAgICAgIGVuZCA9IGNlbnRlciArIE9mZnNldCgKICAgICAgICAgICAgICAgIChjb3MoaG91ckFuZ2xlKSAqIHJhZGl1cyAqIDAuNWYpLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIChzaW4oaG91ckFuZ2xlKSAqIHJhZGl1cyAqIDAuNWYpLnRvRmxvYXQoKSwKICAgICAgICAgICAgKSwKICAgICAgICAgICAgc3Ryb2tlV2lkdGggPSAyLmRwLnRvUHgoKSwKICAgICAgICAgICAgY2FwID0gU3Ryb2tlQ2FwLlJvdW5kLAogICAgICAgICkKICAgICAgICBkcmF3TGluZSgKICAgICAgICAgICAgY29sb3IgPSBTY2VuZU9uV2FsbHBhcGVyLmNvcHkoYWxwaGEgPSAwLjk0ZiksCiAgICAgICAgICAgIHN0YXJ0ID0gY2VudGVyLAogICAgICAgICAgICBlbmQgPSBjZW50ZXIgKyBPZmZzZXQoCiAgICAgICAgICAgICAgICAoY29zKG1pbnV0ZUFuZ2xlKSAqIHJhZGl1cyAqIDAuNzhmKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICAoc2luKG1pbnV0ZUFuZ2xlKSAqIHJhZGl1cyAqIDAuNzhmKS50b0Zsb2F0KCksCiAgICAgICAgICAgICksCiAgICAgICAgICAgIHN0cm9rZVdpZHRoID0gMS41LmRwLnRvUHgoKSwKICAgICAgICAgICAgY2FwID0gU3Ryb2tlQ2FwLlJvdW5kLAogICAgICAgICkKICAgIH0KfQoKLyoqIOaciOWSjOaXpe+8jOaMieaJi+acuuiHquW3seeahOivreiogOWGmSAqLwpwcml2YXRlIGZ1biBzY2VuZURhdGUobm93OiBMb2NhbERhdGVUaW1lLCBsb2NhbGU6IExvY2FsZSk6IFN0cmluZyB7CiAgICB2YWwgcGF0dGVybiA9IERhdGVGb3JtYXQuZ2V0QmVzdERhdGVUaW1lUGF0dGVybihsb2NhbGUsICJNTU1kIikgPzogIk1NTSBkIgogICAgcmV0dXJuIG5vdy5mb3JtYXQoRGF0ZVRpbWVGb3JtYXR0ZXIub2ZQYXR0ZXJuKHBhdHRlcm4sIGxvY2FsZSkpCn0K
+// Adapted from Aster (LyraVoid/Aster, GPL-3.0)
+package san.ci.ui.home
+
+import android.content.Context
+import android.database.ContentObserver
+import android.os.Handler
+import android.os.Looper
+import android.provider.Settings
+import android.text.format.DateFormat
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.State
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.TextUnit
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
+import java.time.LocalDateTime
+import java.time.LocalTime
+import java.time.format.DateTimeFormatter
+import java.util.Locale
+import kotlin.math.cos
+import kotlin.math.sin
+import top.yukonga.miuix.kmp.basic.Text
+
+/** 站在壁纸上的字（对齐 Aster 的 SceneOnWallpaper / SceneTextShadow） */
+private val SceneOnWallpaper = Color.White
+private val SceneTextShadow = Shadow(
+    color = Color.Black.copy(alpha = 0.32f),
+    offset = Offset(0f, 1.5f),
+    blurRadius = 6f,
+)
+
+private val ClockFormatterHour = DateTimeFormatter.ofPattern("HH")
+private val ClockFormatterHour12 = DateTimeFormatter.ofPattern("h")
+private val ClockFormatterMinute = DateTimeFormatter.ofPattern("mm")
+private val ClockFormatterTime = DateTimeFormatter.ofPattern("HH:mm")
+private val ClockFormatterTime12 = DateTimeFormatter.ofPattern("h:mm")
+
+/** 单独的小时，按 [is24Hour] 的形状 */
+fun sceneHourText(time: LocalTime, is24Hour: Boolean): String =
+    time.format(if (is24Hour) ClockFormatterHour else ClockFormatterHour12)
+
+/** 完整时间，按 [is24Hour] 的形状 */
+fun sceneTimeText(time: LocalTime, is24Hour: Boolean): String =
+    time.format(if (is24Hour) ClockFormatterTime else ClockFormatterTime12)
+
+/** 上下午，24 小时制下是 null（那个数字已经说完了） */
+fun sceneMeridiemText(time: LocalTime, is24Hour: Boolean, locale: Locale): String? =
+    if (is24Hour) null else time.format(DateTimeFormatter.ofPattern("a", locale))
+
+/**
+ * 手机读不读 12 小时制。这是用户能在场景已经显示着的时候随手改的设置，
+ * 所以是盯着它而不是在组合时读一次。
+ */
+@Composable
+private fun rememberSystem24Hour(): Boolean {
+    val context = LocalContext.current
+    var is24 by remember { mutableStateOf(DateFormat.is24HourFormat(context)) }
+    androidx.compose.runtime.DisposableEffect(context) {
+        val observer = object : ContentObserver(Handler(Looper.getMainLooper())) {
+            override fun onChange(selfChange: Boolean) {
+                is24 = DateFormat.is24HourFormat(context)
+            }
+        }
+        val registered = runCatching {
+            context.contentResolver.registerContentObserver(
+                Settings.System.getUriFor(Settings.System.TIME_12_24),
+                false,
+                observer,
+            )
+        }.isSuccess
+        onDispose {
+            if (registered) {
+                runCatching { context.contentResolver.unregisterContentObserver(observer) }
+            }
+        }
+    }
+    return is24
+}
+
+/**
+ * 场景时钟。四种形状差别是真差别，而不是一个设计加几个开关：
+ * 两行数字 / 单行数字 / 指针 / 只画日期。
+ */
+@Composable
+fun SceneClock(style: san.ci.ui.theme.ClockStyle, modifier: Modifier = Modifier) {
+    val now by produceState(initialValue = LocalDateTime.now(), key1 = Unit) {
+        while (true) {
+            value = LocalDateTime.now()
+            delay(20_000)
+        }
+    }
+    val locale = LocalConfiguration.current.locales[0]
+    val is24Hour = rememberSystem24Hour()
+    val weekday = remember(now.dayOfWeek, locale) {
+        now.dayOfWeek.getDisplayName(java.time.format.TextStyle.SHORT, locale)
+    }
+    val date = remember(now.toLocalDate(), locale) { sceneDate(now, locale) }
+    val hour = remember(now, is24Hour) { sceneHourText(now.toLocalTime(), is24Hour) }
+    val time = remember(now, is24Hour) { sceneTimeText(now.toLocalTime(), is24Hour) }
+    val meridiem = remember(now, is24Hour, locale) {
+        sceneMeridiemText(now.toLocalTime(), is24Hour, locale)
+    }
+    // 12 小时制多一件事要说，而这条竖排很窄，塞不进数字那一行；
+    // 于是它跟日期并排 —— 四种样子里有三种本来就在数字下面画日期。
+    val dateLine = if (meridiem == null) date else meridiem + " " + date
+
+    Column(
+        modifier = modifier,
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        when (style) {
+            san.ci.ui.theme.ClockStyle.Stacked -> {
+                if (meridiem != null) {
+                    SceneClockLine(meridiem, 11.sp, alpha = 0.82f)
+                    Spacer(Modifier.height(4.dp))
+                }
+                SceneClockLine(hour, 30.sp)
+                Box(
+                    Modifier
+                        .padding(vertical = 6.dp)
+                        .width(16.dp)
+                        .height(1.dp)
+                        .background(SceneOnWallpaper.copy(alpha = 0.42f))
+                )
+                SceneClockLine(now.format(ClockFormatterMinute), 30.sp)
+            }
+
+            san.ci.ui.theme.ClockStyle.Inline -> {
+                SceneClockLine(time, 22.sp)
+                Spacer(Modifier.height(4.dp))
+                SceneClockLine(dateLine, 11.sp, alpha = 0.82f)
+            }
+
+            san.ci.ui.theme.ClockStyle.Analog -> {
+                SceneClockDial(now.toLocalTime())
+                Spacer(Modifier.height(6.dp))
+                SceneClockLine(dateLine, 11.sp, alpha = 0.82f)
+            }
+
+            san.ci.ui.theme.ClockStyle.Date -> {
+                SceneClockLine(weekday, 20.sp)
+                Spacer(Modifier.height(2.dp))
+                SceneClockLine(date, 11.sp, alpha = 0.82f)
+            }
+        }
+    }
+}
+
+/**
+ * 时钟的一行。它占满整条宽度，好让长日期被截断而不是画到别人身上，
+ * 也因此是居中的。
+ */
+@Composable
+private fun SceneClockLine(text: String, fontSize: TextUnit, alpha: Float = 0.96f) {
+    Text(
+        text = text,
+        style = TextStyle(
+            fontSize = fontSize,
+            fontWeight = FontWeight.Light,
+            color = SceneOnWallpaper.copy(alpha = alpha),
+            shadow = SceneTextShadow,
+            textAlign = TextAlign.Center,
+        ),
+        maxLines = 1,
+        overflow = TextOverflow.Ellipsis,
+        modifier = Modifier.fillMaxWidth(),
+    )
+}
+
+/**
+ * 一块表盘：一圈淡淡的环、四个刻度、两根指针。
+ * 环和刻度都压得很轻，这样真正用来读时间的指针才是整块表上唯一实的东西。
+ */
+@Composable
+private fun SceneClockDial(time: LocalTime) {
+    Canvas(Modifier.size(46.dp)) {
+        val ring = 1.4.dp.toPx()
+        val radius = size.minDimension / 2f - ring
+        val center = Offset(size.width / 2f, size.height / 2f)
+
+        drawCircle(
+            color = SceneOnWallpaper.copy(alpha = 0.5f),
+            radius = radius,
+            center = center,
+            style = Stroke(width = ring),
+        )
+        repeat(4) { index ->
+            val angle = Math.toRadians((index * 90f - 90f).toDouble())
+            drawCircle(
+                color = SceneOnWallpaper.copy(alpha = 0.55f),
+                radius = 1.dp.toPx(),
+                center = center + Offset(
+                    (cos(angle) * (radius - 5.dp.toPx())).toFloat(),
+                    (sin(angle) * (radius - 5.dp.toPx())).toFloat(),
+                ),
+            )
+        }
+
+        // 时针跟着分钟慢慢挪，这样表盘不会看起来停住了。
+        val minuteAngle = Math.toRadians((time.minute * 6f - 90f).toDouble())
+        val hourAngle = Math.toRadians(
+            ((time.hour % 12) * 30f + time.minute * 0.5f - 90f).toDouble()
+        )
+        drawLine(
+            color = SceneOnWallpaper.copy(alpha = 0.94f),
+            start = center,
+            end = center + Offset(
+                (cos(hourAngle) * radius * 0.5f).toFloat(),
+                (sin(hourAngle) * radius * 0.5f).toFloat(),
+            ),
+            strokeWidth = 2.dp.toPx(),
+            cap = StrokeCap.Round,
+        )
+        drawLine(
+            color = SceneOnWallpaper.copy(alpha = 0.94f),
+            start = center,
+            end = center + Offset(
+                (cos(minuteAngle) * radius * 0.78f).toFloat(),
+                (sin(minuteAngle) * radius * 0.78f).toFloat(),
+            ),
+            strokeWidth = 1.5.dp.toPx(),
+            cap = StrokeCap.Round,
+        )
+    }
+}
+
+/** 月和日，按手机自己的语言写 */
+private fun sceneDate(now: LocalDateTime, locale: Locale): String {
+    val pattern = DateFormat.getBestDateTimePattern(locale, "MMMd") ?: "MMM d"
+    return now.format(DateTimeFormatter.ofPattern(pattern, locale))
+}

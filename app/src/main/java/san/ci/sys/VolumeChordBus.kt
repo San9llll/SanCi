@@ -1,1 +1,57 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC52aWV3LktleUV2ZW50CgovKioKICog6Z+z6YeP5LiKICsg6Z+z6YeP5LiL44CM5ZCM5pe25oyJ44CN44CCCiAqCiAqIOS4uuS7gOS5iOS4jeWGmeWcqCBBY3Rpdml0eSDnmoQgb25LZXlEb3duIOmHjOebtOaOpeWbnuiwg++8mgogKiDpnIDopoHlroPnmoTlnLDmlrnmmK8gQ29tcG9zZSDnmoTmoJHvvIjlpJblo7PopoHmjInlvZPliY3pobXpnaLlhrPlrprliqDov5jmmK/liKDlv6vmjbfmlrnlvI/vvInvvIwKICog5omA5Lul6L+Z6YeM5Y+q5YGa44CM5Yik5a6a44CN77yM5Yik5a6a5a6M5bm/5pKt5Ye65Y6777yM6LCB5YWz5b+D6LCB5rOo5YaM44CCCiAqCiAqIOS4pOS4qumUrumDveWkhOS6juaMieS4i+eKtuaAgeWwseeul+inpuWPke+8m+inpuWPkeWQjiAxLjIg56eS5YaF5LiN5YaN6Kem5Y+R77yI6Ziy5oyJ5L2P6YeN5aSN77yJ44CCCiAqLwpvYmplY3QgVm9sdW1lQ2hvcmRCdXMgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIERFQk9VTkNFX01TID0gMTIwMEwKCiAgICBwcml2YXRlIHZhbCBsaXN0ZW5lcnMgPSBtdXRhYmxlU2V0T2Y8KCkgLT4gVW5pdD4oKQogICAgcHJpdmF0ZSB2YWwgaGVsZCA9IG11dGFibGVTZXRPZjxJbnQ+KCkKCiAgICBAVm9sYXRpbGUgcHJpdmF0ZSB2YXIgbGFzdEZpcmVBdCA9IDBMCgogICAgZnVuIGFkZExpc3RlbmVyKGw6ICgpIC0+IFVuaXQpIHsKICAgICAgICBsaXN0ZW5lcnMuYWRkKGwpCiAgICB9CgogICAgZnVuIHJlbW92ZUxpc3RlbmVyKGw6ICgpIC0+IFVuaXQpIHsKICAgICAgICBsaXN0ZW5lcnMucmVtb3ZlKGwpCiAgICB9CgogICAgZnVuIGlzVm9sdW1lS2V5KGtleUNvZGU6IEludCk6IEJvb2xlYW4gPQogICAgICAgIGtleUNvZGUgPT0gS2V5RXZlbnQuS0VZQ09ERV9WT0xVTUVfVVAgfHwga2V5Q29kZSA9PSBLZXlFdmVudC5LRVlDT0RFX1ZPTFVNRV9ET1dOCgogICAgLyoqIOeOsOWcqOaMieedgOeahOesrOS4gOS4qumfs+mHj+mUru+8iOayoeacieWwseaYryAw77yJICovCiAgICBmdW4gZmlyc3RLZXlIZWxkKCk6IEludCA9IGhlbGQuZmlyc3RPck51bGwoKSA/OiAwCgogICAgLyoqIOi/lOWbniB0cnVlID0g6L+Z5LiA5LiL6KKr5ZCD5o6J5LqG77yM5LiN6KaB5YaN5Y676LCD6Z+z6YePICovCiAgICBmdW4gb25LZXlEb3duKGtleUNvZGU6IEludCk6IEJvb2xlYW4gewogICAgICAgIGlmICghaXNWb2x1bWVLZXkoa2V5Q29kZSkpIHJldHVybiBmYWxzZQogICAgICAgIGhlbGQuYWRkKGtleUNvZGUpCiAgICAgICAgaWYgKGhlbGQuc2l6ZSA8IDIpIHJldHVybiBmYWxzZQogICAgICAgIGhlbGQuY2xlYXIoKQogICAgICAgIHZhbCBub3cgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIGlmIChub3cgLSBsYXN0RmlyZUF0IDwgREVCT1VOQ0VfTVMpIHJldHVybiB0cnVlCiAgICAgICAgbGFzdEZpcmVBdCA9IG5vdwogICAgICAgIGxpc3RlbmVycy50b0xpc3QoKS5mb3JFYWNoIHsgcnVuQ2F0Y2hpbmcgeyBpdCgpIH0gfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIG9uS2V5VXAoa2V5Q29kZTogSW50KSB7CiAgICAgICAgaGVsZC5yZW1vdmUoa2V5Q29kZSkKICAgIH0KCiAgICBmdW4gY2xlYXIoKSB7CiAgICAgICAgaGVsZC5jbGVhcigpCiAgICB9Cn0K
+package san.ci.sys
+
+import android.view.KeyEvent
+
+/**
+ * 音量上 + 音量下「同时按」。
+ *
+ * 为什么不写在 Activity 的 onKeyDown 里直接回调：
+ * 需要它的地方是 Compose 的树（外壳要按当前页面决定加还是删快捷方式），
+ * 所以这里只做「判定」，判定完广播出去，谁关心谁注册。
+ *
+ * 两个键都处于按下状态就算触发；触发后 1.2 秒内不再触发（防按住重复）。
+ */
+object VolumeChordBus {
+
+    private const val DEBOUNCE_MS = 1200L
+
+    private val listeners = mutableSetOf<() -> Unit>()
+    private val held = mutableSetOf<Int>()
+
+    @Volatile private var lastFireAt = 0L
+
+    fun addListener(l: () -> Unit) {
+        listeners.add(l)
+    }
+
+    fun removeListener(l: () -> Unit) {
+        listeners.remove(l)
+    }
+
+    fun isVolumeKey(keyCode: Int): Boolean =
+        keyCode == KeyEvent.KEYCODE_VOLUME_UP || keyCode == KeyEvent.KEYCODE_VOLUME_DOWN
+
+    /** 现在按着的第一个音量键（没有就是 0） */
+    fun firstKeyHeld(): Int = held.firstOrNull() ?: 0
+
+    /** 返回 true = 这一下被吃掉了，不要再去调音量 */
+    fun onKeyDown(keyCode: Int): Boolean {
+        if (!isVolumeKey(keyCode)) return false
+        held.add(keyCode)
+        if (held.size < 2) return false
+        held.clear()
+        val now = System.currentTimeMillis()
+        if (now - lastFireAt < DEBOUNCE_MS) return true
+        lastFireAt = now
+        listeners.toList().forEach { runCatching { it() } }
+        return true
+    }
+
+    fun onKeyUp(keyCode: Int) {
+        held.remove(keyCode)
+    }
+
+    fun clear() {
+        held.clear()
+    }
+}

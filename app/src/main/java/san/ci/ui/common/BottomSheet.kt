@@ -1,1 +1,118 @@
-cGFja2FnZSBzYW4uY2kudWkuY29tbW9uCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5GYXN0T3V0U2xvd0luRWFzaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnR3ZWVuCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmludGVyYWN0aW9uLk11dGFibGVJbnRlcmFjdGlvblNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtblNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuV2luZG93SW5zZXRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQubmF2aWdhdGlvbkJhcnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aW5kb3dJbnNldHNQYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuYW5pbWF0ZUZsb2F0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuVGV4dAppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLnRoZW1lLk1pdWl4VGhlbWUKCi8qKgogKiDku47kuIvpnaLmu5Hlh7rmnaXnmoTpnaLmnb/jgIIKICoKICog55So5oi35piO56Gu6KaBIueCueWHu+WQjuS7juS4i+aWuea7keWHuiLvvIjmqKHlnovpgInmi6nvvInvvIzmiYDku6Xnu5/kuIDlgZrmiJDov5nkuIDkuKrnu4Tku7bvvJoKICog6IOM5pmv5Y6L5pqXICsg5bqV6YOo5LiA5byg5ZyG6KeS5Y2h54mH77yM5LuO5LiL5b6A5LiK5ruR6L+b5p2l44CCCiAqIOmrmOW6puacieS4iumZkO+8jOmHjOmdouiHquW3sea7muOAggogKi8KQENvbXBvc2FibGUKZnVuIEJvdHRvbVNoZWV0KAogICAgdGl0bGU6IFN0cmluZywKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKICAgIG1heEhlaWdodDogYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwID0gNDYwLmRwLAogICAgY29udGVudDogQENvbXBvc2FibGUgQ29sdW1uU2NvcGUuKCkgLT4gVW5pdCwKKSB7CiAgICB2YXIgc2hvd24gYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgeyBzaG93biA9IHRydWUgfQoKICAgIHZhbCBvZmZzZXQgYnkgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5hbmltYXRlRmxvYXRBc1N0YXRlKAogICAgICAgIHRhcmdldFZhbHVlID0gaWYgKHNob3duKSAwZiBlbHNlIDFmLAogICAgICAgIGFuaW1hdGlvblNwZWMgPSB0d2VlbigyODAsIGVhc2luZyA9IEZhc3RPdXRTbG93SW5FYXNpbmcpLAogICAgICAgIGxhYmVsID0gInNoZWV0IiwKICAgICkKCiAgICBCb3goCiAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgLmJhY2tncm91bmQoQ29sb3IuQmxhY2suY29weShhbHBoYSA9IDAuNDJmICogKDFmIC0gb2Zmc2V0KSkpCiAgICAgICAgICAgIC5jbGlja2FibGUoCiAgICAgICAgICAgICAgICBpbnRlcmFjdGlvblNvdXJjZSA9IHJlbWVtYmVyIHsgTXV0YWJsZUludGVyYWN0aW9uU291cmNlKCkgfSwKICAgICAgICAgICAgICAgIGluZGljYXRpb24gPSBudWxsLAogICAgICAgICAgICApIHsgb25EaXNtaXNzKCkgfSwKICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkJvdHRvbUNlbnRlciwKICAgICkgewogICAgICAgIENvbHVtbigKICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgLnNsaWRlVXAob2Zmc2V0KQogICAgICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5lclNoYXBlKHRvcFN0YXJ0ID0gMjAuZHAsIHRvcEVuZCA9IDIwLmRwKSkKICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKE1pdWl4VGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZSkKICAgICAgICAgICAgICAgIC5jbGlja2FibGUoCiAgICAgICAgICAgICAgICAgICAgaW50ZXJhY3Rpb25Tb3VyY2UgPSByZW1lbWJlciB7IE11dGFibGVJbnRlcmFjdGlvblNvdXJjZSgpIH0sCiAgICAgICAgICAgICAgICAgICAgaW5kaWNhdGlvbiA9IG51bGwsCiAgICAgICAgICAgICAgICApIHsgfQogICAgICAgICAgICAgICAgLndpbmRvd0luc2V0c1BhZGRpbmcoV2luZG93SW5zZXRzLm5hdmlnYXRpb25CYXJzKQogICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDE0LmRwKSwKICAgICAgICApIHsKICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgICAgIFRleHQodGl0bGUsIGZvbnRTaXplID0gMTYuc3AsIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkKQogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndlaWdodCgxZikpCiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICLmlLbotbciLAogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuNS5zcCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1pdWl4VGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZSg1MCkpCiAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgeyBvbkRpc21pc3MoKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxMC5kcCwgdmVydGljYWwgPSA0LmRwKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDEwLmRwKSkKICAgICAgICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0SW4obWF4ID0gbWF4SGVpZ2h0KQogICAgICAgICAgICAgICAgICAgIC52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpLAogICAgICAgICAgICAgICAgY29udGVudCA9IGNvbnRlbnQsCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCi8qKiDnlKjkuIDkuKrnroDljZXnmoQgdHJhbnNsYXRlIOWBmua7keWFpSDigJTigJQg55u05o6l6LCDIGdyYXBoaWNzTGF5ZXLvvIzliKvnu5UgKi8KcHJpdmF0ZSBmdW4gTW9kaWZpZXIuc2xpZGVVcChvZmZzZXRGcmFjdGlvbjogRmxvYXQpOiBNb2RpZmllciA9IHRoaXMudGhlbigKICAgIE1vZGlmaWVyLmdyYXBoaWNzTGF5ZXIgewogICAgICAgIHRyYW5zbGF0aW9uWSA9IG9mZnNldEZyYWN0aW9uICogMTIwMGYKICAgIH0KKQo=
+package san.ci.ui.common
+
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import top.yukonga.miuix.kmp.basic.Text
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/**
+ * 从下面滑出来的面板。
+ *
+ * 用户明确要"点击后从下方滑出"（模型选择），所以统一做成这一个组件：
+ * 背景压暗 + 底部一张圆角卡片，从下往上滑进来。
+ * 高度有上限，里面自己滚。
+ */
+@Composable
+fun BottomSheet(
+    title: String,
+    onDismiss: () -> Unit,
+    maxHeight: androidx.compose.ui.unit.Dp = 460.dp,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    var shown by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) { shown = true }
+
+    val offset by androidx.compose.animation.core.animateFloatAsState(
+        targetValue = if (shown) 0f else 1f,
+        animationSpec = tween(280, easing = FastOutSlowInEasing),
+        label = "sheet",
+    )
+
+    Box(
+        Modifier
+            .fillMaxSize()
+            .background(Color.Black.copy(alpha = 0.42f * (1f - offset)))
+            .clickable(
+                interactionSource = remember { MutableInteractionSource() },
+                indication = null,
+            ) { onDismiss() },
+        contentAlignment = Alignment.BottomCenter,
+    ) {
+        Column(
+            Modifier
+                .fillMaxWidth()
+                .slideUp(offset)
+                .clip(RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp))
+                .background(MiuixTheme.colorScheme.surface)
+                .clickable(
+                    interactionSource = remember { MutableInteractionSource() },
+                    indication = null,
+                ) { }
+                .windowInsetsPadding(WindowInsets.navigationBars)
+                .padding(horizontal = 16.dp, vertical = 14.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(title, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.weight(1f))
+                Text(
+                    "收起",
+                    fontSize = 12.5.sp,
+                    color = MiuixTheme.colorScheme.primary,
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(50))
+                        .clickable { onDismiss() }
+                        .padding(horizontal = 10.dp, vertical = 4.dp),
+                )
+            }
+            Spacer(Modifier.height(10.dp))
+            Column(
+                Modifier
+                    .fillMaxWidth()
+                    .heightIn(max = maxHeight)
+                    .verticalScroll(rememberScrollState()),
+                content = content,
+            )
+        }
+    }
+}
+
+/** 用一个简单的 translate 做滑入 —— 直接调 graphicsLayer，别绕 */
+private fun Modifier.slideUp(offsetFraction: Float): Modifier = this.then(
+    Modifier.graphicsLayer {
+        translationY = offsetFraction * 1200f
+    }
+)

@@ -1,1 +1,78 @@
-Ly8gQWRhcHRlZCBmcm9tIEFzdGVyIChMeXJhVm9pZC9Bc3RlciwgR1BMLTMuMCkKcGFja2FnZSBzYW4uY2kudWkuaG9tZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5iYXNpYy5UZXh0CmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAudGhlbWUuTWl1aXhUaGVtZQoKLyoqCiAqIOmmlumhteeahOeKtuaAgeadoSDigJTigJQg5a+56b2QIEFzdGVyIOeahCBTY2VuZVN0YXR1c1N0cmlw77yaCiAqIOS4pOWIl+W5tuaOku+8jOS4remXtOS4gOadoSAxZHAg5a6944CBMzBkcCDpq5jnmoTnq5bnur/vvIzliJfnmoTmoIfpopjlhajlpKflhpnotbAgZm9vdG5vdGUx44CB5YC86LWwIGJvZHkx44CCCiAqLwpAQ29tcG9zYWJsZQpmdW4gU2NlbmVTdGF0dXNTdHJpcCgKICAgIGxlZnRUaXRsZTogU3RyaW5nLAogICAgbGVmdFZhbHVlOiBTdHJpbmcsCiAgICByaWdodFRpdGxlOiBTdHJpbmcsCiAgICByaWdodFZhbHVlOiBTdHJpbmcsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKKSB7CiAgICBSb3coCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5wYWRkaW5nKHZlcnRpY2FsID0gNC5kcCksCiAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICkgewogICAgICAgIFNjZW5lU3RhdHVzQ29sdW1uKAogICAgICAgICAgICB0aXRsZSA9IGxlZnRUaXRsZSwKICAgICAgICAgICAgdmFsdWUgPSBsZWZ0VmFsdWUsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICApCiAgICAgICAgQm94KAogICAgICAgICAgICBNb2RpZmllcgogICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE0LmRwKQogICAgICAgICAgICAgICAgLndpZHRoKDEuZHApCiAgICAgICAgICAgICAgICAuaGVpZ2h0KDMwLmRwKQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5kaXZpZGVyTGluZSkKICAgICAgICApCiAgICAgICAgU2NlbmVTdGF0dXNDb2x1bW4oCiAgICAgICAgICAgIHRpdGxlID0gcmlnaHRUaXRsZSwKICAgICAgICAgICAgdmFsdWUgPSByaWdodFZhbHVlLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksCiAgICAgICAgKQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBTY2VuZVN0YXR1c0NvbHVtbigKICAgIHRpdGxlOiBTdHJpbmcsCiAgICB2YWx1ZTogU3RyaW5nLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAgQ29sdW1uKG1vZGlmaWVyKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHRpdGxlLnVwcGVyY2FzZSgpLAogICAgICAgICAgICBzdHlsZSA9IE1pdWl4VGhlbWUudGV4dFN0eWxlcy5mb290bm90ZTEsCiAgICAgICAgICAgIGNvbG9yID0gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50U3VtbWFyeSwKICAgICAgICAgICAgbWF4TGluZXMgPSAxLAogICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICApCiAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgzLmRwKSkKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gdmFsdWUsCiAgICAgICAgICAgIHN0eWxlID0gTWl1aXhUaGVtZS50ZXh0U3R5bGVzLmJvZHkxLAogICAgICAgICAgICBtYXhMaW5lcyA9IDIsCiAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICkKICAgIH0KfQo=
+// Adapted from Aster (LyraVoid/Aster, GPL-3.0)
+package san.ci.ui.home
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import top.yukonga.miuix.kmp.basic.Text
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/**
+ * 首页的状态条 —— 对齐 Aster 的 SceneStatusStrip：
+ * 两列并排，中间一条 1dp 宽、30dp 高的竖线，列的标题全大写走 footnote1、值走 body1。
+ */
+@Composable
+fun SceneStatusStrip(
+    leftTitle: String,
+    leftValue: String,
+    rightTitle: String,
+    rightValue: String,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier = modifier.padding(vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        SceneStatusColumn(
+            title = leftTitle,
+            value = leftValue,
+            modifier = Modifier.weight(1f),
+        )
+        Box(
+            Modifier
+                .padding(horizontal = 14.dp)
+                .width(1.dp)
+                .height(30.dp)
+                .background(MiuixTheme.colorScheme.dividerLine)
+        )
+        SceneStatusColumn(
+            title = rightTitle,
+            value = rightValue,
+            modifier = Modifier.weight(1f),
+        )
+    }
+}
+
+@Composable
+private fun SceneStatusColumn(
+    title: String,
+    value: String,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier) {
+        Text(
+            text = title.uppercase(),
+            style = MiuixTheme.textStyles.footnote1,
+            color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+        Spacer(Modifier.height(3.dp))
+        Text(
+            text = value,
+            style = MiuixTheme.textStyles.body1,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+}

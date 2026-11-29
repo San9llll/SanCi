@@ -1,1 +1,109 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYWdwLmFwcCkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkKfQoKYW5kcm9pZCB7CiAgICBuYW1lc3BhY2UgPSAic2FuLmNpIgogICAgY29tcGlsZVNkayA9IDM3CgogICAgLy8g57uI56uv6KaB55yfIFBUWe+8jOWPquiDvemdoCBuYXRpdmUg6YeM55qEIGZvcmtwdHkKCiAgICBkZWZhdWx0Q29uZmlnIHsKICAgICAgICBhcHBsaWNhdGlvbklkID0gInNhbi5jaSIKICAgICAgICBtaW5TZGsgPSAyNgogICAgICAgIC8vIOaVheaEj+eVmeWcqCAyOO+8mkFuZHJvaWQgMTAg6LW377yMdGFyZ2V0U2RrPj0yOSDnmoQgYXBwIOemgeatoiBleGVjIOiHquW3seeahOaVsOaNruebruW9le+8jAogICAgICAgIC8vIOmCoyB0ZXJtdXgg55qE5LqM6L+b5Yi277yI5YWo5ZyoICRQUkVGSVgvYmluIOS4i++8ieWwseS4gOS4qumDvei3keS4jei1t+adpeOAggogICAgICAgIC8vIHRlcm11eCDlrpjmlrnkuZ/mmK/ov5nkuYjnu5XnmoTvvIzku6Pku7fmmK/kuIrkuI3kuoYgUGxheeOAggogICAgICAgIHRhcmdldFNkayA9IDI4CgogICAgICAgIC8vIOeJiOacrOWPt+inhOWIme+8iOS7jiAxLjAwLjAg6LW377yJ77yadmVyc2lvbk5hbWUg5pivICIxLlhYLjAi77yMdmVyc2lvbkNvZGUg5bCx5pivIDEwMCArIFhY44CCCiAgICAgICAgLy8gICAxLjAwLjAg4oaSIDEwMCAgICAxLjAxLjAg4oaSIDEwMSAgICAxLjAyLjAg4oaSIDEwMiDigKbigKYKICAgICAgICAvLyB0YWcg5omT5oiQIHYxLlhY77yIVXBkYXRlQ2hlY2tlci5pc05ld2VyIOaMiSAiLiIg6YCQ5q615q+U5pWw5a2X77yMCiAgICAgICAgLy8gIjEuMDEiIOWSjCAiMS4wMS4wIiDmr5Tlh7rmnaXmmK/nm7jnrYnvvIzkuI3kvJror6/miqXmnInmlrDniYjvvInjgIIKICAgICAgICB2ZXJzaW9uQ29kZSA9MTExCiAgICAgICAgdmVyc2lvbk5hbWUgPSAiMS4xMS4wIgoKICAgICAgICAvLyDlj6rmiZMgYXJtNjQtdjhh44CCCiAgICAgICAgLy8g5LiA5p2l5py65Zmo5bCx5pivIGFybTY077yM5aSa5bim5Yir55qEIEFCSSDnuq/lsZ7nmb3ljaDkvZPnp6/vvJsKICAgICAgICAvLyDkuozmnaUgQW5kcm9pZCAxNSsg5a+5IG5hdGl2ZSDlupPmnIkgMTZLQiBwYWdlIHNpemUg6KaB5rGC77yMCiAgICAgICAgLy8g5re36L+b5pen55qE5YW25a6DIEFCSSDlupPmnIDlrrnmmJPlnKjlkK/liqjml7bngrjlnKjov5nlhL/jgIIKICAgICAgICBuZGsgewogICAgICAgICAgICBhYmlGaWx0ZXJzICs9IGxpc3RPZigiYXJtNjQtdjhhIikKICAgICAgICB9CiAgICB9CgogICAgYnVpbGRUeXBlcyB7CiAgICAgICAgZGVidWcgewogICAgICAgICAgICAvLyDluKbml6Xlv5fnmoTpgqPniYjvvIzljIXlkI3lpJrkuIDlsYLvvIzlj6/ku6XlkozmraPlvI/niYjoo4XlnKjlkIzkuIDlj7DmiYvmnLrkuIoKICAgICAgICAgICAgYXBwbGljYXRpb25JZFN1ZmZpeCA9ICIuZGVidWciCiAgICAgICAgICAgIHZlcnNpb25OYW1lU3VmZml4ID0gIi1kZWJ1ZyIKICAgICAgICAgICAgYnVpbGRDb25maWdGaWVsZCgiYm9vbGVhbiIsICJWRVJCT1NFX0xPRyIsICJ0cnVlIikKICAgICAgICAgICAgcmVzVmFsdWUoInN0cmluZyIsICJhcHBfbmFtZSIsICJTYW5DacK36LCD6K+VIikKICAgICAgICB9CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIGlzTWluaWZ5RW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgIHNpZ25pbmdDb25maWcgPSBzaWduaW5nQ29uZmlncy5nZXRCeU5hbWUoImRlYnVnIikKICAgICAgICAgICAgLy8g5q2j5byP54mI5LiN5bim5pel5b+XCiAgICAgICAgICAgIGJ1aWxkQ29uZmlnRmllbGQoImJvb2xlYW4iLCAiVkVSQk9TRV9MT0ciLCAiZmFsc2UiKQogICAgICAgICAgICByZXNWYWx1ZSgic3RyaW5nIiwgImFwcF9uYW1lIiwgIlNhbkNpIikKICAgICAgICB9CiAgICB9CgogICAgLy8gdGFyZ2V0U2RrIOaVheaEj+eVmeWcqCAyOO+8iOe7leW8gCBBbmRyb2lkIDEwKyDnmoQgZXhlYyDpmZDliLbvvInvvIwKICAgIC8vIOS9hiBsaW50IOS8muaLvyLkuIrmnrYgR29vZ2xlIFBsYXkg6KaBIDMzIuadpeWNoeaIkeS7rCDigJTigJQg6Ieq5bex55So55qE77yM5YWz5o6J6L+Z5p2h44CCCiAgICBwYWNrYWdpbmcgewogLy8gam5pTGlic+mHjOeahCAuc2/mmK/mnKzmnLogY2xhbmfnvJblpb3nmoTvvIzliKvlho3orqkgQUdQ5ou/IE5ES+eahAogLy8gbGx2bS1zdHJpcOWOu+WkhOeQhu+8iOmCo+aYryB4ODZfNjTnmoTvvIzlnKjov5nlj7DmnLrlmajkuIrot5HkuI3kuobvvIkKIGpuaUxpYnMgeyBrZWVwRGVidWdTeW1ib2xzICs9ICIqKi8qLnNvIiB9CiB9CgogbGludCB7CiAgICAgICAgZGlzYWJsZSArPSAiRXhwaXJlZFRhcmdldFNka1ZlcnNpb24iCiAgICAgICAgYWJvcnRPbkVycm9yID0gZmFsc2UKICAgICAgICBjaGVja1JlbGVhc2VCdWlsZHMgPSBmYWxzZQogICAgfQoKICAgIGJ1aWxkRmVhdHVyZXMgewogICAgICAgIGNvbXBvc2UgPSB0cnVlCiAgICAgICAgYnVpbGRDb25maWcgPSB0cnVlCiAgICAgICAgLy8gcmVzVmFsdWXvvIjmjInmnoTlu7rnsbvlnovnu5nlupTnlKjlkI3vvInopoHmmL7lvI/miZPlvIAKICAgICAgICByZXNWYWx1ZXMgPSB0cnVlCiAgICB9CgogICAgY29tcGlsZU9wdGlvbnMgewogICAgICAgIHNvdXJjZUNvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzIxCiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMjEKICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29yZS5rdHgpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmFwcGNvbXBhdCkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguYWN0aXZpdHkuY29tcG9zZSkKCiAgICBpbXBsZW1lbnRhdGlvbihwbGF0Zm9ybShsaWJzLmFuZHJvaWR4LmNvbXBvc2UuYm9tKSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcykKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50b29saW5nLnByZXZpZXcpCiAgICBkZWJ1Z0ltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50b29saW5nKQoKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHgubGlmZWN5Y2xlLnJ1bnRpbWUua3R4KQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLmNvbXBvc2UpCgogICAgaW1wbGVtZW50YXRpb24obGlicy5taXVpeC51aSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMubWl1aXguaWNvbnMpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLm1pdWl4LnByZWZlcmVuY2UpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmJhY2tkcm9wKQogICAgLy8gN3og5pSv5oyB77yI55So5oi35om55YeG5Yqg55qE77yJ77yaY29tbW9ucy1jb21wcmVzcyDor7sgN3og5a655Zmo77yMCiAgICAvLyB0dWthYW5pLXh6IOaPkOS+m+mHjOmdoueahCBMWk1BL0xaTUEyIOino+eggSDigJTigJQg5bCR5LiA5Liq5bCx5Y+q6IO96KejIHppcOOAggogICAgaW1wbGVtZW50YXRpb24obGlicy5jb21tb25zLmNvbXByZXNzKQogICAgaW1wbGVtZW50YXRpb24obGlicy50dWthYW5pLnh6KQogICAgLy8gU2hpenVrde+8mue7meayoSByb29044CB5L2G5pyJIGFkYiDnmoTkurrnlKjvvIjor4bliKsgKyDkuYvlkI7mi7/ns7vnu5/og73lipvvvIkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuc2hpenVrdS5hcGkpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLnNoaXp1a3UucHJvdmlkZXIpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNhcHN1bGUpCgogICAgaW1wbGVtZW50YXRpb24obGlicy5rb3RsaW54LmNvcm91dGluZXMuYW5kcm9pZCkKfQo=
+plugins {
+    alias(libs.plugins.agp.app)
+    alias(libs.plugins.kotlin.compose)
+}
+
+android {
+    namespace = "san.ci"
+    compileSdk = 37
+
+    // 终端要真 PTY，只能靠 native 里的 forkpty
+
+    defaultConfig {
+        applicationId = "san.ci"
+        minSdk = 26
+        // 故意留在 28：Android 10 起，targetSdk>=29 的 app 禁止 exec 自己的数据目录，
+        // 那 termux 的二进制（全在 $PREFIX/bin 下）就一个都跑不起来。
+        // termux 官方也是这么绕的，代价是上不了 Play。
+        targetSdk = 28
+
+        // 版本号规则（从 1.00.0 起）：versionName 是 "1.XX.0"，versionCode 就是 100 + XX。
+        //   1.00.0 → 100    1.01.0 → 101    1.02.0 → 102 ……
+        // tag 打成 v1.XX（UpdateChecker.isNewer 按 "." 逐段比数字，
+        // "1.01" 和 "1.01.0" 比出来是相等，不会误报有新版）。
+        versionCode =111
+        versionName = "1.11.0"
+
+        // 只打 arm64-v8a。
+        // 一来机器就是 arm64，多带别的 ABI 纯属白占体积；
+        // 二来 Android 15+ 对 native 库有 16KB page size 要求，
+        // 混进旧的其它 ABI 库最容易在启动时炸在这儿。
+        ndk {
+            abiFilters += listOf("arm64-v8a")
+        }
+    }
+
+    buildTypes {
+        debug {
+            // 带日志的那版，包名多一层，可以和正式版装在同一台手机上
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+            buildConfigField("boolean", "VERBOSE_LOG", "true")
+            resValue("string", "app_name", "SanCi·调试")
+        }
+        release {
+            isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("debug")
+            // 正式版不带日志
+            buildConfigField("boolean", "VERBOSE_LOG", "false")
+            resValue("string", "app_name", "SanCi")
+        }
+    }
+
+    // targetSdk 故意留在 28（绕开 Android 10+ 的 exec 限制），
+    // 但 lint 会拿"上架 Google Play 要 33"来卡我们 —— 自己用的，关掉这条。
+    packaging {
+ // jniLibs里的 .so是本机 clang编好的，别再让 AGP拿 NDK的
+ // llvm-strip去处理（那是 x86_64的，在这台机器上跑不了）
+ jniLibs { keepDebugSymbols += "**/*.so" }
+ }
+
+ lint {
+        disable += "ExpiredTargetSdkVersion"
+        abortOnError = false
+        checkReleaseBuilds = false
+    }
+
+    buildFeatures {
+        compose = true
+        buildConfig = true
+        // resValue（按构建类型给应用名）要显式打开
+        resValues = true
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+    }
+}
+
+dependencies {
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.activity.compose)
+
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.compose.ui.graphics)
+    implementation(libs.androidx.compose.ui.tooling.preview)
+    debugImplementation(libs.androidx.compose.ui.tooling)
+
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+
+    implementation(libs.miuix.ui)
+    implementation(libs.miuix.icons)
+    implementation(libs.miuix.preference)
+    implementation(libs.backdrop)
+    // 7z 支持（用户批准加的）：commons-compress 读 7z 容器，
+    // tukaani-xz 提供里面的 LZMA/LZMA2 解码 —— 少一个就只能解 zip。
+    implementation(libs.commons.compress)
+    implementation(libs.tukaani.xz)
+    // Shizuku：给没 root、但有 adb 的人用（识别 + 之后拿系统能力）
+    implementation(libs.shizuku.api)
+    implementation(libs.shizuku.provider)
+    implementation(libs.capsule)
+
+    implementation(libs.kotlinx.coroutines.android)
+}

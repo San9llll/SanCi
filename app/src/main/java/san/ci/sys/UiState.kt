@@ -1,1 +1,56 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKCi8qKgogKiDnlYzpnaLkuIrnmoQi5LiK5qyh5oiR5Zyo5ZOq5YS/IuOAggogKgogKiDnlKjmiLfopoHmsYLvvJrkvqfmoI/pgqPkuKrlip/og73lv6vmjbfmjInpkq7vvIzngrnov5vljrvopoEqKuaOpeedgOS4iuasoeeahOWcsOaWuSoq77yMCiAqIOiAjOS4jeaYr+avj+asoemDveWbnuWIsOmCo+S4qumhteeahOS4u+mhteOAguaJgOS7pei/meS6m+eKtuaAgeW+l+a0u+i/h+mhtemdoueahOmUgOavgeOAggogKi8Kb2JqZWN0IFVpU3RhdGUgewoKICAgIHByaXZhdGUgdmFyIHNwOiBhbmRyb2lkLmNvbnRlbnQuU2hhcmVkUHJlZmVyZW5jZXM/ID0gbnVsbAoKICAgIC8qKiDmlofku7bnrqHnkIbkuIrmrKHlvoXnmoTnm67lvZUgKi8KICAgIHZhciBsYXN0RGlyIGJ5IG11dGFibGVTdGF0ZU9mKCIiKQogICAgICAgIHByaXZhdGUgc2V0CgogICAgLyoqIOS5puafnOS4iuasoee/u+W8gOeahOmCo+acrCAqLwogICAgdmFyIGxhc3RCb29rSWQgYnkgbXV0YWJsZVN0YXRlT2YoIiIpCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBmdW4gaW5pdChjdHg6IENvbnRleHQpIHsKICAgICAgICBpZiAoc3AgIT0gbnVsbCkgcmV0dXJuCiAgICAgICAgdmFsIHAgPSBjdHguZ2V0U2hhcmVkUHJlZmVyZW5jZXMoIm5ha291cl91aSIsIENvbnRleHQuTU9ERV9QUklWQVRFKQogICAgICAgIHNwID0gcAogICAgICAgIGxhc3REaXIgPSBwLmdldFN0cmluZygibGFzdF9kaXIiLCAiIikgPzogIiIKICAgICAgICBsYXN0Qm9va0lkID0gcC5nZXRTdHJpbmcoImxhc3RfYm9vayIsICIiKSA/OiAiIgogICAgfQoKICAgIGZ1biBzYXZlRGlyKHBhdGg6IFN0cmluZykgewogICAgICAgIGlmIChwYXRoLmlzQmxhbmsoKSB8fCBwYXRoID09IGxhc3REaXIpIHJldHVybgogICAgICAgIGxhc3REaXIgPSBwYXRoCiAgICAgICAgc3A/LmVkaXQoKT8ucHV0U3RyaW5nKCJsYXN0X2RpciIsIHBhdGgpPy5hcHBseSgpCiAgICB9CgogICAgLyoqCiAgICAgKiDliKvlpITvvIjmr5TlpoIgQWdlbnQg5raI5oGv6YeM55qE5paH5Lu26Lev5b6E77yJ54K55LqG77yM6KaB6K6p5aSW5aOz5YiH5Yiw5paH5Lu2566h55CG5Y6744CCCiAgICAgKiDov5nph4zlj6rmlL7kuKrorqHmlbDlmajvvIzlpJblo7Pnm6/nnYDlroPlj5jlsLHliIfpobXjgIIKICAgICAqLwogICAgdmFyIG9wZW5GaWxlc1RpY2sgYnkgbXV0YWJsZVN0YXRlT2YoMCkKICAgICAgICBwcml2YXRlIHNldAoKICAgIGZ1biByZXF1ZXN0T3BlbkZpbGVzKCkgewogICAgICAgIG9wZW5GaWxlc1RpY2srKwogICAgfQoKICAgIGZ1biBzYXZlQm9vayhpZDogU3RyaW5nKSB7CiAgICAgICAgaWYgKGlkLmlzQmxhbmsoKSB8fCBpZCA9PSBsYXN0Qm9va0lkKSByZXR1cm4KICAgICAgICBsYXN0Qm9va0lkID0gaWQKICAgICAgICBzcD8uZWRpdCgpPy5wdXRTdHJpbmcoImxhc3RfYm9vayIsIGlkKT8uYXBwbHkoKQogICAgfQp9Cg==
+package san.ci.sys
+
+import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+
+/**
+ * 界面上的"上次我在哪儿"。
+ *
+ * 用户要求：侧栏那个功能快捷按钮，点进去要**接着上次的地方**，
+ * 而不是每次都回到那个页的主页。所以这些状态得活过页面的销毁。
+ */
+object UiState {
+
+    private var sp: android.content.SharedPreferences? = null
+
+    /** 文件管理上次待的目录 */
+    var lastDir by mutableStateOf("")
+        private set
+
+    /** 书柜上次翻开的那本 */
+    var lastBookId by mutableStateOf("")
+        private set
+
+    fun init(ctx: Context) {
+        if (sp != null) return
+        val p = ctx.getSharedPreferences("nakour_ui", Context.MODE_PRIVATE)
+        sp = p
+        lastDir = p.getString("last_dir", "") ?: ""
+        lastBookId = p.getString("last_book", "") ?: ""
+    }
+
+    fun saveDir(path: String) {
+        if (path.isBlank() || path == lastDir) return
+        lastDir = path
+        sp?.edit()?.putString("last_dir", path)?.apply()
+    }
+
+    /**
+     * 别处（比如 Agent 消息里的文件路径）点了，要让外壳切到文件管理去。
+     * 这里只放个计数器，外壳盯着它变就切页。
+     */
+    var openFilesTick by mutableStateOf(0)
+        private set
+
+    fun requestOpenFiles() {
+        openFilesTick++
+    }
+
+    fun saveBook(id: String) {
+        if (id.isBlank() || id == lastBookId) return
+        lastBookId = id
+        sp?.edit()?.putString("last_book", id)?.apply()
+    }
+}

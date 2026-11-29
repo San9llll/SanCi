@@ -1,1 +1,198 @@
-cGFja2FnZSBzYW4uY2kuc3lzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkZpbGVQcm92aWRlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLm5ldC5IdHRwVVJMQ29ubmVjdGlvbgppbXBvcnQgamF2YS5uZXQuVVJMCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKLyoqIEdpdEh1YiBSZWxlYXNlIOmHjOmCo+S4qiBhcGsgKi8KZGF0YSBjbGFzcyBVcGRhdGVBc3NldCgKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgdXJsOiBTdHJpbmcsCiAgICB2YWwgc2l6ZTogTG9uZywKKQoKZGF0YSBjbGFzcyBVcGRhdGVJbmZvKAogICAgdmFsIHZlcnNpb246IFN0cmluZywKICAgIHZhbCBub3RlczogU3RyaW5nLAogICAgdmFsIGFzc2V0OiBVcGRhdGVBc3NldD8sCikKCi8qKgogKiDku44gR2l0SHViIOS4iumXruacgOaWsOeJiOOAggogKgogKiDlj6rorqTku5PlupPph4wqKuacgOaWsOmCo+S4qiByZWxlYXNlKirvvIxBUEsg5LuOIHJlbGVhc2Ug55qEIGFzc2V0IOebtOaOpeS4i+WIsOacrOacugogKiDvvIjkuI3mmK/ngrnkuIDkuIvlsLHot7PmtY/op4jlmajvvInvvIzkuIvlroznlKggRmlsZVByb3ZpZGVyIOaLiei1t+ezu+e7n+WuieijheWZqOOAggogKi8Kb2JqZWN0IFVwZGF0ZUNoZWNrZXIgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIEFQSV9QQVRIID0gImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvU2FuOWxsbGwvcmVtb3RlL3JlbGVhc2VzL2xhdGVzdCIKCiAgICAvKioKICAgICAqIOebtOi/niArIOWHoOS4quS7o+eQhuOAguWunua1i++8mgogICAgICogICBhcGkuZ2l0aHViLmNvbSAgICAgICAgICDot5HlnKggZ2l0aHViIOeahOWfn+WQjeS4iu+8jOWbveWGhee7j+W4uCoqRE5TIOmDveino+aekOS4jeS6hioqCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgIO+8iOWunuacuuaKpe+8mlVuYWJsZSB0byByZXNvbHZlIGhvc3QgImFwaS5naXRodWIuY29tIu+8iQogICAgICogICBnaC1wcm94eS5jb20gICAgICAgICAgICDog73ku6PnkIYgQVBJ77yI5a6e5rWLIDIwMO+8jOiDveaLv+WIsCByZWxlYXNlcy9sYXRlc3Qg55qEIEpTT07vvIkKICAgICAqICAg5Y+m5aSW5Lik5Liq5Y+q6IO95Luj55CG5paH5Lu25LiL6L2977yM6LWwIEFQSSDkvJogNDAz77yM5pS+552A5b2T5aSH6IOOCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGVuZHBvaW50cygpOiBMaXN0PFN0cmluZz4gPSBsaXN0T2YoCiAgICAgICAgQVBJX1BBVEgsCiAgICAgICAgImh0dHBzOi8vZ2gtcHJveHkuY29tLyRBUElfUEFUSCIsCiAgICAgICAgImh0dHBzOi8vZ2hmYXN0LnRvcC8kQVBJX1BBVEgiLAogICAgICAgICJodHRwczovL2docHJveHkubmV0LyRBUElfUEFUSCIsCiAgICApCgogICAgc3VzcGVuZCBmdW4gY2hlY2soKTogUmVzdWx0PFVwZGF0ZUluZm8+ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhciBsYXN0RXJyOiBUaHJvd2FibGU/ID0gbnVsbAogICAgICAgICAgICBmb3IgKGFwaSBpbiBlbmRwb2ludHMoKSkgewogICAgICAgICAgICAgICAgdmFsIHIgPSBydW5DYXRjaGluZyB7IGZldGNoT25lKGFwaSkgfQogICAgICAgICAgICAgICAgaWYgKHIuaXNTdWNjZXNzKSByZXR1cm5AcnVuQ2F0Y2hpbmcgci5nZXRPclRocm93KCkKICAgICAgICAgICAgICAgIGxhc3RFcnIgPSByLmV4Y2VwdGlvbk9yTnVsbCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKGxhc3RFcnI/Lm1lc3NhZ2UgPzogIuaJgOacieabtOaWsOa6kOmDvei/nuS4jeS4iiIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZldGNoT25lKGFwaTogU3RyaW5nKTogVXBkYXRlSW5mbyB7CiAgICAgICAgdmFsIGNvbm4gPSAoVVJMKGFwaSkub3BlbkNvbm5lY3Rpb24oKSBhcyBIdHRwVVJMQ29ubmVjdGlvbikuYXBwbHkgewogICAgICAgICAgICAgICAgY29ubmVjdFRpbWVvdXQgPSAxNV8wMDAKICAgICAgICAgICAgICAgIHJlYWRUaW1lb3V0ID0gMjBfMDAwCiAgICAgICAgICAgICAgICBzZXRSZXF1ZXN0UHJvcGVydHkoIkFjY2VwdCIsICJhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24iKQogICAgICAgICAgICAgICAgc2V0UmVxdWVzdFByb3BlcnR5KCJVc2VyLUFnZW50IiwgIk5ha291ciIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGNvZGUgPSBjb25uLnJlc3BvbnNlQ29kZQogICAgICAgICAgICB2YWwgYm9keSA9IChpZiAoY29kZSBpbiAyMDAuLjI5OSkgY29ubi5pbnB1dFN0cmVhbSBlbHNlIGNvbm4uZXJyb3JTdHJlYW0pCiAgICAgICAgICAgICAgICA/LmJ1ZmZlcmVkUmVhZGVyKCk/LnVzZSB7IGl0LnJlYWRUZXh0KCkgfS5vckVtcHR5KCkKICAgICAgICAgICAgY29ubi5kaXNjb25uZWN0KCkKICAgICAgICAgICAgaWYgKGNvZGUgIWluIDIwMC4uMjk5KSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgYXBpLnN1YnN0cmluZ0FmdGVyKCIvLyIpLnN1YnN0cmluZ0JlZm9yZSgnLycpICsgIiDov5Tlm54gIiArIGNvZGUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIGpzb24gPSBKU09OT2JqZWN0KGJvZHkpCiAgICAgICAgICAgIHZhbCB2ZXJzaW9uID0ganNvbi5vcHRTdHJpbmcoInRhZ19uYW1lIiwgIiIpLnRyaW0oKS5yZW1vdmVQcmVmaXgoInYiKS5yZW1vdmVQcmVmaXgoIlYiKQoKICAgICAgICAgICAgdmFyIGFzc2V0OiBVcGRhdGVBc3NldD8gPSBudWxsCiAgICAgICAgICAgIGpzb24ub3B0SlNPTkFycmF5KCJhc3NldHMiKT8ubGV0IHsgYXJyIC0+CiAgICAgICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBhcnIubGVuZ3RoKCkpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgbyA9IGFyci5vcHRKU09OT2JqZWN0KGkpID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgdmFsIG4gPSBvLm9wdFN0cmluZygibmFtZSIsICIiKQogICAgICAgICAgICAgICAgICAgIGlmIChuLmVuZHNXaXRoKCIuYXBrIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFzc2V0ID0gVXBkYXRlQXNzZXQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuYW1lID0gbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVybCA9IG8ub3B0U3RyaW5nKCJicm93c2VyX2Rvd25sb2FkX3VybCIsICIiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNpemUgPSBvLm9wdExvbmcoInNpemUiLCAwTCksCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIFVwZGF0ZUluZm8odmVyc2lvbiwganNvbi5vcHRTdHJpbmcoImJvZHkiLCAiIiksIGFzc2V0KQogICAgfQoKICAgIC8qKiDniYjmnKzlj7fmr5TlpKflsI/vvJowLjEwLjAg5q+UIDAuOS4wIOaWsCAqLwogICAgZnVuIGlzTmV3ZXIobGF0ZXN0OiBTdHJpbmcsIGN1cnJlbnQ6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCBhID0gbGF0ZXN0LnNwbGl0KCIuIikubWFwIHsgaXQudHJpbSgpLnRvSW50T3JOdWxsKCkgPzogMCB9CiAgICAgICAgdmFsIGIgPSBjdXJyZW50LnNwbGl0KCIuIikubWFwIHsgaXQudHJpbSgpLnRvSW50T3JOdWxsKCkgPzogMCB9CiAgICAgICAgZm9yIChpIGluIDAgdW50aWwgbWF4T2YoYS5zaXplLCBiLnNpemUpKSB7CiAgICAgICAgICAgIHZhbCB4ID0gYS5nZXRPckVsc2UoaSkgeyAwIH0KICAgICAgICAgICAgdmFsIHkgPSBiLmdldE9yRWxzZShpKSB7IDAgfQogICAgICAgICAgICBpZiAoeCAhPSB5KSByZXR1cm4geCA+IHkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgLyoqIOS4i+i9veWcsOWdgOS5n+Wkh+WHoOS4quS7o+eQhiDigJTigJQg5pyJ5Lqb572R57uc6L+eIGdpdGh1Yi5jb20g55qEIEROUyDpg73op6PmnpDkuI3kuoYgKi8KICAgIHByaXZhdGUgZnVuIGFzc2V0VXJscyhhc3NldDogVXBkYXRlQXNzZXQpOiBMaXN0PFN0cmluZz4gPSBsaXN0T2YoCiAgICAgICAgYXNzZXQudXJsLAogICAgICAgICJodHRwczovL2doLXByb3h5LmNvbS8iICsgYXNzZXQudXJsLAogICAgICAgICJodHRwczovL2doZmFzdC50b3AvIiArIGFzc2V0LnVybCwKICAgICAgICAiaHR0cHM6Ly9naHByb3h5Lm5ldC8iICsgYXNzZXQudXJsLAogICAgKQoKICAgIC8qKiDkuIvliLAgZmlsZXNEaXIvdXBkYXRlLyDkuIvvvIzovrnkuIvovrnlm57miqXov5vluqYgKi8KICAgIHN1c3BlbmQgZnVuIGRvd25sb2FkKAogICAgICAgIGN0eDogQ29udGV4dCwKICAgICAgICBhc3NldDogVXBkYXRlQXNzZXQsCiAgICAgICAgb25Qcm9ncmVzczogKEZsb2F0KSAtPiBVbml0LAogICAgKTogUmVzdWx0PEZpbGU+ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBkaXIgPSBGaWxlKGN0eC5maWxlc0RpciwgInVwZGF0ZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgICAgICAgICB2YWwgb3V0ID0gRmlsZShkaXIsIGFzc2V0Lm5hbWUpCiAgICAgICAgICAgIGlmIChvdXQuZXhpc3RzKCkgJiYgb3V0Lmxlbmd0aCgpID09IGFzc2V0LnNpemUgJiYgYXNzZXQuc2l6ZSA+IDApIHJldHVybkBydW5DYXRjaGluZyBvdXQKCiAgICAgICAgICAgIHZhciBsYXN0RXJyOiBUaHJvd2FibGU/ID0gbnVsbAogICAgICAgICAgICB2YXIgb2sgPSBmYWxzZQogICAgICAgICAgICBmb3IgKHUgaW4gYXNzZXRVcmxzKGFzc2V0KSkgewogICAgICAgICAgICAgICAgdmFsIHIgPSBydW5DYXRjaGluZyB7IGRvd25sb2FkRnJvbSh1LCBvdXQsIGFzc2V0LCBvblByb2dyZXNzKSB9CiAgICAgICAgICAgICAgICBpZiAoci5pc1N1Y2Nlc3MpIHsKICAgICAgICAgICAgICAgICAgICBvayA9IHRydWUKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbGFzdEVyciA9IHIuZXhjZXB0aW9uT3JOdWxsKCkKICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgb3V0LmRlbGV0ZSgpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDnlKggaWYg6ICM5LiN5piv5Zyo5pyr5bC+IHRocm93IOKAlOKAlCBydW5DYXRjaGluZyDnmoQgYmxvY2sg5LulIHRocm93IOe7k+WwvuaXtgogICAgICAgICAgICAvLyDov5Tlm57nsbvlnovkvJrooqvmjqjmiJAgTm90aGluZ++8jOi3nyBSZXN1bHQ8RmlsZT4g5a+55LiN5LiK77yIQ0kg5oqlIE1pc3NpbmcgcmV0dXJuIHN0YXRlbWVudO+8iQogICAgICAgICAgICBpZiAoIW9rKSBlcnJvcihsYXN0RXJyPy5tZXNzYWdlID86ICLkuIvovb3lpLHotKUiKQogICAgICAgICAgICBvdXQKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZG93bmxvYWRGcm9tKAogICAgICAgIHVybDogU3RyaW5nLAogICAgICAgIG91dDogRmlsZSwKICAgICAgICBhc3NldDogVXBkYXRlQXNzZXQsCiAgICAgICAgb25Qcm9ncmVzczogKEZsb2F0KSAtPiBVbml0LAogICAgKSB7CiAgICAgICAgICAgIHZhbCBjb25uID0gKFVSTCh1cmwpLm9wZW5Db25uZWN0aW9uKCkgYXMgSHR0cFVSTENvbm5lY3Rpb24pLmFwcGx5IHsKICAgICAgICAgICAgICAgIGNvbm5lY3RUaW1lb3V0ID0gMTVfMDAwCiAgICAgICAgICAgICAgICByZWFkVGltZW91dCA9IDMwXzAwMAogICAgICAgICAgICAgICAgaW5zdGFuY2VGb2xsb3dSZWRpcmVjdHMgPSB0cnVlCiAgICAgICAgICAgICAgICBzZXRSZXF1ZXN0UHJvcGVydHkoIlVzZXItQWdlbnQiLCAiTmFrb3VyIikKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgY29kZSA9IGNvbm4ucmVzcG9uc2VDb2RlCiAgICAgICAgICAgIGlmIChjb2RlICFpbiAyMDAuLjI5OSkgewogICAgICAgICAgICAgICAgY29ubi5kaXNjb25uZWN0KCkKICAgICAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigi5LiL6L295aSx6LSlIEhUVFAgIiArIGNvZGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHRvdGFsID0gY29ubi5jb250ZW50TGVuZ3RoTG9uZy50YWtlSWYgeyBpdCA+IDAgfSA/OiBhc3NldC5zaXplCiAgICAgICAgICAgIGNvbm4uaW5wdXRTdHJlYW0udXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgIG91dC5vdXRwdXRTdHJlYW0oKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgYnVmID0gQnl0ZUFycmF5KDY0ICogMTAyNCkKICAgICAgICAgICAgICAgICAgICB2YXIgZG9uZSA9IDBMCiAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG4gPSBpbnB1dC5yZWFkKGJ1ZikKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG4gPD0gMCkgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJ1ZiwgMCwgbikKICAgICAgICAgICAgICAgICAgICAgICAgZG9uZSArPSBuCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0b3RhbCA+IDApIG9uUHJvZ3Jlc3MoKGRvbmUudG9GbG9hdCgpIC8gdG90YWwpLmNvZXJjZUluKDBmLCAxZikpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbm4uZGlzY29ubmVjdCgpCiAgICAgICAgICAgIGlmIChhc3NldC5zaXplID4gMCAmJiBvdXQubGVuZ3RoKCkgPCBhc3NldC5zaXplIC0gNDA5NikgewogICAgICAgICAgICAgICAgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCLkuIvliLAgIiArIChvdXQubGVuZ3RoKCkgLyAxMDI0IC8gMTAyNCkgKyAiTUIg5bCx5pat5LqGIikKICAgICAgICAgICAgfQogICAgICAgICAgICBvblByb2dyZXNzKDFmKQogICAgfQoKICAgIC8qKiDmi4notbfns7vnu5/lronoo4XlmaggKi8KICAgIGZ1biBpbnN0YWxsKGN0eDogQ29udGV4dCwgZmlsZTogRmlsZSk6IFJlc3VsdDxVbml0PiA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgdXJpOiBVcmkgPSBGaWxlUHJvdmlkZXIuZ2V0VXJpRm9yRmlsZShjdHgsIGN0eC5wYWNrYWdlTmFtZSArICIuZmlsZXByb3ZpZGVyIiwgZmlsZSkKICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KEludGVudC5BQ1RJT05fVklFVykuYXBwbHkgewogICAgICAgICAgICBzZXREYXRhQW5kVHlwZSh1cmksICJhcHBsaWNhdGlvbi92bmQuYW5kcm9pZC5wYWNrYWdlLWFyY2hpdmUiKQogICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQogICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykKICAgICAgICB9CiAgICAgICAgY3R4LnN0YXJ0QWN0aXZpdHkoaW50ZW50KQogICAgfQp9Cg==
+package san.ci.sys
+
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import androidx.core.content.FileProvider
+import java.io.File
+import java.net.HttpURLConnection
+import java.net.URL
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+
+/** GitHub Release 里那个 apk */
+data class UpdateAsset(
+    val name: String,
+    val url: String,
+    val size: Long,
+)
+
+data class UpdateInfo(
+    val version: String,
+    val notes: String,
+    val asset: UpdateAsset?,
+)
+
+/**
+ * 从 GitHub 上问最新版。
+ *
+ * 只认仓库里**最新那个 release**，APK 从 release 的 asset 直接下到本机
+ * （不是点一下就跳浏览器），下完用 FileProvider 拉起系统安装器。
+ */
+object UpdateChecker {
+
+    private const val API_PATH = "https://api.github.com/repos/San9llll/remote/releases/latest"
+
+    /**
+     * 直连 + 几个代理。实测：
+     *   api.github.com          跑在 github 的域名上，国内经常**DNS 都解析不了**
+     *                           （实机报：Unable to resolve host "api.github.com"）
+     *   gh-proxy.com            能代理 API（实测 200，能拿到 releases/latest 的 JSON）
+     *   另外两个只能代理文件下载，走 API 会 403，放着当备胎
+     */
+    private fun endpoints(): List<String> = listOf(
+        API_PATH,
+        "https://gh-proxy.com/$API_PATH",
+        "https://ghfast.top/$API_PATH",
+        "https://ghproxy.net/$API_PATH",
+    )
+
+    suspend fun check(): Result<UpdateInfo> = withContext(Dispatchers.IO) {
+        runCatching {
+            var lastErr: Throwable? = null
+            for (api in endpoints()) {
+                val r = runCatching { fetchOne(api) }
+                if (r.isSuccess) return@runCatching r.getOrThrow()
+                lastErr = r.exceptionOrNull()
+            }
+            throw IllegalStateException(lastErr?.message ?: "所有更新源都连不上")
+        }
+    }
+
+    private fun fetchOne(api: String): UpdateInfo {
+        val conn = (URL(api).openConnection() as HttpURLConnection).apply {
+                connectTimeout = 15_000
+                readTimeout = 20_000
+                setRequestProperty("Accept", "application/vnd.github+json")
+                setRequestProperty("User-Agent", "Nakour")
+            }
+            val code = conn.responseCode
+            val body = (if (code in 200..299) conn.inputStream else conn.errorStream)
+                ?.bufferedReader()?.use { it.readText() }.orEmpty()
+            conn.disconnect()
+            if (code !in 200..299) {
+                throw IllegalStateException(
+                    api.substringAfter("//").substringBefore('/') + " 返回 " + code
+                )
+            }
+
+            val json = JSONObject(body)
+            val version = json.optString("tag_name", "").trim().removePrefix("v").removePrefix("V")
+
+            var asset: UpdateAsset? = null
+            json.optJSONArray("assets")?.let { arr ->
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    val n = o.optString("name", "")
+                    if (n.endsWith(".apk", ignoreCase = true)) {
+                        asset = UpdateAsset(
+                            name = n,
+                            url = o.optString("browser_download_url", ""),
+                            size = o.optLong("size", 0L),
+                        )
+                        break
+                    }
+                }
+            }
+            return UpdateInfo(version, json.optString("body", ""), asset)
+    }
+
+    /** 版本号比大小：0.10.0 比 0.9.0 新 */
+    fun isNewer(latest: String, current: String): Boolean {
+        val a = latest.split(".").map { it.trim().toIntOrNull() ?: 0 }
+        val b = current.split(".").map { it.trim().toIntOrNull() ?: 0 }
+        for (i in 0 until maxOf(a.size, b.size)) {
+            val x = a.getOrElse(i) { 0 }
+            val y = b.getOrElse(i) { 0 }
+            if (x != y) return x > y
+        }
+        return false
+    }
+
+    /** 下载地址也备几个代理 —— 有些网络连 github.com 的 DNS 都解析不了 */
+    private fun assetUrls(asset: UpdateAsset): List<String> = listOf(
+        asset.url,
+        "https://gh-proxy.com/" + asset.url,
+        "https://ghfast.top/" + asset.url,
+        "https://ghproxy.net/" + asset.url,
+    )
+
+    /** 下到 filesDir/update/ 下，边下边回报进度 */
+    suspend fun download(
+        ctx: Context,
+        asset: UpdateAsset,
+        onProgress: (Float) -> Unit,
+    ): Result<File> = withContext(Dispatchers.IO) {
+        runCatching {
+            val dir = File(ctx.filesDir, "update").apply { mkdirs() }
+            val out = File(dir, asset.name)
+            if (out.exists() && out.length() == asset.size && asset.size > 0) return@runCatching out
+
+            var lastErr: Throwable? = null
+            var ok = false
+            for (u in assetUrls(asset)) {
+                val r = runCatching { downloadFrom(u, out, asset, onProgress) }
+                if (r.isSuccess) {
+                    ok = true
+                    break
+                }
+                lastErr = r.exceptionOrNull()
+                runCatching { out.delete() }
+            }
+            // 用 if 而不是在末尾 throw —— runCatching 的 block 以 throw 结尾时
+            // 返回类型会被推成 Nothing，跟 Result<File> 对不上（CI 报 Missing return statement）
+            if (!ok) error(lastErr?.message ?: "下载失败")
+            out
+        }
+    }
+
+    private fun downloadFrom(
+        url: String,
+        out: File,
+        asset: UpdateAsset,
+        onProgress: (Float) -> Unit,
+    ) {
+            val conn = (URL(url).openConnection() as HttpURLConnection).apply {
+                connectTimeout = 15_000
+                readTimeout = 30_000
+                instanceFollowRedirects = true
+                setRequestProperty("User-Agent", "Nakour")
+            }
+            val code = conn.responseCode
+            if (code !in 200..299) {
+                conn.disconnect()
+                throw IllegalStateException("下载失败 HTTP " + code)
+            }
+            val total = conn.contentLengthLong.takeIf { it > 0 } ?: asset.size
+            conn.inputStream.use { input ->
+                out.outputStream().use { output ->
+                    val buf = ByteArray(64 * 1024)
+                    var done = 0L
+                    while (true) {
+                        val n = input.read(buf)
+                        if (n <= 0) break
+                        output.write(buf, 0, n)
+                        done += n
+                        if (total > 0) onProgress((done.toFloat() / total).coerceIn(0f, 1f))
+                    }
+                }
+            }
+            conn.disconnect()
+            if (asset.size > 0 && out.length() < asset.size - 4096) {
+                throw IllegalStateException("下到 " + (out.length() / 1024 / 1024) + "MB 就断了")
+            }
+            onProgress(1f)
+    }
+
+    /** 拉起系统安装器 */
+    fun install(ctx: Context, file: File): Result<Unit> = runCatching {
+        val uri: Uri = FileProvider.getUriForFile(ctx, ctx.packageName + ".fileprovider", file)
+        val intent = Intent(Intent.ACTION_VIEW).apply {
+            setDataAndType(uri, "application/vnd.android.package-archive")
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        ctx.startActivity(intent)
+    }
+}

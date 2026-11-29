@@ -1,1 +1,138 @@
-cGFja2FnZSBzYW4uY2kudWkuZmlsZXMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQppbXBvcnQgYW5kcm9pZC5tZWRpYS5NZWRpYU1ldGFkYXRhUmV0cmlldmVyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnV0aWwuU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5wcm9kdWNlU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuSW1hZ2VCaXRtYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuYXNJbWFnZUJpdG1hcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKCi8qKiDlsI/mlrnmoYbph4zmlL7ku4DkuYggKi8KZW51bSBjbGFzcyBQcmV2aWV3S2luZCB7IFRleHQsIEltYWdlLCBWaWRlbywgQXBwIH0KCi8qKiDkuIDlvKDpooTop4jopoHnmoTkuKTmoLfkuJzopb/vvJrnlLvku4DkuYggKyDmi7/kuI3liLDml7bnmoTmloflrZcgKi8KZGF0YSBjbGFzcyBGaWxlVmlzdWFsKAogICAgdmFsIGtpbmQ6IFByZXZpZXdLaW5kLAogICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICB2YWwgaW1hZ2U6IEltYWdlQml0bWFwPyA9IG51bGwsCikKCnByaXZhdGUgdmFsIElNQUdFX0VYVCA9IHNldE9mKCJwbmciLCAianBnIiwgImpwZWciLCAid2VicCIsICJnaWYiLCAiYm1wIiwgImhlaWMiLCAiaGVpZiIsICJhdmlmIikKcHJpdmF0ZSB2YWwgVklERU9fRVhUID0gc2V0T2YoIm1wNCIsICJta3YiLCAiYXZpIiwgIm1vdiIsICJ3bXYiLCAiZmx2IiwgIndlYm0iLCAiM2dwIiwgInRzIiwgIm00diIpCgpmdW4gZXh0T2YobmFtZTogU3RyaW5nKTogU3RyaW5nID0gbmFtZS5zdWJzdHJpbmdBZnRlckxhc3QoJy4nLCAiIikubG93ZXJjYXNlKCkKCi8qKiDlsI/mlrnmoYbph4zmmL7npLrnmoTpgqPlh6DkuKrlrZfvvJpzaCAvIHR4dCAvIHR0ZiAvIHppcCDigKYgKi8KZnVuIHR5cGVMYWJlbChuYW1lOiBTdHJpbmcpOiBTdHJpbmcgewogICAgdmFsIGUgPSBleHRPZihuYW1lKQogICAgcmV0dXJuIGlmIChlLmlzQmxhbmsoKSkgIsK3IiBlbHNlIGUudGFrZSg0KQp9CgpmdW4ga2luZE9mKG5hbWU6IFN0cmluZyk6IFByZXZpZXdLaW5kID0gd2hlbiAoZXh0T2YobmFtZSkpIHsKICAgIGluIElNQUdFX0VYVCAtPiBQcmV2aWV3S2luZC5JbWFnZQogICAgaW4gVklERU9fRVhUIC0+IFByZXZpZXdLaW5kLlZpZGVvCiAgICAiYXBrIiAtPiBQcmV2aWV3S2luZC5BcHAKICAgIGVsc2UgLT4gUHJldmlld0tpbmQuVGV4dAp9CgovKioKICog5byC5q2l5oqK57yp55Wl5Zu+IC8g5bqU55So5Zu+5qCH5o2e5Ye65p2l44CCCiAqCiAqIOWFqOmDqOS4ouWIsCBJTyDkuIrlgZrvvIzogIzkuJQqKuWPquWcqOWwj+aWueahhumCo+Wdl+eUqOW+l+S4iioq77ybCiAqIOaLv+S4jeWIsOWwsei/lOWbniBudWxs77yM55WM6Z2i5LiK5pi+56S65paH5a2X57G75Z6L77yM5LiN6Zi75aGe5YiX6KGo44CCCiAqLwpAQ29tcG9zYWJsZQpmdW4gcmVtZW1iZXJWaXN1YWwoY3R4OiBDb250ZXh0LCBwYXRoOiBTdHJpbmcsIG5hbWU6IFN0cmluZywgaXNEaXI6IEJvb2xlYW4pOiBGaWxlVmlzdWFsIHsKICAgIHZhbCBraW5kID0ga2luZE9mKG5hbWUpCiAgICB2YWwgbGFiZWwgPSB0eXBlTGFiZWwobmFtZSkKICAgIHZhbCBzdGF0ZSA9IHByb2R1Y2VTdGF0ZSgKICAgICAgICBpbml0aWFsVmFsdWUgPSBGaWxlVmlzdWFsKGtpbmQsIGxhYmVsKSwKICAgICAgICBrZXkxID0gcGF0aCwKICAgICkgewogICAgICAgIGlmIChpc0RpcikgewogICAgICAgICAgICB2YWx1ZSA9IEZpbGVWaXN1YWwoa2luZCwgbGFiZWwpCiAgICAgICAgICAgIHJldHVybkBwcm9kdWNlU3RhdGUKICAgICAgICB9CiAgICAgICAgdmFsIGltZyA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHdoZW4gKGtpbmQpIHsKICAgICAgICAgICAgICAgICAgICBQcmV2aWV3S2luZC5JbWFnZSAtPiBkZWNvZGVJbWFnZShwYXRoKQogICAgICAgICAgICAgICAgICAgIFByZXZpZXdLaW5kLlZpZGVvIC0+IHZpZGVvRnJhbWUocGF0aCkKICAgICAgICAgICAgICAgICAgICBQcmV2aWV3S2luZC5BcHAgLT4gYXBwSWNvbihjdHgsIHBhdGgpCiAgICAgICAgICAgICAgICAgICAgUHJldmlld0tpbmQuVGV4dCAtPiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgICAgICB9CiAgICAgICAgdmFsdWUgPSBGaWxlVmlzdWFsKGtpbmQsIGxhYmVsLCBpbWcpCiAgICB9CiAgICByZXR1cm4gc3RhdGUudmFsdWUKfQoKcHJpdmF0ZSBjb25zdCB2YWwgVEhVTUJfUFggPSAxNjAKCnByaXZhdGUgZnVuIGRlY29kZUltYWdlKHBhdGg6IFN0cmluZyk6IEltYWdlQml0bWFwPyB7CiAgICB2YWwgYm91bmRzID0gQml0bWFwRmFjdG9yeS5PcHRpb25zKCkuYXBwbHkgeyBpbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlIH0KICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlRmlsZShwYXRoLCBib3VuZHMpCiAgICBpZiAoYm91bmRzLm91dFdpZHRoIDw9IDApIHJldHVybiBudWxsCiAgICB2YXIgc2NhbGUgPSAxCiAgICB3aGlsZSAoYm91bmRzLm91dFdpZHRoIC8gc2NhbGUgPiBUSFVNQl9QWCAqIDIpIHNjYWxlICo9IDIKICAgIHZhbCBvcHRzID0gQml0bWFwRmFjdG9yeS5PcHRpb25zKCkuYXBwbHkgeyBpblNhbXBsZVNpemUgPSBzY2FsZSB9CiAgICByZXR1cm4gQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlKHBhdGgsIG9wdHMpPy5hc0ltYWdlQml0bWFwKCkKfQoKcHJpdmF0ZSBmdW4gdmlkZW9GcmFtZShwYXRoOiBTdHJpbmcpOiBJbWFnZUJpdG1hcD8gewogICAgdmFsIHJldHJpZXZlciA9IE1lZGlhTWV0YWRhdGFSZXRyaWV2ZXIoKQogICAgcmV0dXJuIHRyeSB7CiAgICAgICAgcmV0cmlldmVyLnNldERhdGFTb3VyY2UocGF0aCkKICAgICAgICB2YWwgZnJhbWU6IEJpdG1hcD8gPSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuT19NUjEpIHsKICAgICAgICAgICAgcmV0cmlldmVyLmdldFNjYWxlZEZyYW1lQXRUaW1lKDAsIE1lZGlhTWV0YWRhdGFSZXRyaWV2ZXIuT1BUSU9OX0NMT1NFU1RfU1lOQywgVEhVTUJfUFgsIFRIVU1CX1BYKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHJpZXZlci5nZXRGcmFtZUF0VGltZSgwLCBNZWRpYU1ldGFkYXRhUmV0cmlldmVyLk9QVElPTl9DTE9TRVNUX1NZTkMpCiAgICAgICAgfQogICAgICAgIGZyYW1lPy5hc0ltYWdlQml0bWFwKCkKICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgIG51bGwKICAgIH0gZmluYWxseSB7CiAgICAgICAgcnVuQ2F0Y2hpbmcgeyByZXRyaWV2ZXIucmVsZWFzZSgpIH0KICAgIH0KfQoKLyoqIGFwayDlsLHmiorlroPoh6rlt7HnmoTlm77moIfmiqDlh7rmnaUgKi8KcHJpdmF0ZSBmdW4gYXBwSWNvbihjdHg6IENvbnRleHQsIHBhdGg6IFN0cmluZyk6IEltYWdlQml0bWFwPyB7CiAgICB2YWwgcG0gPSBjdHgucGFja2FnZU1hbmFnZXIKICAgIHZhbCBpbmZvID0gcG0uZ2V0UGFja2FnZUFyY2hpdmVJbmZvKHBhdGgsIDApID86IHJldHVybiBudWxsCiAgICBpbmZvLmFwcGxpY2F0aW9uSW5mbz8ubGV0IHsgYWkgLT4KICAgICAgICBhaS5zb3VyY2VEaXIgPSBwYXRoCiAgICAgICAgYWkucHVibGljU291cmNlRGlyID0gcGF0aAogICAgICAgIC8vIOS9jueJiOacrOeUqOaXp+eahCBkcmF3YWJsZSDlrZfmrrXvvIzmlrDniYjmnKznlKggZ2V0QXBwbGljYXRpb25JY29uCiAgICAgICAgdmFsIGQgPSBydW5DYXRjaGluZyB7IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMjYpIGFpLmxvYWRJY29uKHBtKSBlbHNlIGFpLmxvYWRJY29uKHBtKSB9CiAgICAgICAgICAgIC5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBkcmF3YWJsZVRvQml0bWFwKGQsIFRIVU1CX1BYKT8uYXNJbWFnZUJpdG1hcCgpCiAgICB9CiAgICByZXR1cm4gbnVsbAp9Cgpwcml2YXRlIGZ1biBkcmF3YWJsZVRvQml0bWFwKGQ6IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUsIHNpemU6IEludCk6IEJpdG1hcD8gPSBydW5DYXRjaGluZyB7CiAgICBpZiAoZCBpcyBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkJpdG1hcERyYXdhYmxlICYmIGQuYml0bWFwICE9IG51bGwpIHsKICAgICAgICBCaXRtYXAuY3JlYXRlU2NhbGVkQml0bWFwKGQuYml0bWFwLCBzaXplLCBzaXplLCB0cnVlKQogICAgfSBlbHNlIHsKICAgICAgICB2YWwgYm1wID0gQml0bWFwLmNyZWF0ZUJpdG1hcChzaXplLCBzaXplLCBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCkKICAgICAgICB2YWwgY2FudmFzID0gYW5kcm9pZC5ncmFwaGljcy5DYW52YXMoYm1wKQogICAgICAgIGQuc2V0Qm91bmRzKDAsIDAsIHNpemUsIHNpemUpCiAgICAgICAgZC5kcmF3KGNhbnZhcykKICAgICAgICBibXAKICAgIH0KfS5nZXRPck51bGwoKQoKLyoqIOmhuuaJi+aLv+S4gOS4i+WbvueJhy/op4bpopHnmoTlg4/ntKDlsLrlr7jvvIzlsZ7mgKfnqpflj6PnlKjlvpfkuIrvvIjmmoLml7bmsqHnlKjkuIrvvIznlZnnnYDvvIkgKi8KZnVuIGltYWdlU2l6ZU9mKHBhdGg6IFN0cmluZyk6IFNpemU/ID0gcnVuQ2F0Y2hpbmcgewogICAgdmFsIG8gPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKS5hcHBseSB7IGluSnVzdERlY29kZUJvdW5kcyA9IHRydWUgfQogICAgQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlKHBhdGgsIG8pCiAgICBpZiAoby5vdXRXaWR0aCA+IDApIFNpemUoby5vdXRXaWR0aCwgby5vdXRIZWlnaHQpIGVsc2UgbnVsbAp9LmdldE9yTnVsbCgpCg==
+package san.ci.ui.files
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.media.MediaMetadataRetriever
+import android.os.Build
+import android.util.Size
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.produceState
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asImageBitmap
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+/** 小方框里放什么 */
+enum class PreviewKind { Text, Image, Video, App }
+
+/** 一张预览要的两样东西：画什么 + 拿不到时的文字 */
+data class FileVisual(
+    val kind: PreviewKind,
+    val label: String,
+    val image: ImageBitmap? = null,
+)
+
+private val IMAGE_EXT = setOf("png", "jpg", "jpeg", "webp", "gif", "bmp", "heic", "heif", "avif")
+private val VIDEO_EXT = setOf("mp4", "mkv", "avi", "mov", "wmv", "flv", "webm", "3gp", "ts", "m4v")
+
+fun extOf(name: String): String = name.substringAfterLast('.', "").lowercase()
+
+/** 小方框里显示的那几个字：sh / txt / ttf / zip … */
+fun typeLabel(name: String): String {
+    val e = extOf(name)
+    return if (e.isBlank()) "·" else e.take(4)
+}
+
+fun kindOf(name: String): PreviewKind = when (extOf(name)) {
+    in IMAGE_EXT -> PreviewKind.Image
+    in VIDEO_EXT -> PreviewKind.Video
+    "apk" -> PreviewKind.App
+    else -> PreviewKind.Text
+}
+
+/**
+ * 异步把缩略图 / 应用图标捞出来。
+ *
+ * 全部丢到 IO 上做，而且**只在小方框那块用得上**；
+ * 拿不到就返回 null，界面上显示文字类型，不阻塞列表。
+ */
+@Composable
+fun rememberVisual(ctx: Context, path: String, name: String, isDir: Boolean): FileVisual {
+    val kind = kindOf(name)
+    val label = typeLabel(name)
+    val state = produceState(
+        initialValue = FileVisual(kind, label),
+        key1 = path,
+    ) {
+        if (isDir) {
+            value = FileVisual(kind, label)
+            return@produceState
+        }
+        val img = withContext(Dispatchers.IO) {
+            runCatching {
+                when (kind) {
+                    PreviewKind.Image -> decodeImage(path)
+                    PreviewKind.Video -> videoFrame(path)
+                    PreviewKind.App -> appIcon(ctx, path)
+                    PreviewKind.Text -> null
+                }
+            }.getOrNull()
+        }
+        value = FileVisual(kind, label, img)
+    }
+    return state.value
+}
+
+private const val THUMB_PX = 160
+
+private fun decodeImage(path: String): ImageBitmap? {
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeFile(path, bounds)
+    if (bounds.outWidth <= 0) return null
+    var scale = 1
+    while (bounds.outWidth / scale > THUMB_PX * 2) scale *= 2
+    val opts = BitmapFactory.Options().apply { inSampleSize = scale }
+    return BitmapFactory.decodeFile(path, opts)?.asImageBitmap()
+}
+
+private fun videoFrame(path: String): ImageBitmap? {
+    val retriever = MediaMetadataRetriever()
+    return try {
+        retriever.setDataSource(path)
+        val frame: Bitmap? = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) {
+            retriever.getScaledFrameAtTime(0, MediaMetadataRetriever.OPTION_CLOSEST_SYNC, THUMB_PX, THUMB_PX)
+        } else {
+            retriever.getFrameAtTime(0, MediaMetadataRetriever.OPTION_CLOSEST_SYNC)
+        }
+        frame?.asImageBitmap()
+    } catch (e: Throwable) {
+        null
+    } finally {
+        runCatching { retriever.release() }
+    }
+}
+
+/** apk 就把它自己的图标抠出来 */
+private fun appIcon(ctx: Context, path: String): ImageBitmap? {
+    val pm = ctx.packageManager
+    val info = pm.getPackageArchiveInfo(path, 0) ?: return null
+    info.applicationInfo?.let { ai ->
+        ai.sourceDir = path
+        ai.publicSourceDir = path
+        // 低版本用旧的 drawable 字段，新版本用 getApplicationIcon
+        val d = runCatching { if (Build.VERSION.SDK_INT >= 26) ai.loadIcon(pm) else ai.loadIcon(pm) }
+            .getOrNull() ?: return null
+        return drawableToBitmap(d, THUMB_PX)?.asImageBitmap()
+    }
+    return null
+}
+
+private fun drawableToBitmap(d: android.graphics.drawable.Drawable, size: Int): Bitmap? = runCatching {
+    if (d is android.graphics.drawable.BitmapDrawable && d.bitmap != null) {
+        Bitmap.createScaledBitmap(d.bitmap, size, size, true)
+    } else {
+        val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+        val canvas = android.graphics.Canvas(bmp)
+        d.setBounds(0, 0, size, size)
+        d.draw(canvas)
+        bmp
+    }
+}.getOrNull()
+
+/** 顺手拿一下图片/视频的像素尺寸，属性窗口用得上（暂时没用上，留着） */
+fun imageSizeOf(path: String): Size? = runCatching {
+    val o = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeFile(path, o)
+    if (o.outWidth > 0) Size(o.outWidth, o.outHeight) else null
+}.getOrNull()

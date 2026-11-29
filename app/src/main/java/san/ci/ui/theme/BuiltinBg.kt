@@ -1,1 +1,176 @@
-cGFja2FnZSBzYW4uY2kudWkudGhlbWUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQoKLyoqCiAqIOWGhee9ruiDjOaZr+mjjuagvOOAggogKgogKiDnlKjmiLfnu5nkuobkuKTlpZfoh6rlt7HmjJHnmoTlm77vvIzmiZPljIXlnKggYXNzZXRzIOmHjO+8mgogKgogKiB8IOagt+W8jyB8IOebruW9lSB8IOWkp+WbviB8IOadg+mZkOW8ueeql+iDjOaZryB8CiAqIHwtLS18LS0tfC0tLXwtLS18CiAqIHwgKioxKirvvIhua++8iSB8IGBhc3NldHMvYmcvbmtgIHwgMTUg5bygIHwg5rKh5pyJIHwKICogfCAqKjIqKu+8iGdj77yJIHwgYGFzc2V0cy9iZy9nY2AgfCAyMCDlvKAgfCAzIOW8oCB8CiAqIHwgKiroh6rlrprkuYkqKiB8IOeUqOaIt+iHquW3semAiSB8IOKAlCB8IOKAlCB8CiAqCiAqIOavj+asoeWQr+WKqOS7juWvueW6lOebruW9lemHjCoq6ZqP5py65oyR5LiA5bygKirvvIzkuLvpobXkuIrmu5Hlj6/ku6XmjaLkuIvkuIDlvKDjgIIKICog5p2D6ZmQ5by556qX6YKj5byg5Lmf5piv6ZqP5py65oyR77yI5Y+q5pyJIGdjIOacie+8ieOAggogKi8KZW51bSBjbGFzcyBCZ1N0eWxlKHZhbCBpZDogU3RyaW5nLCB2YWwgbGFiZWw6IFN0cmluZykgewogICAgTmsoIm5rIiwgIjEiKSwKICAgIEdjKCJnYyIsICIyIiksCiAgICBDdXN0b20oImN1c3RvbSIsICLoh6rlrprkuYkiKSwKICAgIDsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gb2YoaWQ6IFN0cmluZz8pOiBCZ1N0eWxlID0gZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmlkID09IGlkIH0gPzogTmsKICAgIH0KfQoKb2JqZWN0IEJ1aWx0aW5CZyB7CgogICAgLyoqIGFzc2V0cyDph4zmr4/lpZflm77nmoTnm67lvZUgKi8KICAgIHByaXZhdGUgZnVuIGhlcm9EaXIoc3R5bGU6IEJnU3R5bGUpOiBTdHJpbmcgPSB3aGVuIChzdHlsZSkgewogICAgICAgIEJnU3R5bGUuTmsgLT4gImJnL25rIgogICAgICAgIEJnU3R5bGUuR2MgLT4gImJnL2djIgogICAgICAgIEJnU3R5bGUuQ3VzdG9tIC0+ICIiICAgICAgICAgIC8vIOiHquWumuS5iei1sOeUqOaIt+mAieeahO+8jOS4jei1sOi/meWEvwogICAgfQoKICAgIHByaXZhdGUgZnVuIGRpYWxvZ0RpcihzdHlsZTogQmdTdHlsZSk6IFN0cmluZyA9IHdoZW4gKHN0eWxlKSB7CiAgICAgICAgQmdTdHlsZS5OayAtPiAiYmcvbmtfZGlhbG9nIiAgICAgIC8vIOi/meWll+ayoeacie+8jOS8muaYr+epuueahAogICAgICAgIEJnU3R5bGUuR2MgLT4gImJnL2djX2RpYWxvZyIKICAgICAgICBCZ1N0eWxlLkN1c3RvbSAtPiAiIgogICAgfQoKICAgIC8qKiDliJfkuIDkuKrnm67lvZXkuIvnmoQgcG5n77yI5bim57yT5a2Y77yMYXNzZXRzIOWIl+ihqOS4jeS8muWPmO+8iSAqLwogICAgcHJpdmF0ZSB2YWwgY2FjaGUgPSBIYXNoTWFwPFN0cmluZywgTGlzdDxTdHJpbmc+PigpCgogICAgcHJpdmF0ZSBmdW4gbGlzdChjdHg6IENvbnRleHQsIGRpcjogU3RyaW5nKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICBpZiAoZGlyLmlzQmxhbmsoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgY2FjaGVbZGlyXT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB2YWwgb3V0ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBjdHguYXNzZXRzLmxpc3QoZGlyKT8uZmlsdGVyIHsgaXQuZW5kc1dpdGgoIi5wbmciLCB0cnVlKSB9Py5zb3J0ZWQoKS5vckVtcHR5KCkKICAgICAgICB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgICAgICBjYWNoZVtkaXJdID0gb3V0CiAgICAgICAgcmV0dXJuIG91dAogICAgfQoKICAgIC8qKiDmn5DlpZfpo47moLznmoTlpKflm77ot6/lvoTvvIhhc3NldHMg55u45a+56Lev5b6E77yJICovCiAgICBmdW4gaGVyb0Fzc2V0cyhjdHg6IENvbnRleHQsIHN0eWxlOiBCZ1N0eWxlKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICB2YWwgZGlyID0gaGVyb0RpcihzdHlsZSkKICAgICAgICBpZiAoZGlyLmlzQmxhbmsoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgLy8g4pqg77iPIOW/hemhu+WGmeaIkCAke2Rpcn0g4oCU4oCUIOijuOeahCAiJGRpciIg5Lmf6KGM77yM5L2GICIkaGVyb0RpcihzdHlsZSkiIOaYryoq5LiN5Lya6LCD55So5Ye95pWwKirnmoTvvIwKICAgICAgICAvLyBLb3RsaW4g5Y+q5oqK5a6D5b2T5Y+Y6YeP5ZCN77yM57yW6K+R5pyf55u05o6l5oqlICJGdW5jdGlvbiBpbnZvY2F0aW9uIGV4cGVjdGVkIgogICAgICAgIHJldHVybiBsaXN0KGN0eCwgZGlyKS5tYXAgeyAiJGRpci8kaXQiIH0KICAgIH0KCiAgICAvKiog5p+Q5aWX6aOO5qC855qE5p2D6ZmQ5by556qX6IOM5pmv77yI5Y+v6IO95Li656m677yJICovCiAgICBmdW4gZGlhbG9nQXNzZXRzKGN0eDogQ29udGV4dCwgc3R5bGU6IEJnU3R5bGUpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCBkaXIgPSBkaWFsb2dEaXIoc3R5bGUpCiAgICAgICAgaWYgKGRpci5pc0JsYW5rKCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHJldHVybiBsaXN0KGN0eCwgZGlyKS5tYXAgeyAiJGRpci8kaXQiIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWGheWuuemhteiDjOaZr+OAggogICAgICoKICAgICAqIOWOi+e8qeWMhemHjOavj+S4quagt+W8j+S4gOW8oO+8iGBiZy9wYWdlL25rYOOAgWBiZy9wYWdlL2djYO+8ieOAggogICAgICog6L+Z5pivIuWKn+iDvSAvIOamguiniCAvIOiuvue9riLpgqPlh6DpobXpk7rnmoTlupXjgIIKICAgICAqLwogICAgZnVuIHBhZ2VBc3NldChjdHg6IENvbnRleHQsIHN0eWxlOiBCZ1N0eWxlKTogU3RyaW5nPyB7CiAgICAgICAgaWYgKHN0eWxlID09IEJnU3R5bGUuQ3VzdG9tKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBkaXIgPSAiYmcvcGFnZS8iICsgc3R5bGUuaWQKICAgICAgICByZXR1cm4gbGlzdChjdHgsIGRpcikuZmlyc3RPck51bGwoKT8ubGV0IHsgIiRkaXIvJGl0IiB9CiAgICB9CgogICAgLyoqCiAgICAgKiDorr7nva7pobXog4zmma/jgIIKICAgICAqCiAgICAgKiDljovnvKnljIXmoLnnm67lvZXnu5nkuobkuKTlvKDvvIzmjInmoLflvI/lkI3liIbvvIhgYmcvc2V0dGluZ3MvbmsucG5nYCAvIGBnYy5wbmdg77yJ44CCCiAgICAgKiDorr7nva7pobXlkozlroPmiYDmnInlrZDpobXpg73nlKjlroPjgIIKICAgICAqLwogICAgZnVuIHNldHRpbmdzQXNzZXQoc3R5bGU6IEJnU3R5bGUpOiBTdHJpbmc/ID0gd2hlbiAoc3R5bGUpIHsKICAgICAgICBCZ1N0eWxlLk5rIC0+ICJiZy9zZXR0aW5ncy9uay5wbmciCiAgICAgICAgQmdTdHlsZS5HYyAtPiAiYmcvc2V0dGluZ3MvZ2MucG5nIgogICAgICAgIEJnU3R5bGUuQ3VzdG9tIC0+IG51bGwKICAgIH0KCiAgICAvKiog6ZqP5py65oyR5LiA5byg5aSn5Zu+ICovCiAgICBmdW4gcmFuZG9tSGVybyhjdHg6IENvbnRleHQsIHN0eWxlOiBCZ1N0eWxlKTogU3RyaW5nPyA9CiAgICAgICAgaGVyb0Fzc2V0cyhjdHgsIHN0eWxlKS5yYW5kb21Pck51bGwoKQoKICAgIC8qKiDpmo/mnLrmjJHkuIDlvKDmnYPpmZDlvLnnqpfog4zmma8gKi8KICAgIGZ1biByYW5kb21EaWFsb2coY3R4OiBDb250ZXh0LCBzdHlsZTogQmdTdHlsZSk6IFN0cmluZz8gPQogICAgICAgIGRpYWxvZ0Fzc2V0cyhjdHgsIHN0eWxlKS5yYW5kb21Pck51bGwoKQoKICAgIC8qKgogICAgICog5bey6Kej56CB55qE5Zu+57yT5a2Y44CCCiAgICAgKgogICAgICog5Li65LuA5LmI6KaB5pyJ77ya5LiA5byg5LiA55m+5aSaIEtCIOeahCBQTkcg6Kej5Ye65p2l5piv5aW95YegIE1C77yM5q+P5qyh5YiH6YO9546w6KejCiAgICAgKiDkvJrmmI7mmL7pob/kuIDkuIvvvIjnlKjmiLflj43ppogi5YiH5o2i5pe25aSq5Y2hIu+8ieOAggogICAgICog6ICM5LiU6L+Z5Lqb5Zu+5pivKirmiZPljIXmrbvnmoQqKu+8jOWGheWuueawuOi/nOS4jeWPmO+8jOe8k+WtmOi1t+adpeWujOWFqOWuieWFqOOAggogICAgICovCiAgICBwcml2YXRlIHZhbCBiaXRtYXBDYWNoZSA9IEhhc2hNYXA8U3RyaW5nLCBCaXRtYXA+KCkKCiAgICAvKiog5LuOIGFzc2V0cyDor7vkuIDlvKDlm77vvIjluKbnvJPlrZjvvIkgKi8KICAgIGZ1biBsb2FkKGN0eDogQ29udGV4dCwgYXNzZXRQYXRoOiBTdHJpbmc/KTogQml0bWFwPyB7CiAgICAgICAgaWYgKGFzc2V0UGF0aC5pc051bGxPckJsYW5rKCkpIHJldHVybiBudWxsCiAgICAgICAgYml0bWFwQ2FjaGVbYXNzZXRQYXRoXT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB2YWwgYm1wID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBjdHguYXNzZXRzLm9wZW4oYXNzZXRQYXRoKS51c2UgeyBCaXRtYXBGYWN0b3J5LmRlY29kZVN0cmVhbShpdCkgfQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgICAgICBpZiAoYm1wICE9IG51bGwpIGJpdG1hcENhY2hlW2Fzc2V0UGF0aF0gPSBibXAKICAgICAgICByZXR1cm4gYm1wCiAgICB9CgogICAgLyoqCiAgICAgKiDpooTng63jgIIKICAgICAqCiAgICAgKiDnlKjmiLfopoHmsYIi5omT5byA5bqU55So5pe25bCx5bCG6L+Z5Lqb5YeG5aSH5bCx57uqIiDigJTigJQg5omA5Lul5ZCv5Yqo5pe25oqK5b2T5YmN5qC35byP55qECiAgICAgKiDpgqPlh6DlvKDvvIjlpKflm74gLyDlhoXlrrnpobUgLyDorr7nva7pobUgLyDmnYPpmZDlvLnnqpfvvInlhYjop6Plpb3mlL7nvJPlrZjph4zvvIwKICAgICAqIOS5i+WQjuWIh+aNouWwseaYr+ebtOaOpeaLv++8jOayoeacieino+eggemCo+S4gOS4i+OAggogICAgICoKICAgICAqIOWPqueDreW9k+WJjeagt+W8j++8mjEgLyAyIOS4pOWll+WFqOeDreeahOivneimgeWNoOWNgeWHoCBNQiDlhoXlrZjvvIzkuI3lgLzlvZPjgIIKICAgICAqLwogICAgZnVuIHByZWxvYWQoY3R4OiBDb250ZXh0LCBzdHlsZTogQmdTdHlsZSkgewogICAgICAgIGlmIChzdHlsZSA9PSBCZ1N0eWxlLkN1c3RvbSkgcmV0dXJuCiAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAvLyDlpKflm77lhYjmnaXkuIDlvKDvvIjov5nlvKDmmK/nlYzpnaLkuIrmnIDmmL7nnLznmoTvvIkKICAgICAgICAgICAgcmFuZG9tSGVybyhjdHgsIHN0eWxlKT8ubGV0IHsgbG9hZChjdHgsIGl0KSB9CiAgICAgICAgICAgIC8vIOWGheWuuemhtSAvIOiuvue9rumhtQogICAgICAgICAgICBwYWdlQXNzZXQoY3R4LCBzdHlsZSk/LmxldCB7IGxvYWQoY3R4LCBpdCkgfQogICAgICAgICAgICBzZXR0aW5nc0Fzc2V0KHN0eWxlKT8ubGV0IHsgbG9hZChjdHgsIGl0KSB9CiAgICAgICAgICAgIC8vIOadg+mZkOW8ueeql+eahOiDjOaZr++8iOWPquacieagt+W8jyAyIOacie+8iQogICAgICAgICAgICByYW5kb21EaWFsb2coY3R4LCBzdHlsZSk/LmxldCB7IGxvYWQoY3R4LCBpdCkgfQogICAgICAgIH0KICAgIH0KCiAgICAvKiog5riF57yT5a2Y77yI5o2i5qC35byP55qE5pe25YCZ5oqK5LiN6KaB55qE5Lii5o6J77yM55yB5YaF5a2Y77yJICovCiAgICBmdW4gdHJpbShrZWVwU3R5bGU6IEJnU3R5bGUsIGN0eDogQ29udGV4dCkgewogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGtlZXBQcmVmaXhlcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICJiZy8iICsga2VlcFN0eWxlLmlkICsgIi8iLAogICAgICAgICAgICAgICAgImJnL3BhZ2UvIiArIGtlZXBTdHlsZS5pZCArICIvIiwKICAgICAgICAgICAgICAgICJiZy8iICsga2VlcFN0eWxlLmlkICsgIl9kaWFsb2cvIiwKICAgICAgICAgICAgICAgICJiZy9zZXR0aW5ncy8iICsga2VlcFN0eWxlLmlkLAogICAgICAgICAgICAgICAgImJnL2J0bl8iICsga2VlcFN0eWxlLmlkLAogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCBkZWFkID0gYml0bWFwQ2FjaGUua2V5cy5maWx0ZXJOb3QgeyBrIC0+IGtlZXBQcmVmaXhlcy5hbnkgeyBrLnN0YXJ0c1dpdGgoaXQpIH0gfQogICAgICAgICAgICBkZWFkLmZvckVhY2ggeyBiaXRtYXBDYWNoZS5yZW1vdmUoaXQpIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDlvZPliY3or6XnlKjlk6rlvKDjgIIKICAgICAqCiAgICAgKiDoh6rlrprkuYkg4oaSIOeUqOeUqOaIt+iHquW3seiuvueahO+8iFtUaGVtZVByZWZzLmN1cnJlbnRIZXJvXe+8iQogICAgICogMSAvIDIgIOKGkiDku47lhoXnva7ph4zpmo/mnLrvvIjmr4/mrKHlkK/liqjmiJbogIXkuIrmu5HmjaLvvIkKICAgICAqLwogICAgZnVuIHJlc29sdmUoY3R4OiBDb250ZXh0LCBwcmVmczogVGhlbWVQcmVmcyk6IFN0cmluZz8gPSB3aGVuIChwcmVmcy5iZ1N0eWxlKSB7CiAgICAgICAgQmdTdHlsZS5DdXN0b20gLT4gcHJlZnMuY3VycmVudEhlcm8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICBlbHNlIC0+IHByZWZzLmJ1aWx0aW5IZXJvLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID86IHJhbmRvbUhlcm8oY3R4LCBwcmVmcy5iZ1N0eWxlKT8uYWxzbyB7IHByZWZzLnVwZGF0ZUJ1aWx0aW5IZXJvKGl0KSB9CiAgICB9Cn0K
+package san.ci.ui.theme
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+
+/**
+ * 内置背景风格。
+ *
+ * 用户给了两套自己挑的图，打包在 assets 里：
+ *
+ * | 样式 | 目录 | 大图 | 权限弹窗背景 |
+ * |---|---|---|---|
+ * | **1**（nk） | `assets/bg/nk` | 15 张 | 没有 |
+ * | **2**（gc） | `assets/bg/gc` | 20 张 | 3 张 |
+ * | **自定义** | 用户自己选 | — | — |
+ *
+ * 每次启动从对应目录里**随机挑一张**，主页上滑可以换下一张。
+ * 权限弹窗那张也是随机挑（只有 gc 有）。
+ */
+enum class BgStyle(val id: String, val label: String) {
+    Nk("nk", "1"),
+    Gc("gc", "2"),
+    Custom("custom", "自定义"),
+    ;
+
+    companion object {
+        fun of(id: String?): BgStyle = entries.firstOrNull { it.id == id } ?: Nk
+    }
+}
+
+object BuiltinBg {
+
+    /** assets 里每套图的目录 */
+    private fun heroDir(style: BgStyle): String = when (style) {
+        BgStyle.Nk -> "bg/nk"
+        BgStyle.Gc -> "bg/gc"
+        BgStyle.Custom -> ""          // 自定义走用户选的，不走这儿
+    }
+
+    private fun dialogDir(style: BgStyle): String = when (style) {
+        BgStyle.Nk -> "bg/nk_dialog"      // 这套没有，会是空的
+        BgStyle.Gc -> "bg/gc_dialog"
+        BgStyle.Custom -> ""
+    }
+
+    /** 列一个目录下的 png（带缓存，assets 列表不会变） */
+    private val cache = HashMap<String, List<String>>()
+
+    private fun list(ctx: Context, dir: String): List<String> {
+        if (dir.isBlank()) return emptyList()
+        cache[dir]?.let { return it }
+        val out = runCatching {
+            ctx.assets.list(dir)?.filter { it.endsWith(".png", true) }?.sorted().orEmpty()
+        }.getOrDefault(emptyList())
+        cache[dir] = out
+        return out
+    }
+
+    /** 某套风格的大图路径（assets 相对路径） */
+    fun heroAssets(ctx: Context, style: BgStyle): List<String> {
+        val dir = heroDir(style)
+        if (dir.isBlank()) return emptyList()
+        // ⚠️ 必须写成 ${dir} —— 裸的 "$dir" 也行，但 "$heroDir(style)" 是**不会调用函数**的，
+        // Kotlin 只把它当变量名，编译期直接报 "Function invocation expected"
+        return list(ctx, dir).map { "$dir/$it" }
+    }
+
+    /** 某套风格的权限弹窗背景（可能为空） */
+    fun dialogAssets(ctx: Context, style: BgStyle): List<String> {
+        val dir = dialogDir(style)
+        if (dir.isBlank()) return emptyList()
+        return list(ctx, dir).map { "$dir/$it" }
+    }
+
+    /**
+     * 内容页背景。
+     *
+     * 压缩包里每个样式一张（`bg/page/nk`、`bg/page/gc`）。
+     * 这是"功能 / 概览 / 设置"那几页铺的底。
+     */
+    fun pageAsset(ctx: Context, style: BgStyle): String? {
+        if (style == BgStyle.Custom) return null
+        val dir = "bg/page/" + style.id
+        return list(ctx, dir).firstOrNull()?.let { "$dir/$it" }
+    }
+
+    /**
+     * 设置页背景。
+     *
+     * 压缩包根目录给了两张，按样式名分（`bg/settings/nk.png` / `gc.png`）。
+     * 设置页和它所有子页都用它。
+     */
+    fun settingsAsset(style: BgStyle): String? = when (style) {
+        BgStyle.Nk -> "bg/settings/nk.png"
+        BgStyle.Gc -> "bg/settings/gc.png"
+        BgStyle.Custom -> null
+    }
+
+    /** 随机挑一张大图 */
+    fun randomHero(ctx: Context, style: BgStyle): String? =
+        heroAssets(ctx, style).randomOrNull()
+
+    /** 随机挑一张权限弹窗背景 */
+    fun randomDialog(ctx: Context, style: BgStyle): String? =
+        dialogAssets(ctx, style).randomOrNull()
+
+    /**
+     * 已解码的图缓存。
+     *
+     * 为什么要有：一张一百多 KB 的 PNG 解出来是好几 MB，每次切都现解
+     * 会明显顿一下（用户反馈"切换时太卡"）。
+     * 而且这些图是**打包死的**，内容永远不变，缓存起来完全安全。
+     */
+    private val bitmapCache = HashMap<String, Bitmap>()
+
+    /** 从 assets 读一张图（带缓存） */
+    fun load(ctx: Context, assetPath: String?): Bitmap? {
+        if (assetPath.isNullOrBlank()) return null
+        bitmapCache[assetPath]?.let { return it }
+        val bmp = runCatching {
+            ctx.assets.open(assetPath).use { BitmapFactory.decodeStream(it) }
+        }.getOrNull()
+        if (bmp != null) bitmapCache[assetPath] = bmp
+        return bmp
+    }
+
+    /**
+     * 预热。
+     *
+     * 用户要求"打开应用时就将这些准备就绪" —— 所以启动时把当前样式的
+     * 那几张（大图 / 内容页 / 设置页 / 权限弹窗）先解好放缓存里，
+     * 之后切换就是直接拿，没有解码那一下。
+     *
+     * 只热当前样式：1 / 2 两套全热的话要占十几 MB 内存，不值当。
+     */
+    fun preload(ctx: Context, style: BgStyle) {
+        if (style == BgStyle.Custom) return
+        runCatching {
+            // 大图先来一张（这张是界面上最显眼的）
+            randomHero(ctx, style)?.let { load(ctx, it) }
+            // 内容页 / 设置页
+            pageAsset(ctx, style)?.let { load(ctx, it) }
+            settingsAsset(style)?.let { load(ctx, it) }
+            // 权限弹窗的背景（只有样式 2 有）
+            randomDialog(ctx, style)?.let { load(ctx, it) }
+        }
+    }
+
+    /** 清缓存（换样式的时候把不要的丢掉，省内存） */
+    fun trim(keepStyle: BgStyle, ctx: Context) {
+        runCatching {
+            val keepPrefixes = listOf(
+                "bg/" + keepStyle.id + "/",
+                "bg/page/" + keepStyle.id + "/",
+                "bg/" + keepStyle.id + "_dialog/",
+                "bg/settings/" + keepStyle.id,
+                "bg/btn_" + keepStyle.id,
+            )
+            val dead = bitmapCache.keys.filterNot { k -> keepPrefixes.any { k.startsWith(it) } }
+            dead.forEach { bitmapCache.remove(it) }
+        }
+    }
+
+    /**
+     * 当前该用哪张。
+     *
+     * 自定义 → 用用户自己设的（[ThemePrefs.currentHero]）
+     * 1 / 2  → 从内置里随机（每次启动或者上滑换）
+     */
+    fun resolve(ctx: Context, prefs: ThemePrefs): String? = when (prefs.bgStyle) {
+        BgStyle.Custom -> prefs.currentHero.takeIf { it.isNotBlank() }
+        else -> prefs.builtinHero.takeIf { it.isNotBlank() }
+            ?: randomHero(ctx, prefs.bgStyle)?.also { prefs.updateBuiltinHero(it) }
+    }
+}

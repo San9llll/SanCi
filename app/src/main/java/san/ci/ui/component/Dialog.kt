@@ -1,1 +1,181 @@
-Ly8gQWRhcHRlZCBmcm9tIEFzdGVyIChMeXJhVm9pZC9Bc3RlciwgR1BMLTMuMCkKcGFja2FnZSBzYW4uY2kudWkuY29tcG9uZW50CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud3JhcENvbnRlbnRIZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkud2luZG93LkRpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS53aW5kb3cuRGlhbG9nUHJvcGVydGllcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS53aW5kb3cuU2VjdXJlRmxhZ1BvbGljeQppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLkJ1dHRvbkRlZmF1bHRzCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuQ2FyZAppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLkNpcmN1bGFyUHJvZ3Jlc3NJbmRpY2F0b3IKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5iYXNpYy5UZXh0CmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmFzaWMuVGV4dEJ1dHRvbgppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLnRoZW1lLk1pdWl4VGhlbWUKCi8qKiDlhbPpl63mjInpkq7nmoTlhZzlupXmlofmoYggKi8KcHJpdmF0ZSBjb25zdCB2YWwgRGVmYXVsdENvbmZpcm0gPSAi56Gu5a6aIgpwcml2YXRlIGNvbnN0IHZhbCBEZWZhdWx0RGlzbWlzcyA9ICLlj5bmtogiCgovKioKICog56Gu6K6k5by556qXIOKAlOKAlCDlsLrlr7jnhacgQXN0ZXIg55qEIENvbmZpcm1EaWFsb2fvvJoKICogMzIwZHAg5a6944CBMjhkcCDlnIbop5LjgIEyNGRwIOWGhei+uei3ne+8jOS4pOS4quaMiemSruWQhOWNoOS4gOWNiuOAggogKi8KQENvbXBvc2FibGUKZnVuIENvbmZpcm1EaWFsb2coCiAgICB0aXRsZTogU3RyaW5nLAogICAgY29udGVudDogU3RyaW5nLAogICAgb25Db25maXJtOiAoKSAtPiBVbml0LAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LAogICAgY29uZmlybVRleHQ6IFN0cmluZyA9IERlZmF1bHRDb25maXJtLAogICAgZGlzbWlzc1RleHQ6IFN0cmluZyA9IERlZmF1bHREaXNtaXNzLAopIHsKICAgIERpYWxvZygKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0geyBvbkRpc21pc3MoKSB9LAogICAgICAgIHByb3BlcnRpZXMgPSBEaWFsb2dQcm9wZXJ0aWVzKAogICAgICAgICAgICBkZWNvckZpdHNTeXN0ZW1XaW5kb3dzID0gdHJ1ZSwKICAgICAgICAgICAgdXNlUGxhdGZvcm1EZWZhdWx0V2lkdGggPSBmYWxzZSwKICAgICAgICAgICAgc2VjdXJlUG9saWN5ID0gU2VjdXJlRmxhZ1BvbGljeS5TZWN1cmVPZmYsCiAgICAgICAgKSwKICAgICkgewogICAgICAgIENhcmQoCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoMzIwLmRwKS53cmFwQ29udGVudEhlaWdodCgpLAogICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSAyOC5kcCwKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDI0LmRwKSwKICAgICAgICAgICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5LAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKGJvdHRvbSA9IDEyLmRwKSwKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gdGl0bGUsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNaXVpeFRoZW1lLnRleHRTdHlsZXMudGl0bGU0LAogICAgICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBpZiAoY29udGVudC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBCb3goTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkucGFkZGluZyhib3R0b20gPSAyMC5kcCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gY29udGVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWl1aXhUaGVtZS50ZXh0U3R5bGVzLmJvZHkxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVNlY29uZGFyeSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoOC5kcCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMi5kcCksCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZGlzbWlzc1RleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSBvbkRpc21pc3MsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGNvbmZpcm1UZXh0LAogICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25Db25maXJtLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLnRleHRCdXR0b25Db2xvcnNQcmltYXJ5KCksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKiog6L2s5ZyI5by556qX77yIQXN0ZXIg55qEIExvYWRpbmdEaWFsb2fvvJoxMDBkcCDmlrnljaHjgIEyNGRwIOWchuinku+8iSAqLwpAQ29tcG9zYWJsZQpmdW4gTG9hZGluZ0RpYWxvZygpIHsKICAgIERpYWxvZygKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0ge30sCiAgICAgICAgcHJvcGVydGllcyA9IERpYWxvZ1Byb3BlcnRpZXMoCiAgICAgICAgICAgIGRpc21pc3NPbkNsaWNrT3V0c2lkZSA9IGZhbHNlLAogICAgICAgICAgICBkaXNtaXNzT25CYWNrUHJlc3MgPSBmYWxzZSwKICAgICAgICAgICAgdXNlUGxhdGZvcm1EZWZhdWx0V2lkdGggPSBmYWxzZSwKICAgICAgICApLAogICAgKSB7CiAgICAgICAgQ2FyZCgKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDEwMC5kcCksCiAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IDI0LmRwLAogICAgICAgICkgewogICAgICAgICAgICBCb3goTW9kaWZpZXIuZmlsbE1heFNpemUoKSwgY29udGVudEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXIpIHsKICAgICAgICAgICAgICAgIENpcmN1bGFyUHJvZ3Jlc3NJbmRpY2F0b3IoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgovKioKICog56Gu6K6k5by556qX55qE566A5piT5Y+l5p+EIOKAlOKAlCBBc3RlciDpgqPlpZfmmK8gc3VzcGVuZCDnmoTvvIzov5nph4znlKjnirbmgIHlrp7njrDvvIwKICog55So5rOV77yaYHZhbCBjb25maXJtID0gcmVtZW1iZXJDb25maXJtKCk7IC4uLjsgY29uZmlybS5hc2sgeyDnnJ/opoHmiafooYznmoTkuosgfSBgCiAqLwpjbGFzcyBDb25maXJtSGFuZGxlIGludGVybmFsIGNvbnN0cnVjdG9yKAogICAgcHJpdmF0ZSB2YWwgb25TdGF0ZTogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICBwcml2YXRlIHZhbCBtZXRhOiBNdXRhYmxlQ29uZmlybU1ldGEsCikgewogICAgdmFyIHZpc2libGUgYnkgbXV0YWJsZVN0YXRlT2YoZmFsc2UpCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBmdW4gYXNrKGJsb2NrOiAoKSAtPiBVbml0KSB7CiAgICAgICAgbWV0YS5ibG9jayA9IGJsb2NrCiAgICAgICAgdmlzaWJsZSA9IHRydWUKICAgICAgICBvblN0YXRlKHRydWUpCiAgICB9CgogICAgZnVuIGhpZGUoKSB7CiAgICAgICAgdmlzaWJsZSA9IGZhbHNlCiAgICAgICAgb25TdGF0ZShmYWxzZSkKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gcnVuKCkgewogICAgICAgIG1ldGEuYmxvY2s/Lmludm9rZSgpCiAgICAgICAgaGlkZSgpCiAgICB9Cn0KCmludGVybmFsIGNsYXNzIE11dGFibGVDb25maXJtTWV0YSB7CiAgICB2YXIgdGl0bGU6IFN0cmluZyA9IERlZmF1bHRDb25maXJtCiAgICB2YXIgY29udGVudDogU3RyaW5nID0gIiIKICAgIHZhciBibG9jazogKCgpIC0+IFVuaXQpPyA9IG51bGwKfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyQ29uZmlybSgKICAgIHRpdGxlOiBTdHJpbmcgPSAi56Gu6K6k5pON5L2cIiwKICAgIGNvbnRlbnQ6IFN0cmluZyA9ICIiLAopOiBDb25maXJtSGFuZGxlIHsKICAgIHZhbCBtZXRhID0gcmVtZW1iZXIgeyBNdXRhYmxlQ29uZmlybU1ldGEoKS5hbHNvIHsgaXQudGl0bGUgPSB0aXRsZTsgaXQuY29udGVudCA9IGNvbnRlbnQgfSB9CiAgICB2YXIgc3RhdGUgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFsIGhhbmRsZSA9IHJlbWVtYmVyKG1ldGEpIHsgQ29uZmlybUhhbmRsZSh7IHN0YXRlID0gaXQgfSwgbWV0YSkgfQogICAgaWYgKHN0YXRlKSB7CiAgICAgICAgQ29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBtZXRhLnRpdGxlLAogICAgICAgICAgICBjb250ZW50ID0gbWV0YS5jb250ZW50LAogICAgICAgICAgICBvbkNvbmZpcm0gPSB7IGhhbmRsZS5ydW4oKSB9LAogICAgICAgICAgICBvbkRpc21pc3MgPSB7IGhhbmRsZS5oaWRlKCkgfSwKICAgICAgICApCiAgICB9CiAgICByZXR1cm4gaGFuZGxlCn0K
+// Adapted from Aster (LyraVoid/Aster, GPL-3.0)
+package san.ci.ui.component
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentHeight
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import androidx.compose.ui.window.SecureFlagPolicy
+import top.yukonga.miuix.kmp.basic.ButtonDefaults
+import top.yukonga.miuix.kmp.basic.Card
+import top.yukonga.miuix.kmp.basic.CircularProgressIndicator
+import top.yukonga.miuix.kmp.basic.Text
+import top.yukonga.miuix.kmp.basic.TextButton
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/** 关闭按钮的兜底文案 */
+private const val DefaultConfirm = "确定"
+private const val DefaultDismiss = "取消"
+
+/**
+ * 确认弹窗 —— 尺寸照 Aster 的 ConfirmDialog：
+ * 320dp 宽、28dp 圆角、24dp 内边距，两个按钮各占一半。
+ */
+@Composable
+fun ConfirmDialog(
+    title: String,
+    content: String,
+    onConfirm: () -> Unit,
+    onDismiss: () -> Unit,
+    confirmText: String = DefaultConfirm,
+    dismissText: String = DefaultDismiss,
+) {
+    Dialog(
+        onDismissRequest = { onDismiss() },
+        properties = DialogProperties(
+            decorFitsSystemWindows = true,
+            usePlatformDefaultWidth = false,
+            securePolicy = SecureFlagPolicy.SecureOff,
+        ),
+    ) {
+        Card(
+            modifier = Modifier.width(320.dp).wrapContentHeight(),
+            cornerRadius = 28.dp,
+        ) {
+            Column(
+                modifier = Modifier.padding(24.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Text(
+                    modifier = Modifier.fillMaxWidth().padding(bottom = 12.dp),
+                    text = title,
+                    style = MiuixTheme.textStyles.title4,
+                    textAlign = TextAlign.Center,
+                )
+                if (content.isNotBlank()) {
+                    Box(Modifier.fillMaxWidth().padding(bottom = 20.dp)) {
+                        Text(
+                            modifier = Modifier.fillMaxWidth(),
+                            text = content,
+                            style = MiuixTheme.textStyles.body1,
+                            color = MiuixTheme.colorScheme.onSurfaceSecondary,
+                            textAlign = TextAlign.Center,
+                        )
+                    }
+                } else {
+                    Spacer(Modifier.height(8.dp))
+                }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                ) {
+                    TextButton(
+                        text = dismissText,
+                        onClick = onDismiss,
+                        modifier = Modifier.weight(1f),
+                    )
+                    TextButton(
+                        text = confirmText,
+                        onClick = onConfirm,
+                        modifier = Modifier.weight(1f),
+                        colors = ButtonDefaults.textButtonColorsPrimary(),
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** 转圈弹窗（Aster 的 LoadingDialog：100dp 方卡、24dp 圆角） */
+@Composable
+fun LoadingDialog() {
+    Dialog(
+        onDismissRequest = {},
+        properties = DialogProperties(
+            dismissOnClickOutside = false,
+            dismissOnBackPress = false,
+            usePlatformDefaultWidth = false,
+        ),
+    ) {
+        Card(
+            modifier = Modifier.size(100.dp),
+            cornerRadius = 24.dp,
+        ) {
+            Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                CircularProgressIndicator()
+            }
+        }
+    }
+}
+
+/**
+ * 确认弹窗的简易句柄 —— Aster 那套是 suspend 的，这里用状态实现，
+ * 用法：`val confirm = rememberConfirm(); ...; confirm.ask { 真要执行的事 } `
+ */
+class ConfirmHandle internal constructor(
+    private val onState: (Boolean) -> Unit,
+    private val meta: MutableConfirmMeta,
+) {
+    var visible by mutableStateOf(false)
+        private set
+
+    fun ask(block: () -> Unit) {
+        meta.block = block
+        visible = true
+        onState(true)
+    }
+
+    fun hide() {
+        visible = false
+        onState(false)
+    }
+
+    internal fun run() {
+        meta.block?.invoke()
+        hide()
+    }
+}
+
+internal class MutableConfirmMeta {
+    var title: String = DefaultConfirm
+    var content: String = ""
+    var block: (() -> Unit)? = null
+}
+
+@Composable
+fun rememberConfirm(
+    title: String = "确认操作",
+    content: String = "",
+): ConfirmHandle {
+    val meta = remember { MutableConfirmMeta().also { it.title = title; it.content = content } }
+    var state by remember { mutableStateOf(false) }
+    val handle = remember(meta) { ConfirmHandle({ state = it }, meta) }
+    if (state) {
+        ConfirmDialog(
+            title = meta.title,
+            content = meta.content,
+            onConfirm = { handle.run() },
+            onDismiss = { handle.hide() },
+        )
+    }
+    return handle
+}

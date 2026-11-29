@@ -1,1 +1,173 @@
-Ly8gTmFrb3VyIOe7iOerr+eahCBuYXRpdmUg5bGC44CCCi8vCi8vIEphdmEg5rKh5pyJ5Lyq57uI56uv55qEIEFQSe+8jOaJgOS7peW/hemhu+iHquW3sSBmb3JrcHR577yaCi8vICAgZm9ya3B0eSgpIOS8muW8gOS4gOWvuSBtYXN0ZXIvc2xhdmXvvIzlrZDov5vnqIvmioogc2xhdmUg5b2T5oiQ5o6n5Yi257uI56uv77yMCi8vICAg5LqO5pivIGlzYXR0eSgpIOS4uuecn+OAgWxzIOS8muW4puminOiJsuOAgXZpbS90b3Ag6L+Z5Lqb5YWo5bGP56iL5bqP5Lmf6K6k5b6X5Ye65p2l44CCCi8vCi8vIOWPquWBmuWbm+S7tuS6i++8muW8gOOAgeaUueeql+WPo+Wkp+Wwj+OAgeWPkeS/oeWPt+OAgeaUtuWwuOOAguivu+WGmeS6pOe7mSBKYXZhIOmCo+i+ueeahOa1geOAggojaW5jbHVkZSA8am5pLmg+CiNpbmNsdWRlIDxlcnJuby5oPgojaW5jbHVkZSA8ZmNudGwuaD4KI2luY2x1ZGUgPHB0eS5oPgojaW5jbHVkZSA8c2lnbmFsLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0cmluZy5oPgojaW5jbHVkZSA8c3lzL2lvY3RsLmg+CiNpbmNsdWRlIDxzeXMvd2FpdC5oPgojaW5jbHVkZSA8dGVybWlvcy5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CiNpbmNsdWRlIDxhbmRyb2lkL2xvZy5oPgoKI2RlZmluZSBMT0dfVEFHICJOYWtvdXJUZXJtIgojZGVmaW5lIExPR0UoLi4uKSBfX2FuZHJvaWRfbG9nX3ByaW50KEFORFJPSURfTE9HX0VSUk9SLCBMT0dfVEFHLCBfX1ZBX0FSR1NfXykKCi8qKiDmiorkuIDkuKogSmF2YSBTdHJpbmcg6L2s5oiQIEMg5a2X56ym5Liy77yI6LCD55So5pa56LSf6LSjIGZyZWXvvIkgKi8Kc3RhdGljIGNoYXIgKmR1cF9zdHJpbmcoSk5JRW52ICplbnYsIGpzdHJpbmcgcykgewogICAgaWYgKHMgPT0gTlVMTCkgcmV0dXJuIE5VTEw7CiAgICBjb25zdCBjaGFyICp1dGYgPSAoKmVudiktPkdldFN0cmluZ1VURkNoYXJzKGVudiwgcywgTlVMTCk7CiAgICBpZiAodXRmID09IE5VTEwpIHJldHVybiBOVUxMOwogICAgY2hhciAqb3V0ID0gc3RyZHVwKHV0Zik7CiAgICAoKmVudiktPlJlbGVhc2VTdHJpbmdVVEZDaGFycyhlbnYsIHMsIHV0Zik7CiAgICByZXR1cm4gb3V0Owp9CgpzdGF0aWMgdm9pZCBmcmVlX2FycmF5KGNoYXIgKiphcnIsIGludCBuKSB7CiAgICBpZiAoYXJyID09IE5VTEwpIHJldHVybjsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbjsgaSsrKSBmcmVlKGFycltpXSk7CiAgICBmcmVlKGFycik7Cn0KCi8qKgogKiDlvIDkuIDkuKrnu4jnq6/kvJror53jgIIKICoKICog6L+U5ZueIG1hc3RlciBmZO+8iOWksei0pei/lOWbniAtMe+8ie+8jOWtkOi/m+eoiyBwaWQg5YaZ6L+bIHBpZE91dFswXeOAggogKiBjbWQg5pivIGFyZ3bvvIjnrKzkuIDkuKrmmK/nqIvluo/vvInvvIxlbnYg5pivICJLPVYiIOaVsOe7hOOAggogKi8KSk5JRVhQT1JUIGppbnQgSk5JQ0FMTApKYXZhX2xvX25hdWlfdGVybV9UZXJtaW5hbE5hdGl2ZV9jcmVhdGVTdWJwcm9jZXNzKAogICAgICAgIEpOSUVudiAqZW52LCBqY2xhc3MgY2xhenosCiAgICAgICAgam9iamVjdEFycmF5IGNtZEFycmF5LCBqc3RyaW5nIGN3ZFN0ciwgam9iamVjdEFycmF5IGVudkFycmF5LAogICAgICAgIGppbnRBcnJheSBwaWRPdXQsIGppbnQgcm93cywgamludCBjb2xzKSB7CgogICAgaWYgKGNtZEFycmF5ID09IE5VTEwpIHJldHVybiAtMTsKICAgIGpzaXplIGNtZExlbiA9ICgqZW52KS0+R2V0QXJyYXlMZW5ndGgoZW52LCBjbWRBcnJheSk7CiAgICBpZiAoY21kTGVuIDw9IDApIHJldHVybiAtMTsKCiAgICAvLyAtLS0tIOWFiOaKiuaJgOacieWtl+espuS4suWPluWHuuadpeOAgmZvcmsg5LmL5ZCO5LiN6IO95YaN56KwIEpOSSAtLS0tCiAgICBjaGFyICoqYXJndiA9IGNhbGxvYygoc2l6ZV90KSBjbWRMZW4gKyAxLCBzaXplb2YoY2hhciAqKSk7CiAgICBpZiAoYXJndiA9PSBOVUxMKSByZXR1cm4gLTE7CiAgICBmb3IgKGpzaXplIGkgPSAwOyBpIDwgY21kTGVuOyBpKyspIHsKICAgICAgICBqc3RyaW5nIHMgPSAoanN0cmluZykgKCplbnYpLT5HZXRPYmplY3RBcnJheUVsZW1lbnQoZW52LCBjbWRBcnJheSwgaSk7CiAgICAgICAgYXJndltpXSA9IGR1cF9zdHJpbmcoZW52LCBzKTsKICAgICAgICAoKmVudiktPkRlbGV0ZUxvY2FsUmVmKGVudiwgcyk7CiAgICB9CiAgICBhcmd2W2NtZExlbl0gPSBOVUxMOwoKICAgIGNoYXIgKmN3ZCA9IGR1cF9zdHJpbmcoZW52LCBjd2RTdHIpOwoKICAgIGpzaXplIGVudkxlbiA9IGVudkFycmF5ID8gKCplbnYpLT5HZXRBcnJheUxlbmd0aChlbnYsIGVudkFycmF5KSA6IDA7CiAgICBjaGFyICoqZW52diA9IE5VTEw7CiAgICBpZiAoZW52TGVuID4gMCkgewogICAgICAgIGVudnYgPSBjYWxsb2MoKHNpemVfdCkgZW52TGVuLCBzaXplb2YoY2hhciAqKSk7CiAgICAgICAgZm9yIChqc2l6ZSBpID0gMDsgaSA8IGVudkxlbjsgaSsrKSB7CiAgICAgICAgICAgIGpzdHJpbmcgcyA9IChqc3RyaW5nKSAoKmVudiktPkdldE9iamVjdEFycmF5RWxlbWVudChlbnYsIGVudkFycmF5LCBpKTsKICAgICAgICAgICAgZW52dltpXSA9IGR1cF9zdHJpbmcoZW52LCBzKTsKICAgICAgICAgICAgKCplbnYpLT5EZWxldGVMb2NhbFJlZihlbnYsIHMpOwogICAgICAgIH0KICAgIH0KCiAgICBzdHJ1Y3Qgd2luc2l6ZSB3czsKICAgIG1lbXNldCgmd3MsIDAsIHNpemVvZih3cykpOwogICAgd3Mud3Nfcm93ID0gKHVuc2lnbmVkIHNob3J0KSAocm93cyA+IDAgPyByb3dzIDogMjQpOwogICAgd3Mud3NfY29sID0gKHVuc2lnbmVkIHNob3J0KSAoY29scyA+IDAgPyBjb2xzIDogODApOwoKICAgIGludCBwdG0gPSAtMTsKICAgIHBpZF90IHBpZCA9IGZvcmtwdHkoJnB0bSwgTlVMTCwgTlVMTCwgJndzKTsKCiAgICBpZiAocGlkIDwgMCkgewogICAgICAgIExPR0UoImZvcmtwdHkgZmFpbGVkOiAlcyIsIHN0cmVycm9yKGVycm5vKSk7CiAgICAgICAgZnJlZV9hcnJheShhcmd2LCBjbWRMZW4pOwogICAgICAgIGZyZWUoY3dkKTsKICAgICAgICBmcmVlX2FycmF5KGVudnYsIGVudkxlbik7CiAgICAgICAgcmV0dXJuIC0xOwogICAgfQoKICAgIGlmIChwaWQgPT0gMCkgewogICAgICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0g5a2Q6L+b56iLIC0tLS0tLS0tLS0tLS0tLS0gKi8KICAgICAgICBpZiAoY3dkICE9IE5VTEwpIHsKICAgICAgICAgICAgaWYgKGNoZGlyKGN3ZCkgIT0gMCkgY2hkaXIoIi8iKTsKICAgICAgICB9CiAgICAgICAgaWYgKGVudnYgIT0gTlVMTCkgewogICAgICAgICAgICBmb3IgKGpzaXplIGkgPSAwOyBpIDwgZW52TGVuOyBpKyspIHB1dGVudihlbnZ2W2ldKTsKICAgICAgICB9CiAgICAgICAgc2V0ZW52KCJURVJNIiwgInh0ZXJtLTI1NmNvbG9yIiwgMSk7CiAgICAgICAgc2V0ZW52KCJDT0xPUlRFUk0iLCAidHJ1ZWNvbG9yIiwgMSk7CiAgICAgICAgc2V0ZW52KCJURVJNSU5GTyIsICIvc3lzdGVtL2V0Yy90ZXJtaW5mbyIsIDEpOwogICAgICAgIHNldGVudigiTEFORyIsICJlbl9VUy5VVEYtOCIsIDEpOwogICAgICAgIHNldGVudigiTENfQUxMIiwgImVuX1VTLlVURi04IiwgMSk7CgogICAgICAgIGV4ZWN2cChhcmd2WzBdLCBhcmd2KTsKCiAgICAgICAgLy8g6LWw5Yiw6L+Z5YS/6K+05piOIGV4ZWMg5aSx6LSlCiAgICAgICAgY2hhciBtc2dbMjU2XTsKICAgICAgICBzbnByaW50Zihtc2csIHNpemVvZihtc2cpLCAiZXhlYyAlcyBmYWlsZWQ6ICVzXHJcbiIsIGFyZ3ZbMF0sIHN0cmVycm9yKGVycm5vKSk7CiAgICAgICAgd3JpdGUoU1RERVJSX0ZJTEVOTywgbXNnLCBzdHJsZW4obXNnKSk7CiAgICAgICAgX2V4aXQoMTI3KTsKICAgIH0KCiAgICAvKiAtLS0tLS0tLS0tLS0tLS0tIOeItui/m+eoiyAtLS0tLS0tLS0tLS0tLS0tICovCiAgICBmcmVlX2FycmF5KGFyZ3YsIGNtZExlbik7CiAgICBmcmVlKGN3ZCk7CiAgICBmcmVlX2FycmF5KGVudnYsIGVudkxlbik7CgogICAgamludCBwaWRWYWx1ZSA9IChqaW50KSBwaWQ7CiAgICAoKmVudiktPlNldEludEFycmF5UmVnaW9uKGVudiwgcGlkT3V0LCAwLCAxLCAmcGlkVmFsdWUpOwogICAgcmV0dXJuIHB0bTsKfQoKLyoqIOWRiuivieWGheaguOe7iOerr+acieWkmuWkpyDigJTigJQgdmltL3RvcCDpnaDov5nkuKrmjpLniYggKi8KSk5JRVhQT1JUIHZvaWQgSk5JQ0FMTApKYXZhX2xvX25hdWlfdGVybV9UZXJtaW5hbE5hdGl2ZV9zZXRQdHlXaW5kb3dTaXplKAogICAgICAgIEpOSUVudiAqZW52LCBqY2xhc3MgY2xhenosCiAgICAgICAgamludCBmZCwgamludCByb3dzLCBqaW50IGNvbHMsIGppbnQgY2VsbFdpZHRoLCBqaW50IGNlbGxIZWlnaHQpIHsKICAgIHN0cnVjdCB3aW5zaXplIHdzOwogICAgbWVtc2V0KCZ3cywgMCwgc2l6ZW9mKHdzKSk7CiAgICB3cy53c19yb3cgPSAodW5zaWduZWQgc2hvcnQpIHJvd3M7CiAgICB3cy53c19jb2wgPSAodW5zaWduZWQgc2hvcnQpIGNvbHM7CiAgICB3cy53c194cGl4ZWwgPSAodW5zaWduZWQgc2hvcnQpIGNlbGxXaWR0aDsKICAgIHdzLndzX3lwaXhlbCA9ICh1bnNpZ25lZCBzaG9ydCkgY2VsbEhlaWdodDsKICAgIGlvY3RsKGZkLCBUSU9DU1dJTlNaLCAmd3MpOwp9CgovKiog562J6L+b56iL57uT5p2f77yM6L+U5Zue6YCA5Ye656CB77yI6KKr5L+h5Y+35p2A5o6J6L+U5ZueIC0x77yJICovCkpOSUVYUE9SVCBqaW50IEpOSUNBTEwKSmF2YV9sb19uYXVpX3Rlcm1fVGVybWluYWxOYXRpdmVfd2FpdEZvcihKTklFbnYgKmVudiwgamNsYXNzIGNsYXp6LCBqaW50IHBpZCkgewogICAgaW50IHN0YXR1cyA9IDA7CiAgICBwaWRfdCByOwogICAgZG8gewogICAgICAgIHIgPSB3YWl0cGlkKChwaWRfdCkgcGlkLCAmc3RhdHVzLCAwKTsKICAgIH0gd2hpbGUgKHIgPCAwICYmIGVycm5vID09IEVJTlRSKTsKCiAgICBpZiAoV0lGRVhJVEVEKHN0YXR1cykpIHJldHVybiBXRVhJVFNUQVRVUyhzdGF0dXMpOwogICAgcmV0dXJuIC0xOwp9CgovKiog57uZ5pW05Liq5YmN5Y+w6L+b56iL57uE5Y+R5L+h5Y+377yI6LSf5pWwIHBpZO+8ie+8jEN0cmwrQyDlsLHpnaDlroMgKi8KSk5JRVhQT1JUIHZvaWQgSk5JQ0FMTApKYXZhX2xvX25hdWlfdGVybV9UZXJtaW5hbE5hdGl2ZV9zZW5kU2lnbmFsVG9Hcm91cCgKICAgICAgICBKTklFbnYgKmVudiwgamNsYXNzIGNsYXp6LCBqaW50IHBpZCwgamludCBzaWcpIHsKICAgIGtpbGwoLShwaWRfdCkgcGlkLCBzaWcpOwp9CgovKiog57uZ5Y2V5Liq6L+b56iL5Y+R5L+h5Y+3ICovCkpOSUVYUE9SVCB2b2lkIEpOSUNBTEwKSmF2YV9sb19uYXVpX3Rlcm1fVGVybWluYWxOYXRpdmVfc2VuZFNpZ25hbCgKICAgICAgICBKTklFbnYgKmVudiwgamNsYXNzIGNsYXp6LCBqaW50IHBpZCwgamludCBzaWcpIHsKICAgIGtpbGwoKHBpZF90KSBwaWQsIHNpZyk7Cn0KCi8qKiDov5nkuKogZmQg5piv5LiN5piv57uI56uvICovCkpOSUVYUE9SVCBqYm9vbGVhbiBKTklDQUxMCkphdmFfbG9fbmF1aV90ZXJtX1Rlcm1pbmFsTmF0aXZlX2lzYXR0eShKTklFbnYgKmVudiwgamNsYXNzIGNsYXp6LCBqaW50IGZkKSB7CiAgICByZXR1cm4gaXNhdHR5KGZkKSA/IEpOSV9UUlVFIDogSk5JX0ZBTFNFOwp9Cg==
+// Nakour 终端的 native 层。
+//
+// Java 没有伪终端的 API，所以必须自己 forkpty：
+//   forkpty() 会开一对 master/slave，子进程把 slave 当成控制终端，
+//   于是 isatty() 为真、ls 会带颜色、vim/top 这些全屏程序也认得出来。
+//
+// 只做四件事：开、改窗口大小、发信号、收尸。读写交给 Java 那边的流。
+#include <jni.h>
+#include <errno.h>
+#include <fcntl.h>
+#include <pty.h>
+#include <signal.h>
+#include <stdlib.h>
+#include <string.h>
+#include <sys/ioctl.h>
+#include <sys/wait.h>
+#include <termios.h>
+#include <unistd.h>
+#include <android/log.h>
+
+#define LOG_TAG "NakourTerm"
+#define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
+
+/** 把一个 Java String 转成 C 字符串（调用方负责 free） */
+static char *dup_string(JNIEnv *env, jstring s) {
+    if (s == NULL) return NULL;
+    const char *utf = (*env)->GetStringUTFChars(env, s, NULL);
+    if (utf == NULL) return NULL;
+    char *out = strdup(utf);
+    (*env)->ReleaseStringUTFChars(env, s, utf);
+    return out;
+}
+
+static void free_array(char **arr, int n) {
+    if (arr == NULL) return;
+    for (int i = 0; i < n; i++) free(arr[i]);
+    free(arr);
+}
+
+/**
+ * 开一个终端会话。
+ *
+ * 返回 master fd（失败返回 -1），子进程 pid 写进 pidOut[0]。
+ * cmd 是 argv（第一个是程序），env 是 "K=V" 数组。
+ */
+JNIEXPORT jint JNICALL
+Java_lo_naui_term_TerminalNative_createSubprocess(
+        JNIEnv *env, jclass clazz,
+        jobjectArray cmdArray, jstring cwdStr, jobjectArray envArray,
+        jintArray pidOut, jint rows, jint cols) {
+
+    if (cmdArray == NULL) return -1;
+    jsize cmdLen = (*env)->GetArrayLength(env, cmdArray);
+    if (cmdLen <= 0) return -1;
+
+    // ---- 先把所有字符串取出来。fork 之后不能再碰 JNI ----
+    char **argv = calloc((size_t) cmdLen + 1, sizeof(char *));
+    if (argv == NULL) return -1;
+    for (jsize i = 0; i < cmdLen; i++) {
+        jstring s = (jstring) (*env)->GetObjectArrayElement(env, cmdArray, i);
+        argv[i] = dup_string(env, s);
+        (*env)->DeleteLocalRef(env, s);
+    }
+    argv[cmdLen] = NULL;
+
+    char *cwd = dup_string(env, cwdStr);
+
+    jsize envLen = envArray ? (*env)->GetArrayLength(env, envArray) : 0;
+    char **envv = NULL;
+    if (envLen > 0) {
+        envv = calloc((size_t) envLen, sizeof(char *));
+        for (jsize i = 0; i < envLen; i++) {
+            jstring s = (jstring) (*env)->GetObjectArrayElement(env, envArray, i);
+            envv[i] = dup_string(env, s);
+            (*env)->DeleteLocalRef(env, s);
+        }
+    }
+
+    struct winsize ws;
+    memset(&ws, 0, sizeof(ws));
+    ws.ws_row = (unsigned short) (rows > 0 ? rows : 24);
+    ws.ws_col = (unsigned short) (cols > 0 ? cols : 80);
+
+    int ptm = -1;
+    pid_t pid = forkpty(&ptm, NULL, NULL, &ws);
+
+    if (pid < 0) {
+        LOGE("forkpty failed: %s", strerror(errno));
+        free_array(argv, cmdLen);
+        free(cwd);
+        free_array(envv, envLen);
+        return -1;
+    }
+
+    if (pid == 0) {
+        /* ---------------- 子进程 ---------------- */
+        if (cwd != NULL) {
+            if (chdir(cwd) != 0) chdir("/");
+        }
+        if (envv != NULL) {
+            for (jsize i = 0; i < envLen; i++) putenv(envv[i]);
+        }
+        setenv("TERM", "xterm-256color", 1);
+        setenv("COLORTERM", "truecolor", 1);
+        setenv("TERMINFO", "/system/etc/terminfo", 1);
+        setenv("LANG", "en_US.UTF-8", 1);
+        setenv("LC_ALL", "en_US.UTF-8", 1);
+
+        execvp(argv[0], argv);
+
+        // 走到这儿说明 exec 失败
+        char msg[256];
+        snprintf(msg, sizeof(msg), "exec %s failed: %s\r\n", argv[0], strerror(errno));
+        write(STDERR_FILENO, msg, strlen(msg));
+        _exit(127);
+    }
+
+    /* ---------------- 父进程 ---------------- */
+    free_array(argv, cmdLen);
+    free(cwd);
+    free_array(envv, envLen);
+
+    jint pidValue = (jint) pid;
+    (*env)->SetIntArrayRegion(env, pidOut, 0, 1, &pidValue);
+    return ptm;
+}
+
+/** 告诉内核终端有多大 —— vim/top 靠这个排版 */
+JNIEXPORT void JNICALL
+Java_lo_naui_term_TerminalNative_setPtyWindowSize(
+        JNIEnv *env, jclass clazz,
+        jint fd, jint rows, jint cols, jint cellWidth, jint cellHeight) {
+    struct winsize ws;
+    memset(&ws, 0, sizeof(ws));
+    ws.ws_row = (unsigned short) rows;
+    ws.ws_col = (unsigned short) cols;
+    ws.ws_xpixel = (unsigned short) cellWidth;
+    ws.ws_ypixel = (unsigned short) cellHeight;
+    ioctl(fd, TIOCSWINSZ, &ws);
+}
+
+/** 等进程结束，返回退出码（被信号杀掉返回 -1） */
+JNIEXPORT jint JNICALL
+Java_lo_naui_term_TerminalNative_waitFor(JNIEnv *env, jclass clazz, jint pid) {
+    int status = 0;
+    pid_t r;
+    do {
+        r = waitpid((pid_t) pid, &status, 0);
+    } while (r < 0 && errno == EINTR);
+
+    if (WIFEXITED(status)) return WEXITSTATUS(status);
+    return -1;
+}
+
+/** 给整个前台进程组发信号（负数 pid），Ctrl+C 就靠它 */
+JNIEXPORT void JNICALL
+Java_lo_naui_term_TerminalNative_sendSignalToGroup(
+        JNIEnv *env, jclass clazz, jint pid, jint sig) {
+    kill(-(pid_t) pid, sig);
+}
+
+/** 给单个进程发信号 */
+JNIEXPORT void JNICALL
+Java_lo_naui_term_TerminalNative_sendSignal(
+        JNIEnv *env, jclass clazz, jint pid, jint sig) {
+    kill((pid_t) pid, sig);
+}
+
+/** 这个 fd 是不是终端 */
+JNIEXPORT jboolean JNICALL
+Java_lo_naui_term_TerminalNative_isatty(JNIEnv *env, jclass clazz, jint fd) {
+    return isatty(fd) ? JNI_TRUE : JNI_FALSE;
+}

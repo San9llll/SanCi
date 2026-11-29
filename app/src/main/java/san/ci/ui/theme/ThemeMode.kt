@@ -1,1 +1,18 @@
-cGFja2FnZSBzYW4uY2kudWkudGhlbWUKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuSW1tdXRhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuY29tcG9zaXRpb25Mb2NhbE9mCgovKioKICogUmVzb2x2ZWQgdGhlbWUgZmFjdHMgZm9yIHNjcmVlbnMgdGhhdCBuZWVkIHRoZSBhcHAncyBvd24gZGFyayAvIG1vbmV0CiAqIGRlY2lzaW9uIGluc3RlYWQgb2YgdGhlIHJhdyBzeXN0ZW0gY29uZmlndXJhdGlvbi4KICoKICog77yI5a+56b2QIEFzdGVyIOeahCBUaGVtZU1vZGVTdGF0Ze+8iQogKi8KQEltbXV0YWJsZQpkYXRhIGNsYXNzIFRoZW1lTW9kZVN0YXRlKAogICAgdmFsIGlzRGFyazogQm9vbGVhbiwKICAgIHZhbCBpc0R5bmFtaWNDb2xvcjogQm9vbGVhbiwKKQoKdmFsIExvY2FsVGhlbWVNb2RlU3RhdGUgPSBjb21wb3NpdGlvbkxvY2FsT2YgeyBUaGVtZU1vZGVTdGF0ZShpc0RhcmsgPSBmYWxzZSwgaXNEeW5hbWljQ29sb3IgPSB0cnVlKSB9Cg==
+package san.ci.ui.theme
+
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.compositionLocalOf
+
+/**
+ * Resolved theme facts for screens that need the app's own dark / monet
+ * decision instead of the raw system configuration.
+ *
+ * （对齐 Aster 的 ThemeModeState）
+ */
+@Immutable
+data class ThemeModeState(
+    val isDark: Boolean,
+    val isDynamicColor: Boolean,
+)
+
+val LocalThemeModeState = compositionLocalOf { ThemeModeState(isDark = false, isDynamicColor = true) }

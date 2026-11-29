@@ -1,1 +1,85 @@
-Ly8gQWRhcHRlZCBmcm9tIEZvbGtQYXRjaC1taXVpeDsgc2VlIHRoZSByZXBvc2l0b3J5IEdQTC0zLjAgbGljZW5zZS4KcGFja2FnZSBzYW4uY2kudWkubW9kaWZpZXIKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuYXdhaXRFYWNoR2VzdHVyZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLmF3YWl0Rmlyc3REb3duCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5wb2ludGVyLkF3YWl0UG9pbnRlckV2ZW50U2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5Qb2ludGVyRXZlbnRQYXNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIuUG9pbnRlcklkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIuUG9pbnRlcklucHV0Q2hhbmdlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIuUG9pbnRlcklucHV0U2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5jaGFuZ2VkVG9VcElnbm9yZUNvbnN1bWVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9zaXRpb25DaGFuZ2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudXRpbC5mYXN0Rmlyc3RPck51bGwKCnN1c3BlbmQgZnVuIFBvaW50ZXJJbnB1dFNjb3BlLmluc3BlY3REcmFnR2VzdHVyZXMoCiAgICBvbkRyYWdTdGFydDogKGRvd246IFBvaW50ZXJJbnB1dENoYW5nZSkgLT4gVW5pdCA9IHt9LAogICAgb25EcmFnRW5kOiAoY2hhbmdlOiBQb2ludGVySW5wdXRDaGFuZ2UpIC0+IFVuaXQgPSB7fSwKICAgIG9uRHJhZ0NhbmNlbDogKCkgLT4gVW5pdCA9IHt9LAogICAgb25EcmFnOiAoY2hhbmdlOiBQb2ludGVySW5wdXRDaGFuZ2UsIGRyYWdBbW91bnQ6IE9mZnNldCkgLT4gVW5pdAopIHsKICAgIGF3YWl0RWFjaEdlc3R1cmUgewogICAgICAgIHZhbCBpbml0aWFsRG93biA9IGF3YWl0Rmlyc3REb3duKGZhbHNlLCBQb2ludGVyRXZlbnRQYXNzLkluaXRpYWwpCgogICAgICAgIHZhbCBkb3duID0gYXdhaXRGaXJzdERvd24oZmFsc2UpCgogICAgICAgIG9uRHJhZ1N0YXJ0KGRvd24pCiAgICAgICAgb25EcmFnKGluaXRpYWxEb3duLCBPZmZzZXQuWmVybykKICAgICAgICB2YWwgdXBFdmVudCA9CiAgICAgICAgICAgIGRyYWcoCiAgICAgICAgICAgICAgICBwb2ludGVySWQgPSBpbml0aWFsRG93bi5pZCwKICAgICAgICAgICAgICAgIG9uRHJhZyA9IHsgb25EcmFnKGl0LCBpdC5wb3NpdGlvbkNoYW5nZSgpKSB9CiAgICAgICAgICAgICkKICAgICAgICBpZiAodXBFdmVudCA9PSBudWxsKSB7CiAgICAgICAgICAgIG9uRHJhZ0NhbmNlbCgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgb25EcmFnRW5kKHVwRXZlbnQpCiAgICAgICAgfQogICAgfQp9Cgpwcml2YXRlIHN1c3BlbmQgaW5saW5lIGZ1biBBd2FpdFBvaW50ZXJFdmVudFNjb3BlLmRyYWcoCiAgICBwb2ludGVySWQ6IFBvaW50ZXJJZCwKICAgIG9uRHJhZzogKFBvaW50ZXJJbnB1dENoYW5nZSkgLT4gVW5pdAopOiBQb2ludGVySW5wdXRDaGFuZ2U/IHsKICAgIHZhbCBpc1BvaW50ZXJVcCA9IGN1cnJlbnRFdmVudC5jaGFuZ2VzLmZhc3RGaXJzdE9yTnVsbCB7IGl0LmlkID09IHBvaW50ZXJJZCB9Py5wcmVzc2VkICE9IHRydWUKICAgIGlmIChpc1BvaW50ZXJVcCkgewogICAgICAgIHJldHVybiBudWxsCiAgICB9CiAgICB2YXIgcG9pbnRlciA9IHBvaW50ZXJJZAogICAgd2hpbGUgKHRydWUpIHsKICAgICAgICB2YWwgY2hhbmdlID0gYXdhaXREcmFnT3JVcChwb2ludGVyKSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmIChjaGFuZ2UuaXNDb25zdW1lZCkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICBpZiAoY2hhbmdlLmNoYW5nZWRUb1VwSWdub3JlQ29uc3VtZWQoKSkgewogICAgICAgICAgICByZXR1cm4gY2hhbmdlCiAgICAgICAgfQogICAgICAgIG9uRHJhZyhjaGFuZ2UpCiAgICAgICAgcG9pbnRlciA9IGNoYW5nZS5pZAogICAgfQp9Cgpwcml2YXRlIHN1c3BlbmQgaW5saW5lIGZ1biBBd2FpdFBvaW50ZXJFdmVudFNjb3BlLmF3YWl0RHJhZ09yVXAoCiAgICBwb2ludGVySWQ6IFBvaW50ZXJJZAopOiBQb2ludGVySW5wdXRDaGFuZ2U/IHsKICAgIHZhciBwb2ludGVyID0gcG9pbnRlcklkCiAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgIHZhbCBldmVudCA9IGF3YWl0UG9pbnRlckV2ZW50KCkKICAgICAgICB2YWwgZHJhZ0V2ZW50ID0gZXZlbnQuY2hhbmdlcy5mYXN0Rmlyc3RPck51bGwgeyBpdC5pZCA9PSBwb2ludGVyIH0gPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAoZHJhZ0V2ZW50LmNoYW5nZWRUb1VwSWdub3JlQ29uc3VtZWQoKSkgewogICAgICAgICAgICB2YWwgb3RoZXJEb3duID0gZXZlbnQuY2hhbmdlcy5mYXN0Rmlyc3RPck51bGwgeyBpdC5wcmVzc2VkIH0KICAgICAgICAgICAgaWYgKG90aGVyRG93biA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gZHJhZ0V2ZW50CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBwb2ludGVyID0gb3RoZXJEb3duLmlkCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgaGFzRHJhZ2dlZCA9IGRyYWdFdmVudC5wcmV2aW91c1Bvc2l0aW9uICE9IGRyYWdFdmVudC5wb3NpdGlvbgogICAgICAgICAgICBpZiAoaGFzRHJhZ2dlZCkgewogICAgICAgICAgICAgICAgcmV0dXJuIGRyYWdFdmVudAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+// Adapted from FolkPatch-miuix; see the repository GPL-3.0 license.
+package san.ci.ui.modifier
+
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.input.pointer.AwaitPointerEventScope
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.PointerId
+import androidx.compose.ui.input.pointer.PointerInputChange
+import androidx.compose.ui.input.pointer.PointerInputScope
+import androidx.compose.ui.input.pointer.changedToUpIgnoreConsumed
+import androidx.compose.ui.input.pointer.positionChange
+import androidx.compose.ui.util.fastFirstOrNull
+
+suspend fun PointerInputScope.inspectDragGestures(
+    onDragStart: (down: PointerInputChange) -> Unit = {},
+    onDragEnd: (change: PointerInputChange) -> Unit = {},
+    onDragCancel: () -> Unit = {},
+    onDrag: (change: PointerInputChange, dragAmount: Offset) -> Unit
+) {
+    awaitEachGesture {
+        val initialDown = awaitFirstDown(false, PointerEventPass.Initial)
+
+        val down = awaitFirstDown(false)
+
+        onDragStart(down)
+        onDrag(initialDown, Offset.Zero)
+        val upEvent =
+            drag(
+                pointerId = initialDown.id,
+                onDrag = { onDrag(it, it.positionChange()) }
+            )
+        if (upEvent == null) {
+            onDragCancel()
+        } else {
+            onDragEnd(upEvent)
+        }
+    }
+}
+
+private suspend inline fun AwaitPointerEventScope.drag(
+    pointerId: PointerId,
+    onDrag: (PointerInputChange) -> Unit
+): PointerInputChange? {
+    val isPointerUp = currentEvent.changes.fastFirstOrNull { it.id == pointerId }?.pressed != true
+    if (isPointerUp) {
+        return null
+    }
+    var pointer = pointerId
+    while (true) {
+        val change = awaitDragOrUp(pointer) ?: return null
+        if (change.isConsumed) {
+            return null
+        }
+        if (change.changedToUpIgnoreConsumed()) {
+            return change
+        }
+        onDrag(change)
+        pointer = change.id
+    }
+}
+
+private suspend inline fun AwaitPointerEventScope.awaitDragOrUp(
+    pointerId: PointerId
+): PointerInputChange? {
+    var pointer = pointerId
+    while (true) {
+        val event = awaitPointerEvent()
+        val dragEvent = event.changes.fastFirstOrNull { it.id == pointer } ?: return null
+        if (dragEvent.changedToUpIgnoreConsumed()) {
+            val otherDown = event.changes.fastFirstOrNull { it.pressed }
+            if (otherDown == null) {
+                return dragEvent
+            } else {
+                pointer = otherDown.id
+            }
+        } else {
+            val hasDragged = dragEvent.previousPosition != dragEvent.position
+            if (hasDragged) {
+                return dragEvent
+            }
+        }
+    }
+}

@@ -1,1 +1,22 @@
-cGFja2FnZSBzYW4uY2kudWkubmF2CgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3IKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5pY29uLk1pdWl4SWNvbnMKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5pY29uLmV4dGVuZGVkLkdyaWRWaWV3CmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuaWNvbi5leHRlbmRlZC5Ib21lCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuaWNvbi5leHRlbmRlZC5MYXllcnMKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5pY29uLmV4dGVuZGVkLlNldHRpbmdzCgovKiogU2FuQ2kg55qE5Zub5Liq5LiA57qn6aG16Z2i44CCICovCmVudW0gY2xhc3MgRGVzdCh2YWwgbGFiZWw6IFN0cmluZywgdmFsIGljb246IEltYWdlVmVjdG9yKSB7CiAgICAvKiog5a+85YWlIHppcOOAgeS4gOmUrue8luivkSAqLwogICAgSG9tZSgi5Li76aG1IiwgTWl1aXhJY29ucy5Ib21lKSwKCiAgICAvKiog57yW6K+R6L6T5Ye644CB6L+b5bqmICovCiAgICBQcm9ncmVzcygi6L+b5bqmIiwgTWl1aXhJY29ucy5MYXllcnMpLAoKICAgIC8qKiBHaXRIdWIgQWN0aW9ucyDnmoTov5DooYznirblhrUgKi8KICAgIENpKCJDSSIsIE1pdWl4SWNvbnMuR3JpZFZpZXcpLAoKICAgIFNldHRpbmdzKCLorr7nva4iLCBNaXVpeEljb25zLlNldHRpbmdzKSwKfQo=
+package san.ci.ui.nav
+
+import androidx.compose.ui.graphics.vector.ImageVector
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import top.yukonga.miuix.kmp.icon.extended.GridView
+import top.yukonga.miuix.kmp.icon.extended.Home
+import top.yukonga.miuix.kmp.icon.extended.Layers
+import top.yukonga.miuix.kmp.icon.extended.Settings
+
+/** SanCi 的四个一级页面。 */
+enum class Dest(val label: String, val icon: ImageVector) {
+    /** 导入 zip、一键编译 */
+    Home("主页", MiuixIcons.Home),
+
+    /** 编译输出、进度 */
+    Progress("进度", MiuixIcons.Layers),
+
+    /** GitHub Actions 的运行状况 */
+    Ci("CI", MiuixIcons.GridView),
+
+    Settings("设置", MiuixIcons.Settings),
+}

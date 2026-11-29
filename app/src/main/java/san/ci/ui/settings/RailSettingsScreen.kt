@@ -1,1 +1,106 @@
-cGFja2FnZSBzYW4uY2kudWkuc2V0dGluZ3MKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgc2FuLmNpLnVpLmNvbXBvbmVudC5HbGFzc0NhcmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgc2FuLmNpLnVpLmNvbW1vbi5PcHRpb24KaW1wb3J0IHNhbi5jaS51aS5jb21tb24uT3B0aW9uRGlhbG9nCmltcG9ydCBzYW4uY2kudWkuY29tbW9uLlBhZ2VIZWFkZXIKaW1wb3J0IHNhbi5jaS51aS5jb21tb24uU2VjdGlvblRpdGxlCmltcG9ydCBzYW4uY2kudWkuY29tcG9uZW50LkluZGljYXRvclN3aXRjaFByZWZlcmVuY2UKaW1wb3J0IHNhbi5jaS51aS50aGVtZS5JTkZPX0xJTkVfQ09VTlQKaW1wb3J0IHNhbi5jaS51aS50aGVtZS5JbmZvTWV0cmljCmltcG9ydCBzYW4uY2kudWkudGhlbWUuVGhlbWVQcmVmcwppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJhc2ljLkNhcmQKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5wcmVmZXJlbmNlLkFycm93UHJlZmVyZW5jZQoKLyoqCiAqIOS+p+agj+iuvue9ru+8iOS4u+mimCDihpLjgIzlr7zoiKrkuI7lpJblo7PjgI3ph4zov5vmnaXvvInjgIIKICoKICog5Lik5Z2X77yaCiAqICDikaAg5L6n5qCP5qih5Z2XIOKAlOKAlCDnlLXph48gLyDkv6Hmga8gLyDmpoLop4jlhaXlj6Mg5pi+56S65LiN5pi+56S6CiAqICDikaEg5L+h5oGv5YaF5a65IOKAlOKAlCDkv6Hmga/lnZfpgqMgNSDooYzliIbliKvmlL7ku4DkuYgKICoKICogcm9vdCDkuI3lnKjov5nph4zvvIzlroPmmK/lhajlsYDnmoTvvJrnnJ/pnIDopoHor7vlj5fpmZDoioLngrnml7boh6rlt7HkvJrnlKjvvIzkuI3nu5nlvIDlhbPjgIIKICovCkBDb21wb3NhYmxlCmZ1biBSYWlsU2V0dGluZ3NTY3JlZW4ocHJlZnM6IFRoZW1lUHJlZnMsIG9uQmFjazogKCkgLT4gVW5pdCA9IHt9KSB7CiAgICAvLyDmraPlnKjnvJbovpHnrKzlh6DooYzvvIgtMSA9IOayoeW8ue+8iQogICAgdmFyIGVkaXRpbmcgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigtMSkgfQogICAgdmFsIGxpbmVzID0gcHJlZnMucmFpbEluZm9MaXN0KCkKCiAgICBDb2x1bW4oCiAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSkKICAgICAgICAgICAgLnBhZGRpbmcoYm90dG9tID0gMjQuZHApLAogICAgKSB7CiAgICAgICAgUGFnZUhlYWRlcih0aXRsZSA9ICLkvqfmoI/orr7nva4iLCBzdWJ0aXRsZSA9ICLkvqfmoI/mqKHlnZcgwrcg5L+h5oGv5YaF5a65Iiwgb25CYWNrID0gb25CYWNrKQoKICAgICAgICBTZWN0aW9uVGl0bGUoIuS+p+agj+aooeWdlyIpCiAgICAgICAgUmFpbENhcmQoaW5kZXggPSAwKSB7CiAgICAgICAgICAgIEluZGljYXRvclN3aXRjaFByZWZlcmVuY2UoCiAgICAgICAgICAgICAgICBjaGVja2VkID0gcHJlZnMucmFpbFNob3dCYXR0ZXJ5LAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBwcmVmcy51cGRhdGVSYWlsU2hvd0JhdHRlcnkoaXQpIH0sCiAgICAgICAgICAgICAgICB0aXRsZSA9ICLnlLXph48iLAogICAgICAgICAgICAgICAgc3VtbWFyeSA9ICLlr7zovajkuIrpgqPpopfnlLXmsaDlkoznmb7liIbmr5QiLAogICAgICAgICAgICApCiAgICAgICAgICAgIEluZGljYXRvclN3aXRjaFByZWZlcmVuY2UoCiAgICAgICAgICAgICAgICBjaGVja2VkID0gcHJlZnMucmFpbFNob3dJbmZvLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBwcmVmcy51cGRhdGVSYWlsU2hvd0luZm8oaXQpIH0sCiAgICAgICAgICAgICAgICB0aXRsZSA9ICLkv6Hmga8iLAogICAgICAgICAgICAgICAgc3VtbWFyeSA9ICLnlLXph4/kuIvpnaLpgqPlnZfkv6Hmga/vvIzkuIrkuIvlkITkuIDmnaHnu4bnur/moIflh7rojIPlm7QiLAogICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICBTZWN0aW9uVGl0bGUoIuS/oeaBr+WGheWuue+8iOacgOWkmiAiICsgSU5GT19MSU5FX0NPVU5UICsgIiDooYzvvIkiKQogICAgICAgIFJhaWxDYXJkKGluZGV4ID0gMSkgewogICAgICAgICAgICBsaW5lcy5mb3JFYWNoSW5kZXhlZCB7IGksIG0gLT4KICAgICAgICAgICAgICAgIEFycm93UHJlZmVyZW5jZSgKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9ICLnrKwgIiArIChpICsgMSkgKyAiIOihjCIsCiAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGlmIChtID09IEluZm9NZXRyaWMuTm9uZSkgIuS4jeaYvuekuiIgZWxzZSBtLmxhYmVsICsgIiDCtyAiICsgbS5zdW1tYXJ5LAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGVkaXRpbmcgPSBpIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgfQoKICAgIGlmIChlZGl0aW5nID49IDApIHsKICAgICAgICB2YWwgY3VycmVudCA9IGxpbmVzLmdldE9yTnVsbChlZGl0aW5nKSA/OiBJbmZvTWV0cmljLk5vbmUKICAgICAgICBPcHRpb25EaWFsb2coCiAgICAgICAgICAgIHNob3cgPSB0cnVlLAogICAgICAgICAgICB0aXRsZSA9ICLnrKwgIiArIChlZGl0aW5nICsgMSkgKyAiIOihjCIsCiAgICAgICAgICAgIG9wdGlvbnMgPSBJbmZvTWV0cmljLmVudHJpZXMubWFwIHsgT3B0aW9uKGl0LmlkLCBpdC5sYWJlbCwgaXQuc3VtbWFyeSkgfSwKICAgICAgICAgICAgY3VycmVudElkID0gY3VycmVudC5pZCwKICAgICAgICAgICAgb25QaWNrID0geyBpZCAtPiBwcmVmcy51cGRhdGVSYWlsSW5mb0F0KGVkaXRpbmcsIEluZm9NZXRyaWMub2YoaWQpKSB9LAogICAgICAgICAgICBvbkRpc21pc3MgPSB7IGVkaXRpbmcgPSAtMSB9LAogICAgICAgICkKICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUmFpbENhcmQoaW5kZXg6IEludCA9IC0xLCBjb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0KSB7CiAgICAvLyDlkozlhbblroPpobXkuIDoh7TvvJrnjrvnkoPljaEgKyDlhaXlnLoKICAgIEdsYXNzQ2FyZCgKICAgICAgICBiYWNrZHJvcCA9IG51bGwsCiAgICAgICAgZW50ZXJJbmRleCA9IGluZGV4LAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxMi5kcCkKICAgICAgICAgICAgLnBhZGRpbmcoYm90dG9tID0gOC5kcCksCiAgICApIHsKICAgICAgICBDb2x1bW4oTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsgY29udGVudCgpIH0KICAgIH0KfQo=
+package san.ci.ui.settings
+
+import androidx.compose.foundation.layout.Column
+import san.ci.ui.component.GlassCard
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import san.ci.ui.common.Option
+import san.ci.ui.common.OptionDialog
+import san.ci.ui.common.PageHeader
+import san.ci.ui.common.SectionTitle
+import san.ci.ui.component.IndicatorSwitchPreference
+import san.ci.ui.theme.INFO_LINE_COUNT
+import san.ci.ui.theme.InfoMetric
+import san.ci.ui.theme.ThemePrefs
+import top.yukonga.miuix.kmp.basic.Card
+import top.yukonga.miuix.kmp.preference.ArrowPreference
+
+/**
+ * 侧栏设置（主题 →「导航与外壳」里进来）。
+ *
+ * 两块：
+ *  ① 侧栏模块 —— 电量 / 信息 / 概览入口 显示不显示
+ *  ② 信息内容 —— 信息块那 5 行分别放什么
+ *
+ * root 不在这里，它是全局的：真需要读受限节点时自己会用，不给开关。
+ */
+@Composable
+fun RailSettingsScreen(prefs: ThemePrefs, onBack: () -> Unit = {}) {
+    // 正在编辑第几行（-1 = 没弹）
+    var editing by remember { mutableStateOf(-1) }
+    val lines = prefs.railInfoList()
+
+    Column(
+        Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(bottom = 24.dp),
+    ) {
+        PageHeader(title = "侧栏设置", subtitle = "侧栏模块 · 信息内容", onBack = onBack)
+
+        SectionTitle("侧栏模块")
+        RailCard(index = 0) {
+            IndicatorSwitchPreference(
+                checked = prefs.railShowBattery,
+                onCheckedChange = { prefs.updateRailShowBattery(it) },
+                title = "电量",
+                summary = "导轨上那颗电池和百分比",
+            )
+            IndicatorSwitchPreference(
+                checked = prefs.railShowInfo,
+                onCheckedChange = { prefs.updateRailShowInfo(it) },
+                title = "信息",
+                summary = "电量下面那块信息，上下各一条细线标出范围",
+            )
+                    }
+
+        SectionTitle("信息内容（最多 " + INFO_LINE_COUNT + " 行）")
+        RailCard(index = 1) {
+            lines.forEachIndexed { i, m ->
+                ArrowPreference(
+                    title = "第 " + (i + 1) + " 行",
+                    summary = if (m == InfoMetric.None) "不显示" else m.label + " · " + m.summary,
+                    onClick = { editing = i },
+                )
+            }
+        }
+
+    }
+
+    if (editing >= 0) {
+        val current = lines.getOrNull(editing) ?: InfoMetric.None
+        OptionDialog(
+            show = true,
+            title = "第 " + (editing + 1) + " 行",
+            options = InfoMetric.entries.map { Option(it.id, it.label, it.summary) },
+            currentId = current.id,
+            onPick = { id -> prefs.updateRailInfoAt(editing, InfoMetric.of(id)) },
+            onDismiss = { editing = -1 },
+        )
+    }
+}
+
+@Composable
+private fun RailCard(index: Int = -1, content: @Composable () -> Unit) {
+    // 和其它页一致：玻璃卡 + 入场
+    GlassCard(
+        backdrop = null,
+        enterIndex = index,
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp)
+            .padding(bottom = 8.dp),
+    ) {
+        Column(Modifier.fillMaxWidth()) { content() }
+    }
+}

@@ -1,1 +1,126 @@
-Ly8gQWRhcHRlZCBmcm9tIEFzdGVyIChMeXJhVm9pZC9Bc3RlciwgR1BMLTMuMCkKcGFja2FnZSBzYW4uY2kudWkuaG9tZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5JbWFnZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhIZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcFRvQm91bmRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkJydXNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkltYWdlQml0bWFwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5Db250ZW50U2NhbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBzYW4uY2kudWkudGhlbWUuTG9jYWxUaGVtZU1vZGVTdGF0ZQppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLnRoZW1lLk1pdWl4VGhlbWUKCi8qKgogKiDlhajmma/og4zmma/jgIIKICoKICogIyMgMS4wMC4wIOeahOWkp+aUue+8muaLhuaIkCLlm74i5ZKMIue6sSLkuKTljYoKICoKICog5Y6f5p2l6L+Z5Liq5Ye95pWw55S75Lik6YGN77yIYGJsdXJyZWQgPSBmYWxzZWAg55qE57Sg5p2Q5bGCICsgYGJsdXJyZWQgPSB0cnVlYCDnmoTop4bop4nlsYLvvInvvIwKICog5Li655qE5piv57uZ546755KD5Y2h5LiA5Lu9KirmuIXmmbDjgIHmsqHljovpu5EqKueahOaKmOWwhOe0oOadkCDigJTigJQg6ICB5rOo6YeK6YeM5YaZ552A5Y6f5Zug77yaCiAqICLkuYvliY3lroPoh6rlt7HlhYjns4rkuIDpgY3lho3ljovpu5HnurHvvIznjrvnkoPljaHmipjlsITlh7rmnaXlsLHmmK/kuIDlm6Lpu5Ei44CCCiAqIOS7o+S7t+aYr+WFqOWxj+Wjgee6uOavj+W4p+eUu+S4pOmBjeOAggogKgogKiDogIzkuJTlj6rlvZUqKuS4gOmBjSoq77yM5ZCM5pe25ruh6Laz5Lik6L656KaB55qE5Lic6KW/5LiN5LiA5qC377yaCiAqCiAqIGBgYAogKiDikaAgW2xheWVyQmFja2Ryb3Ag6YeMXSAg5YWc5bqV5riQ5Y+YICsg5aOB57q4ICsg5raf5ryqICAgICAgICAgIOKGkCDmuIXmmbDvvIzkuIDngrnkuI3ns4oKICog4pGhIFvph4fmoLflsYLkuYvkuIpdICAgICAgICDmioog4pGgIOW9leS4i+adpeeahOmCo+WxgiBkcmF3UGxhaW5CYWNrZHJvcCArIGJsdXIg6YeN5pS+ICAg4oaQIOecvOedm+eci+eahOeziuiDjOaZrwogKiDikaIgW+WGjeS4iumdol0gICAgICAgICAgICDljovpu5HnurEgKyDlr7zovajmuJDlj5jvvIhIb21lU2NlbmVEZWNvcu+8iQogKiDikaMgW+acgOS4iumdol0gICAgICAgICAgICDlhoXlrrnlsYLvvIzljaHniYcgZHJhd0JhY2tkcm9wIOmHhyDikaAg55qEKirmuIXmmbAqKuWOn+WbvgogKiBgYGAKICoKICog5Li65LuA5LmIIOKRoCDlv4XpobvmuIXmmbDvvJpsZW5zIOaKmOeahOaYryoq57uG6IqCKirvvIzlloLlroPkuIDlvKDns4rov4fnmoTlm77lsLHku4DkuYjpg73mipjkuI3lh7rmnaUg4oCU4oCUCiAqIDEuMDAuMCDnrKzkuIDniYjlsLHmmK/ljaHniYfph4fnmoTns4rog4zmma/vvIznlKjmiLfnnIvliLDnmoTmiJDlk4HlsLHmmK8i5ray5oCB546755KD5rKh55Sf5pWIIuOAggogKiDogIznnLznnZvopoHnmoTmmK/ns4rog4zmma/vvIzmiYDku6Ug4pGhIOeUqOWQjOS4gOS7veW9leWItumHjeaUvuS4gOmBjSArIOS4gOasoeaooeeziu+8jAogKiAqKuS4jemHjeeUu+S9jeWbvioq77ya5YWo5bGP5aOB57q46Ieq5aeL6Iez57uI5Y+q55S75LiA5qyh44CCCiAqIOe6seaUviDikaIg5ZCM55CGIOKAlOKAlCDmipjov5vljaHniYflsLHmmK/kuIDlm6Lpu5HjgIIKICovCkBDb21wb3NhYmxlCmZ1biBIb21lU2NlbmVCYWNrZHJvcCgKICAgIHdhbGxwYXBlcjogSW1hZ2VCaXRtYXA/LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAgQm94KG1vZGlmaWVyLmZpbGxNYXhTaXplKCkuY2xpcFRvQm91bmRzKCkpIHsKICAgICAgICAvLyDlhZzlupXvvJrmsqHmnInlo4Hnurjml7bnu5nkuIDmnaHkuLvpopjmuJDlj5jvvIzkuI3oh7Pkuo7mmK/kuIDniYfnmb0KICAgICAgICBCb3goCiAgICAgICAgICAgIE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoCiAgICAgICAgICAgICAgICAgICAgQnJ1c2gudmVydGljYWxHcmFkaWVudCgKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5Q29udGFpbmVyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zZWNvbmRhcnlDb250YWluZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApCiAgICAgICAgKQoKICAgICAgICBpZiAod2FsbHBhcGVyICE9IG51bGwpIHsKICAgICAgICAgICAgSW1hZ2UoCiAgICAgICAgICAgICAgICBiaXRtYXAgPSB3YWxscGFwZXIsCiAgICAgICAgICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLAogICAgICAgICAgICAgICAgY29udGVudFNjYWxlID0gQ29udGVudFNjYWxlLkNyb3AsCiAgICAgICAgICAgICAgICAvLyDimqDvuI8g6L+Z5YS/KirkuI3liqDmqKHns4oqKu+8mui/meS4gOW8oOaYr+e7meWNoeeJh+aKmOWwhOeUqOeahOe0oOadkO+8jOeziuS6huWwseayoee7huiKguWPr+aKmOOAggogICAgICAgICAgICAgICAgLy8g55y8552b55yL5Yiw55qE57OK54mI5pys55Sx5aSW5aOz5ou/6L+Z5Lu95b2V5Yi26YeN5pS+5LiA6YGNICsg5qih57OK5b6X5Yiw77yIQXBwU2hlbGwg55qEIOKRoSDlsYLvvInjgIIKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKLyoqCiAqIOiDjOaZr+S4iumdoumCo+S4pOWxgue6se+8muWOi+m7kSArIOWvvOi9qOmCo+adoea4kOWPmOOAggogKgogKiAqKuW/hemhu+eUu+WcqCBsYXllckJhY2tkcm9wIOWklumdoioqIOKAlOKAlCDnurHmmK/opoHnu5nnnLznnZvnnIvnmoTvvIzkuI3or6XooqvljaHniYfmipjlsITov5vljrsKICog77yI5oqY6L+b5Y675bCx5piv6ICB5rOo6YeK6K+055qEIuS4gOWboum7kSLvvInjgIIKICoKICogQHBhcmFtIGZ1bGxTY3JpbSDmnInlhoXlrrnpobXlupXlm77nmoTml7blgJnopoHkvKAgZmFsc2XvvJrlupXlm77miorlo4Hnurjnm5bkvY/kuobvvIwKICogICDlj6rmnInlr7zovajpgqPkuIDmnaHov5jpnLLnnYDlo4HnurjvvIzmiYDku6Xljovpu5HkuZ/lj6rpnIDopoHljovpgqPkuIDmnaHjgIIKICogICDvvIjljp/mnaXpgqPniYjljovpu5HnurHmmK/nlLvlnKjlupXlm74qKuS4i+mdoioq55qE77yM5pWI5p6c5LiA5qC377yM6L+Z6YeM5Y+q5piv5oqK6aG65bqP57+76L+H5p2l77yJCiAqLwpAQ29tcG9zYWJsZQpmdW4gSG9tZVNjZW5lRGVjb3IoCiAgICByYWlsV2lkdGg6IERwLAogICAgZnVsbFNjcmltOiBCb29sZWFuID0gdHJ1ZSwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAopIHsKICAgIHZhbCBpc0RhcmsgPSBMb2NhbFRoZW1lTW9kZVN0YXRlLmN1cnJlbnQuaXNEYXJrCiAgICB2YWwgc2NyaW0gPSBpZiAoaXNEYXJrKSAwLjQyZiBlbHNlIDAuMDhmCiAgICB2YWwgcmFpbEFscGhhVG9wID0gaWYgKGlzRGFyaykgMC42MGYgZWxzZSAwLjIyZgogICAgdmFsIHJhaWxBbHBoYU1pZCA9IGlmIChpc0RhcmspIDAuNDRmIGVsc2UgMC4xNGYKCiAgICBCb3gobW9kaWZpZXIuZmlsbE1heFNpemUoKSkgewogICAgICAgIC8vIOW6lee6se+8iOa1heiJsuWHoOS5jumAj+aYju+8jOminOiJsueVmeS9j++8m+a3seiJsuaJjeWOi+mHje+8iQogICAgICAgIEJveCgKICAgICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgIC50aGVuKGlmIChmdWxsU2NyaW0pIE1vZGlmaWVyLmZpbGxNYXhTaXplKCkgZWxzZSBNb2RpZmllci5maWxsTWF4SGVpZ2h0KCkud2lkdGgocmFpbFdpZHRoKSkKICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yLkJsYWNrLmNvcHkoYWxwaGEgPSBzY3JpbSkpCiAgICAgICAgKQoKICAgICAgICAvLyDlr7zovajpgqPmnaHvvJrnlKjkuLvpopjpnaLmnb/oibLovbvovbvluKbov4fvvIznmb3lrZflnKjkuIrpnaLor7vlvpfmuIXvvIzlo4HnurjpopzoibLov5jlnKgKICAgICAgICBCb3goCiAgICAgICAgICAgIE1vZGlmaWVyCiAgICAgICAgICAgICAgICAuZmlsbE1heEhlaWdodCgpCiAgICAgICAgICAgICAgICAud2lkdGgocmFpbFdpZHRoICsgMjAuZHApCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZCgKICAgICAgICAgICAgICAgICAgICBCcnVzaC5ob3Jpem9udGFsR3JhZGllbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yU3RvcHMgPSBhcnJheU9mKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgMGYgdG8gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLmNvcHkoYWxwaGEgPSByYWlsQWxwaGFUb3ApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgMC43MmYgdG8gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLmNvcHkoYWxwaGEgPSByYWlsQWxwaGFNaWQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgMWYgdG8gQ29sb3IuVHJhbnNwYXJlbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQo=
+// Adapted from Aster (LyraVoid/Aster, GPL-3.0)
+package san.ci.ui.home
+
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import san.ci.ui.theme.LocalThemeModeState
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/**
+ * 全景背景。
+ *
+ * ## 1.00.0 的大改：拆成"图"和"纱"两半
+ *
+ * 原来这个函数画两遍（`blurred = false` 的素材层 + `blurred = true` 的视觉层），
+ * 为的是给玻璃卡一份**清晰、没压黑**的折射素材 —— 老注释里写着原因：
+ * "之前它自己先糊一遍再压黑纱，玻璃卡折射出来就是一团黑"。
+ * 代价是全屏壁纸每帧画两遍。
+ *
+ * 而且只录**一遍**，同时满足两边要的东西不一样：
+ *
+ * ```
+ * ① [layerBackdrop 里]  兜底渐变 + 壁纸 + 涟漪          ← 清晰，一点不糊
+ * ② [采样层之上]        把 ① 录下来的那层 drawPlainBackdrop + blur 重放   ← 眼睛看的糊背景
+ * ③ [再上面]            压黑纱 + 导轨渐变（HomeSceneDecor）
+ * ④ [最上面]            内容层，卡片 drawBackdrop 采 ① 的**清晰**原图
+ * ```
+ *
+ * 为什么 ① 必须清晰：lens 折的是**细节**，喂它一张糊过的图就什么都折不出来 ——
+ * 1.00.0 第一版就是卡片采的糊背景，用户看到的成品就是"液态玻璃没生效"。
+ * 而眼睛要的是糊背景，所以 ② 用同一份录制重放一遍 + 一次模糊，
+ * **不重画位图**：全屏壁纸自始至终只画一次。
+ * 纱放 ③ 同理 —— 折进卡片就是一团黑。
+ */
+@Composable
+fun HomeSceneBackdrop(
+    wallpaper: ImageBitmap?,
+    modifier: Modifier = Modifier,
+) {
+    Box(modifier.fillMaxSize().clipToBounds()) {
+        // 兜底：没有壁纸时给一条主题渐变，不至于是一片白
+        Box(
+            Modifier
+                .fillMaxSize()
+                .background(
+                    Brush.verticalGradient(
+                        colors = listOf(
+                            MiuixTheme.colorScheme.primaryContainer,
+                            MiuixTheme.colorScheme.secondaryContainer,
+                            MiuixTheme.colorScheme.surface,
+                        )
+                    )
+                )
+        )
+
+        if (wallpaper != null) {
+            Image(
+                bitmap = wallpaper,
+                contentDescription = null,
+                contentScale = ContentScale.Crop,
+                // ⚠️ 这儿**不加模糊**：这一张是给卡片折射用的素材，糊了就没细节可折。
+                // 眼睛看到的糊版本由外壳拿这份录制重放一遍 + 模糊得到（AppShell 的 ② 层）。
+                modifier = Modifier.fillMaxSize(),
+            )
+        }
+    }
+}
+
+/**
+ * 背景上面那两层纱：压黑 + 导轨那条渐变。
+ *
+ * **必须画在 layerBackdrop 外面** —— 纱是要给眼睛看的，不该被卡片折射进去
+ * （折进去就是老注释说的"一团黑"）。
+ *
+ * @param fullScrim 有内容页底图的时候要传 false：底图把壁纸盖住了，
+ *   只有导轨那一条还露着壁纸，所以压黑也只需要压那一条。
+ *   （原来那版压黑纱是画在底图**下面**的，效果一样，这里只是把顺序翻过来）
+ */
+@Composable
+fun HomeSceneDecor(
+    railWidth: Dp,
+    fullScrim: Boolean = true,
+    modifier: Modifier = Modifier,
+) {
+    val isDark = LocalThemeModeState.current.isDark
+    val scrim = if (isDark) 0.42f else 0.08f
+    val railAlphaTop = if (isDark) 0.60f else 0.22f
+    val railAlphaMid = if (isDark) 0.44f else 0.14f
+
+    Box(modifier.fillMaxSize()) {
+        // 底纱（浅色几乎透明，颜色留住；深色才压重）
+        Box(
+            Modifier
+                .then(if (fullScrim) Modifier.fillMaxSize() else Modifier.fillMaxHeight().width(railWidth))
+                .background(Color.Black.copy(alpha = scrim))
+        )
+
+        // 导轨那条：用主题面板色轻轻带过，白字在上面读得清，壁纸颜色还在
+        Box(
+            Modifier
+                .fillMaxHeight()
+                .width(railWidth + 20.dp)
+                .background(
+                    Brush.horizontalGradient(
+                        colorStops = arrayOf(
+                            0f to MiuixTheme.colorScheme.surface.copy(alpha = railAlphaTop),
+                            0.72f to MiuixTheme.colorScheme.surface.copy(alpha = railAlphaMid),
+                            1f to Color.Transparent,
+                        ),
+                    )
+                )
+        )
+    }
+}

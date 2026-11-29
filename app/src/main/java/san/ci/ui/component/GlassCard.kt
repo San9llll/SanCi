@@ -1,1 +1,212 @@
-Ly8g546755KD5Y2h54mHIOKAlOKAlCDkuKTlpZfnlLvms5XvvIzkuLvpopjph4zliIcKLy8KLy8g5Lu/546755KD77yI6buY6K6k77yJ77ya57qvIDJEIOWPoOWxgu+8jOmbtiBHUFUg5oqY5bCE44CCCi8vICAg5Y+C6ICD6aG555uu5b2T5bm05oqKIEdQVSDmipjlsITpk7rliLDlpJrlvKDljaHkuIrvvIxBbmRyb2lkIDE2IOWQr+WKqOWNs+W0qe+8jAovLyAgIOmAgOWbnui/meWll+S5i+WQjuS4gOebtOeos++8jOaJgOS7peWug+aYr+m7mOiupOOAggovLwovLyDmtrLmgIHnjrvnkoPvvIjlj6/pgInvvInvvJpjb20ua3lhbnQuYmFja2Ryb3Ag55qE55yf5oqY5bCE44CCCi8vICAg57uT5p6E5b+F6aG75a6I5a6Y5pa56YKj5Liq5Y+j6K+A77yaKipsYXllckJhY2tkcm9wIOagh+iDjOaZr++8jGRyYXdCYWNrZHJvcCDnlLvnjrvnkoPvvIzkuKTogIXkuI3lj6/kupLnm7jlpZcqKuOAggovLyAgIOWkluWjs+mHjOWPquacieOAjOiDjOaZr+e0oOadkOWxguOAjeaMgiBsYXllckJhY2tkcm9w77yM5Y2h54mH5LiA5b6L5Zyo5aSW6Z2i55SoIGRyYXdCYWNrZHJvcCDph4fmoLflroPjgIIKLy8KLy8g5omA5pyJ5peL6ZKu77yI5qih57OKIC8g5oqY5bCEIC8g6YCP5piO5bqmIC8g5ZyG6KeS77yJ6YO95ZyoIOS4u+mimCDihpLjgIzljaHniYfjgI3ph4zosIPvvIwKLy8g5Lul5ZCO5paw5Yqg55qE5Y2h54mH5Y+q6KaB55So6L+Z5Liq57uE5Lu277yM5bCx6Ieq5Yqo6Lef552A5LiA6LW35Y+Y44CCCnBhY2thZ2Ugc2FuLmNpLnVpLmNvbXBvbmVudAoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuU3ByaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnNwcmluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5hbmltYXRlRmxvYXRBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJvcmRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94U2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkJydXNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuRHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmt5YW50LmJhY2tkcm9wLkJhY2tkcm9wCmltcG9ydCBjb20ua3lhbnQuYmFja2Ryb3AuZHJhd0JhY2tkcm9wCmltcG9ydCBjb20ua3lhbnQuYmFja2Ryb3AuZWZmZWN0cy5ibHVyCmltcG9ydCBjb20ua3lhbnQuYmFja2Ryb3AuZWZmZWN0cy5sZW5zCmltcG9ydCBzYW4uY2kudWkudGhlbWUuQ2FyZFN0eWxlCmltcG9ydCBzYW4uY2kudWkudGhlbWUuTG9jYWxUaGVtZU1vZGVTdGF0ZQppbXBvcnQgc2FuLmNpLnVpLnRoZW1lLlByZWZzCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAudGhlbWUuTWl1aXhUaGVtZQoKLyoqCiAqIOWkluWjs+mCo+WxgiBsYXllckJhY2tkcm9w44CCCiAqCiAqIOaMguWcqCBDb21wb3NpdGlvbkxvY2FsIOS4iu+8jOi/meagt+S7u+S9leS4gOS4qiBHbGFzc0NhcmQg5LiN5LygIGJhY2tkcm9wIOS5n+iDveaLv+WIsCDigJTigJQKICog5LiN54S25q+P5Yqg5LiA5Liq6aG16Z2i6YO95b6X6K6w552A5b6A5LiL5Lyg5LiA6YGN77yM5b6I5a655piT5ryP77yI6K6+572u6aG144CBQWdlbnQg6aG15LmL5YmN5bCx5piv6L+Z5LmI5ryP5o6J55qE77yMCiAqIOe7k+aenOWPquacieS7v+eOu+eSg+ayoeacieecn+aKmOWwhO+8ieOAggogKi8KdmFsIExvY2FsR2xhc3NCYWNrZHJvcCA9IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb21wb3NpdGlvbkxvY2FsT2Y8QmFja2Ryb3A/PiB7IG51bGwgfQoKLyoqIOWNoeeJh+W9oueKtu+8muS4jeS8oOWwseaMieS4u+mimOmHjOeahOWchuinkuWPguaVsOadpSAqLwpAQ29tcG9zYWJsZQpmdW4gZ2xhc3NTaGFwZSgpOiBTaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgoUHJlZnMuY3VycmVudD8uZ2xhc3NSYWRpdXMgPzogMjApLmRwKQoKLyoqCiAqIOeOu+eSg+WNoeOAggogKgogKiBbYmFja2Ryb3BdIOS8oOWkluWjs+mCo+WxgiBsYXllckJhY2tkcm9w77yI5rKh5pyJ55qE6K+d5ray5oCB546755KD5Lya6Ieq5Yqo6YCA5Zue5Lu/546755KD77yJ44CCCiAqIFtzaGFwZV0g5LiN5Lyg5bCx5ZCD5Li76aKY6YeM55qE5ZyG6KeS44CCCiAqIFtjb250ZW50UGFkZGluZ10g57uZ5LqG5bCx6Ieq5bex5aWX5YaF6L656Led44CCCiAqLwpAQ29tcG9zYWJsZQpmdW4gR2xhc3NDYXJkKAogICAgYmFja2Ryb3A6IEJhY2tkcm9wPyA9IG51bGwsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIHNoYXBlOiBTaGFwZT8gPSBudWxsLAogICAgY29udGVudFBhZGRpbmc6IERwPyA9IG51bGwsCiAgICAvKioKICAgICAqIOWFpeWcuuWKqOeUu+OAggogICAgICoKICAgICAqIOS8oCAqKjDjgIEx44CBMuKApioqIOWwseS8muS7jioq5L6n6L655qCP6YKj5LiA5L6nKirmu5Hov5vmnaXvvIzlubbkuJTmjInluo/lj7fplJnlvIDlh7rnjrDvvIwKICAgICAqIOiQveS9jeaXtueUqCBgc3ByaW5nYCDlm57lvLnkuIDkuIvvvIjmnpzlhrvmhJ/vvInjgILkuI3kvKDvvIgtMe+8ieWwseiAgeiAgeWunuWunuebtOaOpeaYvuekuuOAggogICAgICoKICAgICAqIOS8oOS4quW6j+WPt+WwseihjO+8jOS4jeeUqOavj+mhteiHquW3seWGmeWKqOeUuyDigJTigJQg5YWo6aG555uu5LiA5qyh55Sf5pWI44CCCiAgICAgKi8KICAgIGVudGVySW5kZXg6IEludCA9IC0xLAogICAgY29udGVudDogQENvbXBvc2FibGUgQm94U2NvcGUuKCkgLT4gVW5pdCwKKSB7CiAgICAvLyAtLS0tIOWFpeWcuu+8muS7juW3pui+ue+8iOS+p+agj+mCo+S+p++8iea7kei/m+adpSArIOmUmeW8gCArIOaenOWGu+WbnuW8uSAtLS0tCiAgICAvLwogICAgLy8g4pqg77iPIOeUqCByZW1lbWJlclNhdmVhYmxlKOiAjOS4jeaYryByZW1lbWJlcinorrDkvY8i5bey57uP5pKt6L+H5LqGIuOAggogICAgLy8g5YiX6KGo5rua5Yqo5pe25Y2h54mH5Lya5Y+N5aSN6L+b5Ye657uE5ZCI77yM55SoIHJlbWVtYmVyIOeahOivneavj+asoea7muWbnuadpemDvemHjeaSreS4gOmBjSDigJTigJQKICAgIC8vIOeZveeZveWkmuWHuuS4gOWghuWKqOeUu+WcqOi3ke+8jOi0ueeUteS5n+i0uSBDUFXjgIIKICAgIHZhciBlbnRlcmVkIGJ5IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlKGVudGVySW5kZXgpIHsKICAgICAgICBtdXRhYmxlU3RhdGVPZihlbnRlckluZGV4IDwgMCkKICAgIH0KICAgIExhdW5jaGVkRWZmZWN0KGVudGVySW5kZXgpIHsKICAgICAgICBpZiAoZW50ZXJJbmRleCA+PSAwKSB7CiAgICAgICAgICAgIC8vIOaMieW6j+WPt+mUmeW8gO+8jOS9hioq5bCB6aG2IDYg5LiqKiog4oCU4oCUIOmVv+WIl+ihqOmHjOesrCAyMCDlvKDljaHljp/mnaXopoHnrYkgMS4xIOenkuaJjeiQveS9je+8jAogICAgICAgICAgICAvLyDnlKjmiLfmu5rkuIvljrvnnIvliLDnmoTmmK/kuIDloIbov5jlnKjpo57nmoTljaHniYfvvIjogIzkuJTmr4/lvKDpg73lnKjot5Egc3ByaW5n77yJ44CCCiAgICAgICAgICAgIGtvdGxpbnguY29yb3V0aW5lcy5kZWxheShtaW5PZihlbnRlckluZGV4LCA2KSAqIDU1TCkKICAgICAgICAgICAgZW50ZXJlZCA9IHRydWUKICAgICAgICB9CiAgICB9CiAgICB2YWwgZW50ZXJTaGlmdCBieSBhbmltYXRlRmxvYXRBc1N0YXRlKAogICAgICAgIHRhcmdldFZhbHVlID0gaWYgKGVudGVyZWQpIDBmIGVsc2UgMWYsCiAgICAgICAgYW5pbWF0aW9uU3BlYyA9IHNwcmluZygKICAgICAgICAgICAgLy8g6Zi75bC86LCD5bCP5LiA54K577yM6JC95L2N5pe25Lya5b6A5Zue5by55LiA5LiLID0g5p6c5Ya7CiAgICAgICAgICAgIGRhbXBpbmdSYXRpbyA9IDAuNDJmLAogICAgICAgICAgICBzdGlmZm5lc3MgPSBTcHJpbmcuU3RpZmZuZXNzTWVkaXVtTG93LAogICAgICAgICksCiAgICAgICAgbGFiZWwgPSAiY2FyZF9lbnRlciIsCiAgICApCiAgICB2YWwgZW50ZXJGYWRlIGJ5IGFuaW1hdGVGbG9hdEFzU3RhdGUoCiAgICAgICAgdGFyZ2V0VmFsdWUgPSBpZiAoZW50ZXJlZCkgMWYgZWxzZSAwZiwKICAgICAgICBhbmltYXRpb25TcGVjID0gdHdlZW4oMjYwKSwKICAgICAgICBsYWJlbCA9ICJjYXJkX2ZhZGUiLAogICAgKQoKICAgIHZhbCBpc0RhcmsgPSBMb2NhbFRoZW1lTW9kZVN0YXRlLmN1cnJlbnQuaXNEYXJrCiAgICB2YWwgc3VyZmFjZSA9IE1pdWl4VGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZQogICAgdmFsIHRpbnQgPSBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkKCiAgICB2YWwgcHJlZnMgPSBQcmVmcy5jdXJyZW50CiAgICB2YWwgcmFkaXVzID0gKHByZWZzPy5nbGFzc1JhZGl1cyA/OiAyMCkuZHAKICAgIHZhbCByZWFsU2hhcGU6IFNoYXBlID0gc2hhcGUgPzogUm91bmRlZENvcm5lclNoYXBlKHJhZGl1cykKICAgIC8vIOKaoO+4jyDlhZzlupXlgLzopoHot58gVGhlbWVQcmVmcyDph4znmoTpu5jorqTlgLzkuIDoh7TvvIgxLjAwLjAg6LW35pivIDE4Zu+8jOS4jeaYryAwZu+8ieKAlOKAlAogICAgLy8g5ray5oCB546755KD5oiQ5LqG6buY6K6k5LmL5ZCO77yM5qih57OK57uZIDAg5bCx562J5LqO5oqK6IOM5pmv5Y6f5qC36LS06L+b5Y2h54mH77yM55yL552A5YOP6LS054mH5LiN5YOP546755KD44CCCiAgICB2YWwgYmx1ckRwID0gcHJlZnM/LmdsYXNzQmx1ciA/OiAxOGYKICAgIHZhbCBsZW5zRHAgPSBwcmVmcz8uZ2xhc3NMZW5zID86IDIwZgogICAgLy8g5rex6Imy5LiL546755KD6KaB5pu0IuWuniLvvIzkuI3nhLblrZfnnIvkuI3muIUKICAgIHZhbCBhbHBoYSA9IChwcmVmcz8uZ2xhc3NBbHBoYSA/OiAwLjU4ZikgKyBpZiAoaXNEYXJrKSAwLjEyZiBlbHNlIDBmCiAgICB2YWwgZmlsbCA9IHN1cmZhY2UuY29weShhbHBoYSA9IGFscGhhLmNvZXJjZUluKDAuMDhmLCAwLjk2ZikpCiAgICB2YWwgZWRnZSA9IEJydXNoLnZlcnRpY2FsR3JhZGllbnQoCiAgICAgICAgY29sb3JzID0gbGlzdE9mKAogICAgICAgICAgICBDb2xvci5XaGl0ZS5jb3B5KGFscGhhID0gaWYgKGlzRGFyaykgMC4yMmYgZWxzZSAwLjYyZiksCiAgICAgICAgICAgIENvbG9yLldoaXRlLmNvcHkoYWxwaGEgPSBpZiAoaXNEYXJrKSAwLjA2ZiBlbHNlIDAuMjJmKSwKICAgICAgICAgICAgQ29sb3IuV2hpdGUuY29weShhbHBoYSA9IGlmIChpc0RhcmspIDAuMTZmIGVsc2UgMC40MGYpLAogICAgICAgICkKICAgICkKCiAgICAvLyDmmL7lvI/nu5nnmoTkvJjlhYjvvIzmsqHnu5nlsLHmib7lpJblo7PopoEKICAgIHZhbCBiZCA9IGJhY2tkcm9wID86IExvY2FsR2xhc3NCYWNrZHJvcC5jdXJyZW50CiAgICB2YWwgbGlxdWlkID0gUHJlZnMuY3VycmVudD8uY2FyZFN0eWxlID09IENhcmRTdHlsZS5MaXF1aWQKCiAgICBpZiAobGlxdWlkICYmIGJkICE9IG51bGwpIHsKICAgICAgICAvKiAtLS0tLS0tLS0tLS0tLS0tIOa2suaAgeeOu+eSg++8iOecn+aKmOWwhO+8iSAtLS0tLS0tLS0tLS0tLS0tICovCiAgICAgICAgQm94KAogICAgICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgICAgICAvLyDlhaXlnLrvvJrku47kvqfmoI/pgqPkuIDkvqfmu5Hov5vmnaXvvIzokL3kvY3lm57lvLkKICAgICAgICAgICAgICAgIC5ncmFwaGljc0xheWVyIHsKICAgICAgICAgICAgICAgICAgICAvLyDimqDvuI8g5b+F6aG75YaZIHRoaXMuIOKAlOKAlCDov5nkuKrmlofku7bph4zmnKzmnaXlsLHmnInkuKogdmFsIGFscGhh77yI546755KD55qE5LiN6YCP5piO5bqm77yJ77yMCiAgICAgICAgICAgICAgICAgICAgLy8g6ICMIEtvdGxpbiDph4wqKuWxgOmDqOWPmOmHj+S8mOWFiOS6juaOpeaUtuiAheaIkOWRmCoq77yM5YWJ5YaZIGFscGhhID0g5Lya5Y675pS56YKj5LiqIHZhbAogICAgICAgICAgICAgICAgICAgIHRoaXMudHJhbnNsYXRpb25YID0gLWVudGVyU2hpZnQgKiA2NGYuZHAudG9QeCgpCiAgICAgICAgICAgICAgICAgICAgdGhpcy5hbHBoYSA9IGVudGVyRmFkZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmNsaXAocmVhbFNoYXBlKQogICAgICAgICAgICAgICAgLmRyYXdCYWNrZHJvcCgKICAgICAgICAgICAgICAgICAgICBiYWNrZHJvcCA9IGJkLAogICAgICAgICAgICAgICAgICAgIHNoYXBlID0geyByZWFsU2hhcGUgfSwKICAgICAgICAgICAgICAgICAgICBlZmZlY3RzID0gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYmx1ckRwID4gMGYpIGJsdXIoYmx1ckRwLmRwLnRvUHgoKSkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGxlbnNEcCA+IDBmKSBsZW5zKGxlbnNEcC5kcC50b1B4KCksIChsZW5zRHAgKiAxLjMzZikuZHAudG9QeCgpLCB0cnVlKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgb25EcmF3U3VyZmFjZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgLy8g5LiA5bGC5Y2K6YCP5piO6Z2i5p2/6Imy77yM5L+d6K+B5Y2h54mH5LiK55qE5a2X6K+75b6X5riFCiAgICAgICAgICAgICAgICAgICAgICAgIGRyYXdSZWN0KGZpbGwpCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICksCiAgICAgICAgKSB7CiAgICAgICAgICAgIEJveChNb2RpZmllci5tYXRjaFBhcmVudFNpemUoKS5ib3JkZXIoMS5kcCwgZWRnZSwgcmVhbFNoYXBlKSkKICAgICAgICAgICAgaWYgKGNvbnRlbnRQYWRkaW5nICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIEJveChNb2RpZmllci5wYWRkaW5nKGNvbnRlbnRQYWRkaW5nKSkgeyBjb250ZW50KCkgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgY29udGVudCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9IGVsc2UgewogICAgICAgIC8qIC0tLS0tLS0tLS0tLS0tLS0g5Lu/546755KD77yI6buY6K6k77yM57qvIDJE77yJIC0tLS0tLS0tLS0tLS0tLS0gKi8KICAgICAgICBCb3goCiAgICAgICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgICAgIC8vIOWFpeWcuu+8muS7juS+p+agj+mCo+S4gOS+p+a7kei/m+adpe+8jOiQveS9jeWbnuW8uQogICAgICAgICAgICAgICAgLmdyYXBoaWNzTGF5ZXIgewogICAgICAgICAgICAgICAgICAgIC8vIOKaoO+4jyDlv4XpobvlhpkgdGhpcy4g4oCU4oCUIOi/meS4quaWh+S7tumHjOacrOadpeWwseacieS4qiB2YWwgYWxwaGHvvIjnjrvnkoPnmoTkuI3pgI/mmI7luqbvvInvvIwKICAgICAgICAgICAgICAgICAgICAvLyDogIwgS290bGluIOmHjCoq5bGA6YOo5Y+Y6YeP5LyY5YWI5LqO5o6l5pS26ICF5oiQ5ZGYKirvvIzlhYnlhpkgYWxwaGEgPSDkvJrljrvmlLnpgqPkuKogdmFsCiAgICAgICAgICAgICAgICAgICAgdGhpcy50cmFuc2xhdGlvblggPSAtZW50ZXJTaGlmdCAqIDY0Zi5kcC50b1B4KCkKICAgICAgICAgICAgICAgICAgICB0aGlzLmFscGhhID0gZW50ZXJGYWRlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuY2xpcChyZWFsU2hhcGUpCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChmaWxsKSwKICAgICAgICApIHsKICAgICAgICAgICAgLy8g5bem5LiK6KeS5Li76auY5YWJICsg5bqV6YOo5Y+N5bCE5YWJCiAgICAgICAgICAgIEJveCgKICAgICAgICAgICAgICAgIE1vZGlmaWVyLm1hdGNoUGFyZW50U2l6ZSgpLmJhY2tncm91bmQoCiAgICAgICAgICAgICAgICAgICAgQnJ1c2gubGluZWFyR3JhZGllbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbG9yLldoaXRlLmNvcHkoYWxwaGEgPSBpZiAoaXNEYXJrKSAwLjEyZiBlbHNlIDAuMzhmKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbG9yLldoaXRlLmNvcHkoYWxwaGEgPSAwLjAyZiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aW50LmNvcHkoYWxwaGEgPSAwLjA1ZiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb2xvci5XaGl0ZS5jb3B5KGFscGhhID0gaWYgKGlzRGFyaykgMC4wNmYgZWxzZSAwLjE2ZiksCiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgICAgIC8vIOWGheWPkeWFiei+uQogICAgICAgICAgICBCb3goCiAgICAgICAgICAgICAgICBNb2RpZmllci5tYXRjaFBhcmVudFNpemUoKS5ib3JkZXIoMS5kcCwgZWRnZSwgcmVhbFNoYXBlKQogICAgICAgICAgICApCiAgICAgICAgICAgIGlmIChjb250ZW50UGFkZGluZyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBCb3goTW9kaWZpZXIucGFkZGluZyhjb250ZW50UGFkZGluZykpIHsgY29udGVudCgpIH0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNvbnRlbnQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+// 玻璃卡片 —— 两套画法，主题里切
+//
+// 仿玻璃（默认）：纯 2D 叠层，零 GPU 折射。
+//   参考项目当年把 GPU 折射铺到多张卡上，Android 16 启动即崩，
+//   退回这套之后一直稳，所以它是默认。
+//
+// 液态玻璃（可选）：com.kyant.backdrop 的真折射。
+//   结构必须守官方那个口诀：**layerBackdrop 标背景，drawBackdrop 画玻璃，两者不可互相套**。
+//   外壳里只有「背景素材层」挂 layerBackdrop，卡片一律在外面用 drawBackdrop 采样它。
+//
+// 所有旋钮（模糊 / 折射 / 透明度 / 圆角）都在 主题 →「卡片」里调，
+// 以后新加的卡片只要用这个组件，就自动跟着一起变。
+package san.ci.ui.component
+
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.kyant.backdrop.Backdrop
+import com.kyant.backdrop.drawBackdrop
+import com.kyant.backdrop.effects.blur
+import com.kyant.backdrop.effects.lens
+import san.ci.ui.theme.CardStyle
+import san.ci.ui.theme.LocalThemeModeState
+import san.ci.ui.theme.Prefs
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+
+/**
+ * 外壳那层 layerBackdrop。
+ *
+ * 挂在 CompositionLocal 上，这样任何一个 GlassCard 不传 backdrop 也能拿到 ——
+ * 不然每加一个页面都得记着往下传一遍，很容易漏（设置页、Agent 页之前就是这么漏掉的，
+ * 结果只有仿玻璃没有真折射）。
+ */
+val LocalGlassBackdrop = androidx.compose.runtime.compositionLocalOf<Backdrop?> { null }
+
+/** 卡片形状：不传就按主题里的圆角参数来 */
+@Composable
+fun glassShape(): Shape = RoundedCornerShape((Prefs.current?.glassRadius ?: 20).dp)
+
+/**
+ * 玻璃卡。
+ *
+ * [backdrop] 传外壳那层 layerBackdrop（没有的话液态玻璃会自动退回仿玻璃）。
+ * [shape] 不传就吃主题里的圆角。
+ * [contentPadding] 给了就自己套内边距。
+ */
+@Composable
+fun GlassCard(
+    backdrop: Backdrop? = null,
+    modifier: Modifier = Modifier,
+    shape: Shape? = null,
+    contentPadding: Dp? = null,
+    /**
+     * 入场动画。
+     *
+     * 传 **0、1、2…** 就会从**侧边栏那一侧**滑进来，并且按序号错开出现，
+     * 落位时用 `spring` 回弹一下（果冻感）。不传（-1）就老老实实直接显示。
+     *
+     * 传个序号就行，不用每页自己写动画 —— 全项目一次生效。
+     */
+    enterIndex: Int = -1,
+    content: @Composable BoxScope.() -> Unit,
+) {
+    // ---- 入场：从左边（侧栏那侧）滑进来 + 错开 + 果冻回弹 ----
+    //
+    // ⚠️ 用 rememberSaveable(而不是 remember)记住"已经播过了"。
+    // 列表滚动时卡片会反复进出组合，用 remember 的话每次滚回来都重播一遍 ——
+    // 白白多出一堆动画在跑，费电也费 CPU。
+    var entered by androidx.compose.runtime.saveable.rememberSaveable(enterIndex) {
+        mutableStateOf(enterIndex < 0)
+    }
+    LaunchedEffect(enterIndex) {
+        if (enterIndex >= 0) {
+            // 按序号错开，但**封顶 6 个** —— 长列表里第 20 张卡原来要等 1.1 秒才落位，
+            // 用户滚下去看到的是一堆还在飞的卡片（而且每张都在跑 spring）。
+            kotlinx.coroutines.delay(minOf(enterIndex, 6) * 55L)
+            entered = true
+        }
+    }
+    val enterShift by animateFloatAsState(
+        targetValue = if (entered) 0f else 1f,
+        animationSpec = spring(
+            // 阻尼调小一点，落位时会往回弹一下 = 果冻
+            dampingRatio = 0.42f,
+            stiffness = Spring.StiffnessMediumLow,
+        ),
+        label = "card_enter",
+    )
+    val enterFade by animateFloatAsState(
+        targetValue = if (entered) 1f else 0f,
+        animationSpec = tween(260),
+        label = "card_fade",
+    )
+
+    val isDark = LocalThemeModeState.current.isDark
+    val surface = MiuixTheme.colorScheme.surface
+    val tint = MiuixTheme.colorScheme.primary
+
+    val prefs = Prefs.current
+    val radius = (prefs?.glassRadius ?: 20).dp
+    val realShape: Shape = shape ?: RoundedCornerShape(radius)
+    // ⚠️ 兜底值要跟 ThemePrefs 里的默认值一致（1.00.0 起是 18f，不是 0f）——
+    // 液态玻璃成了默认之后，模糊给 0 就等于把背景原样贴进卡片，看着像贴片不像玻璃。
+    val blurDp = prefs?.glassBlur ?: 18f
+    val lensDp = prefs?.glassLens ?: 20f
+    // 深色下玻璃要更"实"，不然字看不清
+    val alpha = (prefs?.glassAlpha ?: 0.58f) + if (isDark) 0.12f else 0f
+    val fill = surface.copy(alpha = alpha.coerceIn(0.08f, 0.96f))
+    val edge = Brush.verticalGradient(
+        colors = listOf(
+            Color.White.copy(alpha = if (isDark) 0.22f else 0.62f),
+            Color.White.copy(alpha = if (isDark) 0.06f else 0.22f),
+            Color.White.copy(alpha = if (isDark) 0.16f else 0.40f),
+        )
+    )
+
+    // 显式给的优先，没给就找外壳要
+    val bd = backdrop ?: LocalGlassBackdrop.current
+    val liquid = Prefs.current?.cardStyle == CardStyle.Liquid
+
+    if (liquid && bd != null) {
+        /* ---------------- 液态玻璃（真折射） ---------------- */
+        Box(
+            modifier = modifier
+                // 入场：从侧栏那一侧滑进来，落位回弹
+                .graphicsLayer {
+                    // ⚠️ 必须写 this. —— 这个文件里本来就有个 val alpha（玻璃的不透明度），
+                    // 而 Kotlin 里**局部变量优先于接收者成员**，光写 alpha = 会去改那个 val
+                    this.translationX = -enterShift * 64f.dp.toPx()
+                    this.alpha = enterFade
+                }
+                .clip(realShape)
+                .drawBackdrop(
+                    backdrop = bd,
+                    shape = { realShape },
+                    effects = {
+                        if (blurDp > 0f) blur(blurDp.dp.toPx())
+                        if (lensDp > 0f) lens(lensDp.dp.toPx(), (lensDp * 1.33f).dp.toPx(), true)
+                    },
+                    onDrawSurface = {
+                        // 一层半透明面板色，保证卡片上的字读得清
+                        drawRect(fill)
+                    },
+                ),
+        ) {
+            Box(Modifier.matchParentSize().border(1.dp, edge, realShape))
+            if (contentPadding != null) {
+                Box(Modifier.padding(contentPadding)) { content() }
+            } else {
+                content()
+            }
+        }
+    } else {
+        /* ---------------- 仿玻璃（默认，纯 2D） ---------------- */
+        Box(
+            modifier = modifier
+                // 入场：从侧栏那一侧滑进来，落位回弹
+                .graphicsLayer {
+                    // ⚠️ 必须写 this. —— 这个文件里本来就有个 val alpha（玻璃的不透明度），
+                    // 而 Kotlin 里**局部变量优先于接收者成员**，光写 alpha = 会去改那个 val
+                    this.translationX = -enterShift * 64f.dp.toPx()
+                    this.alpha = enterFade
+                }
+                .clip(realShape)
+                .background(fill),
+        ) {
+            // 左上角主高光 + 底部反射光
+            Box(
+                Modifier.matchParentSize().background(
+                    Brush.linearGradient(
+                        colors = listOf(
+                            Color.White.copy(alpha = if (isDark) 0.12f else 0.38f),
+                            Color.White.copy(alpha = 0.02f),
+                            tint.copy(alpha = 0.05f),
+                            Color.White.copy(alpha = if (isDark) 0.06f else 0.16f),
+                        ),
+                    )
+                )
+            )
+            // 内发光边
+            Box(
+                Modifier.matchParentSize().border(1.dp, edge, realShape)
+            )
+            if (contentPadding != null) {
+                Box(Modifier.padding(contentPadding)) { content() }
+            } else {
+                content()
+            }
+        }
+    }
+}

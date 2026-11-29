@@ -1,1 +1,296 @@
-cGFja2FnZSBzYW4uY2kudWkuc3BsYXNoCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkNhbnZhcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LkJhc2ljVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZUZsb2F0U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS53aXRoRnJhbWVOYW5vcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5LlNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQnJ1c2gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuUGF0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5QYXRoTWVhc3VyZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5TdHJva2VDYXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZHJhd3Njb3BlLkRyYXdTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAudGhlbWUuTWl1aXhUaGVtZQppbXBvcnQga290bGluLm1hdGguUEkKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwppbXBvcnQga290bGluLm1hdGguc2luCgovKioKICrpppbmrKHov5vlhaXnmoTnu5jliLbliqjnlLvjgIIKICoKICogIyPkuLrku4DkuYjkuI3nlKjlm74KICoKICrmlbTlsY/msqHmnInkuIDkuKogYml0bWFw77ya546v44CB5a2X5q+NIE7nmoTkuInnrJTjgIHlhavpopfnspLlrZDjgIHmlLblsL7pgqPlnIjlhYnvvIwKICrlhajmmK8gYENhbnZhc2DnmoTnu5jliLbosIPnlKjnjrDnlLvlh7rmnaXnmoTjgILlpb3lpITmmK8qKuS7u+S9leWIhui+qOeOh+mDvemUkCoq77yMCiAq6aKc6Imy6Lef552A5Li76aKY6LWw77yIYE1pdWl4VGhlbWVg55qEIHByaW1hcnnvvInvvIzmjaLkuLvpopjkuI3nlKjph43lh7rkuIDlpZflm77jgIIKICoKICogIyPmgI7kuYjlgZrliLDjgIzmtYHnlYXjgI0KICoKICrpgJDluKfpqbHliqjlj6rmnIkqKuS4gOS4qioqIGBGbG9hdGDvvJpgdGDvvIjnp5LvvInjgIIKICoKICrlhbPplK7lnKgqKuiwgeivuyB0KirvvJoKICogLSBgQ2FudmFzYOeahOe7mOWItiBsYW1iZGHph4zor7sg4oaS5Y+q6K6pKirnu5jliLbpmLbmrrUqKuWkseaViO+8jOS4jemHjee7hO+8mwogKiAt5paH5a2X55SoIGBNb2RpZmllci5ncmFwaGljc0xheWVyIHt9YO+8jOWug+eahCBibG9ja+i3keWcqCoq5biD5bGA6Zi25q61KirvvIzkuZ/lj6rlpLHmlYjpgqPkuIDlsYLjgIIKICoKICrkuZ/lsLHmmK/or7TliqjnlLvlhajnqIsqKuS4gOasoemHjee7hOmDveayoeaciSoqIOKAlOKAlOavj+enkjYw5bin5YWo5piv6YeN57uY44CCCiAq6L+Z5piv5a6D6IO96Lef57O757uf6YKj5Liq5byA5bGP5Yqo55S75o6w5omL6IWV55qE5Y6f5Zug77ya5rKh5pyJ5LiA5bin6Iqx5Zyo6YeN57uE5pW05qO15qCR5LiK44CCCiAqCiAqICMj5pe26Ze06L20CiAqCiAqIGBgYAogKjAuMDAg4oaSMC43NeeOr+S7jiAtOTDCsOmhuuaXtumSiOeUu+WHuuadpe+8iGRlY+e8k+WHuu+8ie+8jOW4puS4gOWciOaflOWFiQogKjAuNDUg4oaSMS4xNeWtl+avjSBO55qE5LiJ56yU5L6d5qyh6JC956yU77yM5q+P56yU5pmaMC4xN3MKICowLjMwIOKGkjEuNTXlhavpopfnspLlrZDku47lpJblnIjmlLbov5vmnaXvvIzlkIzml7bnvJPmhaLlhazovawKICoxLjAwIOKGkjEuNjDlrZfmoIcgTmFrb3Vy5reh5YWlICvkuIrnp7sKICoxLjk1IOKGkjIuNTDkuK3lv4PkuIDlnIjkuLvoibLlhYnmmZXpk7rlvIDvvIzmlLblsL4KICogYGBgCiAqCiAq57yT5Yqo55So55qE5pivIE1hdGVyaWFs55qE44CM5by66LCD5YeP6YCf44CN6L+R5Ly877yI6LW35q2l5b+r44CB5bC+5be06ZW/77yJ77yMCiAq5LiN5piv57q/5oCn55qEIOKAlOKAlOe6v+aAp+eci+edgOWwsSLlu4noiKoi77yM6L+Z5piv6LefIEdvb2dsZemCo+enjei0qOaEn+eahOW3rui3neaJgOWcqOOAggogKi8KQENvbXBvc2FibGUKZnVuIEludHJvU2NyZWVuKG9uRG9uZTogKCkgLT4gVW5pdCkgewoJdmFyIHQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlRmxvYXRTdGF0ZU9mKDBmKSB9CgoJdmFsIHByaW1hcnkgPSBNaXVpeFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkKCXZhbCB0cmFjayA9IE1pdWl4VGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudFN1bW1hcnkKCXZhbCBzdXJmYWNlID0gTWl1aXhUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlCgoJLy/pgJDluKfvvJp3aGlsZSh0cnVlKemHjOivu+S4i+S4gOW4p+eahOaXtumXtOaIs++8jOeul+WHuuW3sui/h+WOu+eahOenkuaVsAoJTGF1bmNoZWRFZmZlY3QoVW5pdCkgewoJCXZhbCB0MCA9IHdpdGhGcmFtZU5hbm9zIHsgaXQgfQoJCXdoaWxlICh0cnVlKSB7CgkJCXZhbCBub3cgPSB3aXRoRnJhbWVOYW5vcyB7IGl0IH0KCQkJdmFsIHNlYyA9IChub3cgLSB0MCkgLzEwMDAwMDAwMDBmCgkJCXQgPSBzZWMKCQkJaWYgKHNlYyA+PSBUT1RBTCkgewoJCQkJYnJlYWsKCQkJfQoJCX0KCQlvbkRvbmUoKQoJfQoKCUJveCgKCQlNb2RpZmllcgoJCQkuZmlsbE1heFNpemUoKQoJCQkuYmFja2dyb3VuZChzdXJmYWNlKSwKCSkgewoJCUNvbHVtbigKCQkJTW9kaWZpZXIuZmlsbE1heFNpemUoKSwKCQkJdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LkNlbnRlciwKCQkJaG9yaXpvbnRhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJIb3Jpem9udGFsbHksCgkJKSB7CgkJCUNhbnZhcyhNb2RpZmllci5zaXplKDIwMC5kcCkpIHsKCQkJCWRyYXdNYXJrKHQsIHByaW1hcnksIHRyYWNrKQoJCQl9CgkJCVNwYWNlcihNb2RpZmllci5oZWlnaHQoMjAuZHApKQoJCQlCYXNpY1RleHQoCgkJCQkiTmFrb3VyIiwKCQkJCW1vZGlmaWVyID0gTW9kaWZpZXIuZ3JhcGhpY3NMYXllciB7CgkJCQkJdmFsIHAgPSBkZWNlbChzZWcoMS4wZiwxLjZmLCB0KSkKCQkJCQlhbHBoYSA9IHAgKjAuOWYKCQkJCQl0cmFuc2xhdGlvblkgPSAoMWYgLSBwKSAqMzBmCgkJCQl9LAoJCQkJc3R5bGUgPSBUZXh0U3R5bGUoCgkJCQkJY29sb3IgPSB0cmFjaywKCQkJCQlmb250U2l6ZSA9MTIuNS5zcCwKCQkJCQlsZXR0ZXJTcGFjaW5nID00LnNwLAoJCQkJKSwKCQkJKQoJCX0KCgkJLy/mlLblsL7pgqPlnIjlhYnvvJrljZXni6zkuIDlsYLlhajlsY/vvIzkuI3nhLbkvJrooqvkuIrpnaLpgqPkuKoyMDBkcOeahOahhuijgeaOiQoJCUNhbnZhcyhNb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7CgkJCWRyYXdCbG9vbSh0LCBwcmltYXJ5KQoJCX0KCX0KfQoKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA5pe26Ze06L20IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKcHJpdmF0ZSBjb25zdCB2YWwgVE9UQUwgPTIuNWYKcHJpdmF0ZSBjb25zdCB2YWwgWkVSTyA9MGYKcHJpdmF0ZSBjb25zdCB2YWwgT05FID0xZgoKcHJpdmF0ZSB2YWwgVEFVID0gKFBJICoyLjApLnRvRmxvYXQoKQoKLyoq5oqKIGB0YOWcqCBgW2Zyb20sIHRvXWDov5nkuIDmrrXph4zmmKDlsITmiJAwfjHvvIzkuKTlpLTpg73lpLnkvY8gKi8KcHJpdmF0ZSBmdW4gc2VnKGZyb206IEZsb2F0LCB0bzogRmxvYXQsIHQ6IEZsb2F0KTogRmxvYXQgewoJdmFsIHNwYW4gPSB0byAtIGZyb20KCWlmIChzcGFuIDw9MGYpIHsKCQlyZXR1cm4gT05FCgl9Cgl2YWwgcCA9ICh0IC0gZnJvbSkgLyBzcGFuCglpZiAocCA8PTBmKSB7CgkJcmV0dXJuIFpFUk8KCX0KCWlmIChwID49MWYpIHsKCQlyZXR1cm4gT05FCgl9CglyZXR1cm4gcAp9CgovKiogTWF0ZXJpYWznmoTjgIzlvLrosIPlh4/pgJ/jgI3ov5HkvLzvvJrotbfmraXlv6vjgIHlsL7lt7Tplb8gKi8KcHJpdmF0ZSBmdW4gZGVjZWwocDogRmxvYXQpOiBGbG9hdCB7Cgl2YWwgeCA9IHAuY29lcmNlSW4oMGYsMWYpCgl2YWwgaW52ID0xZiAtIHgKCXJldHVybgkxZiAtIGludiAqIGludiAqIGludgp9CgovKiogc21vb3Roc3RlcO+8muS4pOWktOmDvei9r++8jOeUqOadpeaUtuWwviAqLwpwcml2YXRlIGZ1biBzbW9vdGgocDogRmxvYXQpOiBGbG9hdCB7Cgl2YWwgeCA9IHAuY29lcmNlSW4oMGYsMWYpCglyZXR1cm4geCAqIHggKiAoM2YgLTJmICogeCkKfQoKLy8g4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA57uY5Yi2IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKLyoq5Li75L2T77ya546vICsgTiAr57KS5a2Q44CC55S75Zyo5LiA5Liq5q2j5pa55b2i6YeM77yM5Lit5b+D5Y2z5ZyG5b+DICovCnByaXZhdGUgZnVuIERyYXdTY29wZS5kcmF3TWFyayh0OiBGbG9hdCwgcHJpbWFyeTogQ29sb3IsIHRyYWNrOiBDb2xvcikgewoJdmFsIGN4ID0gc2l6ZS53aWR0aCAvMmYKCXZhbCBjeSA9IHNpemUuaGVpZ2h0IC8yZgoJdmFsIHIgPSBzaXplLm1pbkRpbWVuc2lvbiAqMC40NGYKCXZhbCBzdyA9IHNpemUubWluRGltZW5zaW9uICowLjAyMmYKCXZhbCBtaWQgPSBPZmZzZXQoY3gsIGN5KQoKCS8v5pS25bC+5pe25pW05L2T6K6p5LiA6K6p77yM5Yir6Lef6YKj5ZyI5YWJ5omT5p62Cgl2YWwgZmFkZSA9MWYgLSBzbW9vdGgoc2VnKDEuOWYsMi41ZiwgdCkpICowLjc1ZgoKCS8v4pGg5bqV546v77ya5LiA55u05Zyo77yM5b6I5rehCglkcmF3Q2lyY2xlKAoJCWNvbG9yID0gdHJhY2suY29weShhbHBoYSA9MC4xMGYpLAoJCXJhZGl1cyA9IHIsCgkJY2VudGVyID0gbWlkLAoJCXN0eWxlID0gU3Ryb2tlKHdpZHRoID0gc3cpLAoJKQoKCS8v4pGh546v5LiK6YKj5LiA5q61Iui/m+W6piLvvIzku47mraPkuIrmlrnpobrml7bpkojnlLvlh7rmnaUKCXZhbCByaW5nID0gZGVjZWwoc2VnKDBmLDAuNzVmLCB0KSkKCWlmIChyaW5nID4wZikgewoJCWRyYXdBcmMoCgkJCWNvbG9yID0gcHJpbWFyeSwKCQkJc3RhcnRBbmdsZSA9IC05MGYsCgkJCXN3ZWVwQW5nbGUgPTM2MGYgKiByaW5nLAoJCQl1c2VDZW50ZXIgPSBmYWxzZSwKCQkJdG9wTGVmdCA9IE9mZnNldChjeCAtIHIsIGN5IC0gciksCgkJCXNpemUgPSBTaXplKHIgKjJmLCByICoyZiksCgkJCXN0eWxlID0gU3Ryb2tlKHdpZHRoID0gc3csIGNhcCA9IFN0cm9rZUNhcC5Sb3VuZCksCgkJCWFscGhhID0gZmFkZSwKCQkpCgl9CgoJLy/ikaLmn5TlhYnvvJrnjq/lkI7pnaLlnqvkuIDlsYLvvIzorqnkuLvoibIi5Y+R5YWJIgoJdmFsIGdsb3cgPSBzZWcoMC4yNWYsMS4xZiwgdCkKCWlmIChnbG93ID4wZikgewoJCXZhbCBnciA9IHIgKjEuOWYKCQlkcmF3Q2lyY2xlKAoJCQlicnVzaCA9IEJydXNoLnJhZGlhbEdyYWRpZW50KAoJCQkJY29sb3JzID0gbGlzdE9mKHByaW1hcnkuY29weShhbHBoYSA9MC4yMGYgKiBnbG93ICogZmFkZSksIENvbG9yLlRyYW5zcGFyZW50KSwKCQkJCWNlbnRlciA9IG1pZCwKCQkJCXJhZGl1cyA9IGdyLAoJCQkpLAoJCQlyYWRpdXMgPSBnciwKCQkJY2VudGVyID0gbWlkLAoJCSkKCX0KCgkvL+KRo+Wtl+avjSBO77ya5LiJ56yU77yM5LiA56yU5q+U5LiA56yU5pmaCgl2YWwgcyA9IHIgKjAuNTJmCgl2YWwgc3BlYyA9IFN0cm9rZSh3aWR0aCA9IHN3ICoxLjE1ZiwgY2FwID0gU3Ryb2tlQ2FwLlJvdW5kKQoJdmFsIG4xID0gZGVjZWwoc2VnKDAuNDVmLDAuODBmLCB0KSkKCXZhbCBuMiA9IGRlY2VsKHNlZygwLjYyZiwxLjAwZiwgdCkpCgl2YWwgbjMgPSBkZWNlbChzZWcoMC43OGYsMS4xNWYsIHQpKQoJdHJpbUxpbmUoT2Zmc2V0KGN4IC0gcywgY3kgLSBzKSwgT2Zmc2V0KGN4IC0gcywgY3kgKyBzKSwgbjEsIHByaW1hcnksIHNwZWMsIGZhZGUpCgl0cmltTGluZShPZmZzZXQoY3ggLSBzLCBjeSAtIHMpLCBPZmZzZXQoY3ggKyBzLCBjeSArIHMpLCBuMiwgcHJpbWFyeSwgc3BlYywgZmFkZSkKCXRyaW1MaW5lKE9mZnNldChjeCArIHMsIGN5IC0gcyksIE9mZnNldChjeCArIHMsIGN5ICsgcyksIG4zLCBwcmltYXJ5LCBzcGVjLCBmYWRlKQoKCS8v4pGk5YWr6aKX57KS5a2Q77ya5LuO5aSW5ZyI5pS26L+b5p2l77yM6L655pS26L656L2sCgl2YWwgZG90cyA9IHNlZygwLjMwZiwxLjU1ZiwgdCkKCWlmIChkb3RzID4wZikgewoJCXJlcGVhdCg4KSB7IGkgLT4KCQkJdmFsIGJhc2UgPSAoaS50b0Zsb2F0KCkgLzhmKSAqIFRBVQoJCQl2YWwgZHQgPSBkZWNlbChzZWcoMC4zMGYgKyBpICowLjA1NWYsMC45NWYgKyBpICowLjA1NWYsIHQpKQoJCQl2YWwgYW5nID0gYmFzZSArIHQgKjAuNmYKCQkJdmFsIGRpc3QgPSByICogKDEuNTVmIC0gZHQgKjAuNTVmKQoJCQl2YWwgeCA9IGN4ICsgY29zKGFuZykgKiBkaXN0CgkJCXZhbCB5ID0gY3kgKyBzaW4oYW5nKSAqIGRpc3QKCQkJZHJhd0NpcmNsZSgKCQkJCWNvbG9yID0gcHJpbWFyeS5jb3B5KGFscGhhID0gZHQgKjAuODVmICogZmFkZSksCgkJCQlyYWRpdXMgPSBzdyAqMC41NWYsCgkJCQljZW50ZXIgPSBPZmZzZXQoeCwgeSksCgkJCSkKCQl9Cgl9Cn0KCi8qKuaUtuWwvu+8muS4reW/g+S4gOWciOS4u+iJsuWFieaZlemTuua7oeaVtOWxj++8jOeEtuWQjuS6pOajkue7meS4i+S4gOmhtSAqLwpwcml2YXRlIGZ1biBEcmF3U2NvcGUuZHJhd0Jsb29tKHQ6IEZsb2F0LCBwcmltYXJ5OiBDb2xvcikgewoJdmFsIHJldiA9IHNtb290aChzZWcoMS45NWYsMi41ZiwgdCkpCglpZiAocmV2IDw9MGYpIHsKCQlyZXR1cm4KCX0KCXZhbCBiaWcgPSBzaXplLm1heERpbWVuc2lvbiAqMC45NWYKCXZhbCBtaWQgPSBPZmZzZXQoc2l6ZS53aWR0aCAvMmYsIHNpemUuaGVpZ2h0IC8yZikKCWRyYXdDaXJjbGUoCgkJYnJ1c2ggPSBCcnVzaC5yYWRpYWxHcmFkaWVudCgKCQkJY29sb3JzID0gbGlzdE9mKHByaW1hcnkuY29weShhbHBoYSA9MC4zMmYgKiByZXYpLCBDb2xvci5UcmFuc3BhcmVudCksCgkJCWNlbnRlciA9IG1pZCwKCQkJcmFkaXVzID0gYmlnLAoJCSksCgkJcmFkaXVzID0gYmlnLAoJCWNlbnRlciA9IG1pZCwKCSkKfQoKLyoqCiAq5rK/5LiA5p2h57q/5q6155S75YiwIGBwYOmCo+S5iOWkmu+8iDAgPeayoeeUu++8jDEgPeaVtOadoe+8ieOAggogKgogKueUqCBgUGF0aE1lYXN1cmVg6YeP5Ye66Lev6ZW/5YaN5Y+W5LiA5q61IOKAlOKAlOi/meWwseaYr+WQhOWutuWKqOeUu+W6k+mHjCBgdHJpbVBhdGhg55qE5bqV5a2Q77yMCiAq5q+UIueUu+S4pOadoeefree6vyLnsr7noa7vvIzkuZ/kuI3kvJrlnKjlnIblpLTnrJTluL3pgqPlhL/nmoTplb/luqbnrpfplJnjgIIKICovCnByaXZhdGUgZnVuIERyYXdTY29wZS50cmltTGluZSgKCWZyb206IE9mZnNldCwKCXRvOiBPZmZzZXQsCglwOiBGbG9hdCwKCWNvbG9yOiBDb2xvciwKCXNwZWM6IFN0cm9rZSwKCWFscGhhOiBGbG9hdCwKKSB7CglpZiAocCA8PTBmKSB7CgkJcmV0dXJuCgl9Cgl2YWwgcGF0aCA9IFBhdGgoKQoJcGF0aC5tb3ZlVG8oZnJvbS54LCBmcm9tLnkpCglwYXRoLmxpbmVUbyh0by54LCB0by55KQoJdmFsIG91dCA9IFBhdGgoKQoJaWYgKHAgPj0xZikgewoJCW91dC5hZGRQYXRoKHBhdGgpCgl9IGVsc2UgewoJCXZhbCBwbSA9IFBhdGhNZWFzdXJlKCkKCQlwbS5zZXRQYXRoKHBhdGgsIGZhbHNlKQoJCXBtLmdldFNlZ21lbnQoMGYsIHBtLmxlbmd0aCAqIHAsIG91dCwgdHJ1ZSkKCX0KCWRyYXdQYXRoKHBhdGggPSBvdXQsIGNvbG9yID0gY29sb3IsIGFscGhhID0gYWxwaGEsIHN0eWxlID0gc3BlYykKfQo=
+package san.ci.ui.splash
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.PathMeasure
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import top.yukonga.miuix.kmp.theme.MiuixTheme
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
+
+/**
+ *首次进入的绘制动画。
+ *
+ * ##为什么不用图
+ *
+ *整屏没有一个 bitmap：环、字母 N的三笔、八颗粒子、收尾那圈光，
+ *全是 `Canvas`的绘制调用现画出来的。好处是**任何分辨率都锐**，
+ *颜色跟着主题走（`MiuixTheme`的 primary），换主题不用重出一套图。
+ *
+ * ##怎么做到「流畅」
+ *
+ *逐帧驱动只有**一个** `Float`：`t`（秒）。
+ *
+ *关键在**谁读 t**：
+ * - `Canvas`的绘制 lambda里读 →只让**绘制阶段**失效，不重组；
+ * -文字用 `Modifier.graphicsLayer {}`，它的 block跑在**布局阶段**，也只失效那一层。
+ *
+ *也就是说动画全程**一次重组都没有** ——每秒60帧全是重绘。
+ *这是它能跟系统那个开屏动画掰手腕的原因：没有一帧花在重组整棵树上。
+ *
+ * ##时间轴
+ *
+ * ```
+ *0.00 →0.75环从 -90°顺时针画出来（dec缓出），带一圈柔光
+ *0.45 →1.15字母 N的三笔依次落笔，每笔晚0.17s
+ *0.30 →1.55八颗粒子从外圈收进来，同时缓慢公转
+ *1.00 →1.60字标 Nakour淡入 +上移
+ *1.95 →2.50中心一圈主色光晕铺开，收尾
+ * ```
+ *
+ *缓动用的是 Material的「强调减速」近似（起步快、尾巴长），
+ *不是线性的 ——线性看着就"廉航"，这是跟 Google那种质感的差距所在。
+ */
+@Composable
+fun IntroScreen(onDone: () -> Unit) {
+	var t by remember { mutableFloatStateOf(0f) }
+
+	val primary = MiuixTheme.colorScheme.primary
+	val track = MiuixTheme.colorScheme.onSurfaceVariantSummary
+	val surface = MiuixTheme.colorScheme.surface
+
+	//逐帧：while(true)里读下一帧的时间戳，算出已过去的秒数
+	LaunchedEffect(Unit) {
+		val t0 = withFrameNanos { it }
+		while (true) {
+			val now = withFrameNanos { it }
+			val sec = (now - t0) /1000000000f
+			t = sec
+			if (sec >= TOTAL) {
+				break
+			}
+		}
+		onDone()
+	}
+
+	Box(
+		Modifier
+			.fillMaxSize()
+			.background(surface),
+	) {
+		Column(
+			Modifier.fillMaxSize(),
+			verticalArrangement = Arrangement.Center,
+			horizontalAlignment = Alignment.CenterHorizontally,
+		) {
+			Canvas(Modifier.size(200.dp)) {
+				drawMark(t, primary, track)
+			}
+			Spacer(Modifier.height(20.dp))
+			BasicText(
+				"Nakour",
+				modifier = Modifier.graphicsLayer {
+					val p = decel(seg(1.0f,1.6f, t))
+					alpha = p *0.9f
+					translationY = (1f - p) *30f
+				},
+				style = TextStyle(
+					color = track,
+					fontSize =12.5.sp,
+					letterSpacing =4.sp,
+				),
+			)
+		}
+
+		//收尾那圈光：单独一层全屏，不然会被上面那个200dp的框裁掉
+		Canvas(Modifier.fillMaxSize()) {
+			drawBloom(t, primary)
+		}
+	}
+}
+
+// ─────────────────────────时间轴 ─────────────────────────
+
+private const val TOTAL =2.5f
+private const val ZERO =0f
+private const val ONE =1f
+
+private val TAU = (PI *2.0).toFloat()
+
+/**把 `t`在 `[from, to]`这一段里映射成0~1，两头都夹住 */
+private fun seg(from: Float, to: Float, t: Float): Float {
+	val span = to - from
+	if (span <=0f) {
+		return ONE
+	}
+	val p = (t - from) / span
+	if (p <=0f) {
+		return ZERO
+	}
+	if (p >=1f) {
+		return ONE
+	}
+	return p
+}
+
+/** Material的「强调减速」近似：起步快、尾巴长 */
+private fun decel(p: Float): Float {
+	val x = p.coerceIn(0f,1f)
+	val inv =1f - x
+	return	1f - inv * inv * inv
+}
+
+/** smoothstep：两头都软，用来收尾 */
+private fun smooth(p: Float): Float {
+	val x = p.coerceIn(0f,1f)
+	return x * x * (3f -2f * x)
+}
+
+// ─────────────────────────绘制 ─────────────────────────
+
+/**主体：环 + N +粒子。画在一个正方形里，中心即圆心 */
+private fun DrawScope.drawMark(t: Float, primary: Color, track: Color) {
+	val cx = size.width /2f
+	val cy = size.height /2f
+	val r = size.minDimension *0.44f
+	val sw = size.minDimension *0.022f
+	val mid = Offset(cx, cy)
+
+	//收尾时整体让一让，别跟那圈光打架
+	val fade =1f - smooth(seg(1.9f,2.5f, t)) *0.75f
+
+	//①底环：一直在，很淡
+	drawCircle(
+		color = track.copy(alpha =0.10f),
+		radius = r,
+		center = mid,
+		style = Stroke(width = sw),
+	)
+
+	//②环上那一段"进度"，从正上方顺时针画出来
+	val ring = decel(seg(0f,0.75f, t))
+	if (ring >0f) {
+		drawArc(
+			color = primary,
+			startAngle = -90f,
+			sweepAngle =360f * ring,
+			useCenter = false,
+			topLeft = Offset(cx - r, cy - r),
+			size = Size(r *2f, r *2f),
+			style = Stroke(width = sw, cap = StrokeCap.Round),
+			alpha = fade,
+		)
+	}
+
+	//③柔光：环后面垫一层，让主色"发光"
+	val glow = seg(0.25f,1.1f, t)
+	if (glow >0f) {
+		val gr = r *1.9f
+		drawCircle(
+			brush = Brush.radialGradient(
+				colors = listOf(primary.copy(alpha =0.20f * glow * fade), Color.Transparent),
+				center = mid,
+				radius = gr,
+			),
+			radius = gr,
+			center = mid,
+		)
+	}
+
+	//④字母 N：三笔，一笔比一笔晚
+	val s = r *0.52f
+	val spec = Stroke(width = sw *1.15f, cap = StrokeCap.Round)
+	val n1 = decel(seg(0.45f,0.80f, t))
+	val n2 = decel(seg(0.62f,1.00f, t))
+	val n3 = decel(seg(0.78f,1.15f, t))
+	trimLine(Offset(cx - s, cy - s), Offset(cx - s, cy + s), n1, primary, spec, fade)
+	trimLine(Offset(cx - s, cy - s), Offset(cx + s, cy + s), n2, primary, spec, fade)
+	trimLine(Offset(cx + s, cy - s), Offset(cx + s, cy + s), n3, primary, spec, fade)
+
+	//⑤八颗粒子：从外圈收进来，边收边转
+	val dots = seg(0.30f,1.55f, t)
+	if (dots >0f) {
+		repeat(8) { i ->
+			val base = (i.toFloat() /8f) * TAU
+			val dt = decel(seg(0.30f + i *0.055f,0.95f + i *0.055f, t))
+			val ang = base + t *0.6f
+			val dist = r * (1.55f - dt *0.55f)
+			val x = cx + cos(ang) * dist
+			val y = cy + sin(ang) * dist
+			drawCircle(
+				color = primary.copy(alpha = dt *0.85f * fade),
+				radius = sw *0.55f,
+				center = Offset(x, y),
+			)
+		}
+	}
+}
+
+/**收尾：中心一圈主色光晕铺满整屏，然后交棒给下一页 */
+private fun DrawScope.drawBloom(t: Float, primary: Color) {
+	val rev = smooth(seg(1.95f,2.5f, t))
+	if (rev <=0f) {
+		return
+	}
+	val big = size.maxDimension *0.95f
+	val mid = Offset(size.width /2f, size.height /2f)
+	drawCircle(
+		brush = Brush.radialGradient(
+			colors = listOf(primary.copy(alpha =0.32f * rev), Color.Transparent),
+			center = mid,
+			radius = big,
+		),
+		radius = big,
+		center = mid,
+	)
+}
+
+/**
+ *沿一条线段画到 `p`那么多（0 =没画，1 =整条）。
+ *
+ *用 `PathMeasure`量出路长再取一段 ——这就是各家动画库里 `trimPath`的底子，
+ *比"画两条短线"精确，也不会在圆头笔帽那儿的长度算错。
+ */
+private fun DrawScope.trimLine(
+	from: Offset,
+	to: Offset,
+	p: Float,
+	color: Color,
+	spec: Stroke,
+	alpha: Float,
+) {
+	if (p <=0f) {
+		return
+	}
+	val path = Path()
+	path.moveTo(from.x, from.y)
+	path.lineTo(to.x, to.y)
+	val out = Path()
+	if (p >=1f) {
+		out.addPath(path)
+	} else {
+		val pm = PathMeasure()
+		pm.setPath(path, false)
+		pm.getSegment(0f, pm.length * p, out, true)
+	}
+	drawPath(path = out, color = color, alpha = alpha, style = spec)
+}

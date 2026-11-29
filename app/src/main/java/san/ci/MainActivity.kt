@@ -1,1 +1,82 @@
-cGFja2FnZSBzYW4uY2kKCmltcG9ydCBhbmRyb2lkLm1lZGlhLkF1ZGlvTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5LZXlFdmVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuQ29tcG9uZW50QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2Uuc2V0Q29udGVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuZW5hYmxlRWRnZVRvRWRnZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgc2FuLmNpLnN5cy5TaG9ydGN1dHMKaW1wb3J0IHNhbi5jaS5zeXMuVm9sdW1lQ2hvcmRCdXMKaW1wb3J0IHNhbi5jaS51aS5zaGVsbC5BcHBTaGVsbAppbXBvcnQgc2FuLmNpLnVpLnRoZW1lLk5ha291clRoZW1lCmltcG9ydCBzYW4uY2kudWkudGhlbWUuUHJlZnMKaW1wb3J0IHNhbi5jaS51aS50aGVtZS5UaGVtZVByZWZzCgpjbGFzcyBNYWluQWN0aXZpdHkgOiBDb21wb25lbnRBY3Rpdml0eSgpIHsKCiAgICAvKioKICAgICAqIOmfs+mHj+S4iiArIOmfs+mHj+S4iyDlkIzml7bmjIkgPSDkvqfmoI/lv6vmjbfmlrnlvI/jgIIKICAgICAqCiAgICAgKiDmi6bmiKrnmoTlj6rmnInjgIznrKzkuozkuKrplK7jgI3pgqPkuIDkuIvvvJrljZXni6zmjInpn7Pph4/plK7nhafluLjosIPpn7Pph4/vvIjov5Tlm54gZmFsc2Ug5pS+6L+H5Y6777yJ77yMCiAgICAgKiDkuKTkuKrplK7lh5HpvZDml7bmiorov5nkuIDkuIvlkIPmjonlubblub/mkq3vvIzlkIzml7bmiornrKzkuIDkuKrplK7lt7Lnu4/osIPmjonnmoTpgqPkuIDmoLzooaXlm57mnaXjgIIKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIG9uS2V5RG93bihrZXlDb2RlOiBJbnQsIGV2ZW50OiBLZXlFdmVudD8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoIVZvbHVtZUNob3JkQnVzLmlzVm9sdW1lS2V5KGtleUNvZGUpKSByZXR1cm4gc3VwZXIub25LZXlEb3duKGtleUNvZGUsIGV2ZW50KQogICAgICAgIHZhbCBmaXJzdEtleSA9IFZvbHVtZUNob3JkQnVzLmZpcnN0S2V5SGVsZCgpCiAgICAgICAgdmFsIGNvbnN1bWVkID0gVm9sdW1lQ2hvcmRCdXMub25LZXlEb3duKGtleUNvZGUpCiAgICAgICAgaWYgKGNvbnN1bWVkKSB7CiAgICAgICAgICAgIHVuZG9Wb2x1bWUoZmlyc3RLZXkpCiAgICAgICAgfQogICAgICAgIHJldHVybiBjb25zdW1lZAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbktleVVwKGtleUNvZGU6IEludCwgZXZlbnQ6IEtleUV2ZW50Pyk6IEJvb2xlYW4gewogICAgICAgIGlmICghVm9sdW1lQ2hvcmRCdXMuaXNWb2x1bWVLZXkoa2V5Q29kZSkpIHJldHVybiBzdXBlci5vbktleVVwKGtleUNvZGUsIGV2ZW50KQogICAgICAgIFZvbHVtZUNob3JkQnVzLm9uS2V5VXAoa2V5Q29kZSkKICAgICAgICByZXR1cm4gc3VwZXIub25LZXlVcChrZXlDb2RlLCBldmVudCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1bmRvVm9sdW1lKGZpcnN0S2V5OiBJbnQpIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBhbSA9IGdldFN5c3RlbVNlcnZpY2UoQVVESU9fU0VSVklDRSkgYXM/IEF1ZGlvTWFuYWdlciA/OiByZXR1cm4KICAgICAgICAgICAgdmFsIHN0ZXAgPSB3aGVuIChmaXJzdEtleSkgewogICAgICAgICAgICAgICAgS2V5RXZlbnQuS0VZQ09ERV9WT0xVTUVfVVAgLT4gQXVkaW9NYW5hZ2VyLkFESlVTVF9MT1dFUgogICAgICAgICAgICAgICAgS2V5RXZlbnQuS0VZQ09ERV9WT0xVTUVfRE9XTiAtPiBBdWRpb01hbmFnZXIuQURKVVNUX1JBSVNFCiAgICAgICAgICAgICAgICBlbHNlIC0+IHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGFtLmFkanVzdFN0cmVhbVZvbHVtZShBdWRpb01hbmFnZXIuU1RSRUFNX01VU0lDLCBzdGVwLCAwKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIGVuYWJsZUVkZ2VUb0VkZ2UoKQoKICAgICAgICB2YWwgcHJlZnMgPSBUaGVtZVByZWZzKHRoaXMpCiAgICAgICAgUHJlZnMuY3VycmVudCA9IHByZWZzCiAgICAgICAgU2hvcnRjdXRzLmluaXQodGhpcykKCiAgICAgICAgc2V0Q29udGVudCB7CiAgICAgICAgICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgICAgICAgICAgdmFsIHAgPSByZW1lbWJlciB7CiAgICAgICAgICAgICAgICBUaGVtZVByZWZzKGNvbnRleHQpLmFsc28geyBQcmVmcy5jdXJyZW50ID0gaXQgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNob3J0Y3V0cy5pbml0KGNvbnRleHQpCiAgICAgICAgICAgIE5ha291clRoZW1lKHApIHsKICAgICAgICAgICAgICAgIC8vIOS4jeimgeW8gOWxj+S6hu+8jOebtOaOpei/m+S4u+eVjOmdogogICAgICAgICAgICAgICAgLy8gYmFja2Ryb3Ag5o+Q5Yiw6L+Z5LiA5bGC77yaR2xhc3NDYXJkIOmAmui/hyBDb21wb3NpdGlvbkxvY2FsIOiHquW3seWPlu+8jAogICAgICAgICAgICAgICAgLy8g6L+Z5qC36K6+572u6aG1IC8gQWdlbnQg6aG16L+Z5Lqb5LiN55So5LiA6aG16aG15b6A5LiL5Lyg77yM5Lmf5LiN5Lya5ryPCiAgICAgICAgICAgICAgICB2YWwgYmFja2Ryb3AgPSBjb20ua3lhbnQuYmFja2Ryb3AuYmFja2Ryb3BzLnJlbWVtYmVyTGF5ZXJCYWNrZHJvcCgpCgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoCiAgICAgICAgICAgICAgICAgICAgICAgIHNhbi5jaS51aS5jb21wb25lbnQuTG9jYWxHbGFzc0JhY2tkcm9wIHByb3ZpZGVzIGJhY2tkcm9wCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEFwcFNoZWxsKHAsIGJhY2tkcm9wKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package san.ci
+
+import android.media.AudioManager
+import android.os.Bundle
+import android.view.KeyEvent
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import san.ci.sys.Shortcuts
+import san.ci.sys.VolumeChordBus
+import san.ci.ui.shell.AppShell
+import san.ci.ui.theme.NakourTheme
+import san.ci.ui.theme.Prefs
+import san.ci.ui.theme.ThemePrefs
+
+class MainActivity : ComponentActivity() {
+
+    /**
+     * 音量上 + 音量下 同时按 = 侧栏快捷方式。
+     *
+     * 拦截的只有「第二个键」那一下：单独按音量键照常调音量（返回 false 放过去），
+     * 两个键凑齐时把这一下吃掉并广播，同时把第一个键已经调掉的那一格补回来。
+     */
+    override fun onKeyDown(keyCode: Int, event: KeyEvent?): Boolean {
+        if (!VolumeChordBus.isVolumeKey(keyCode)) return super.onKeyDown(keyCode, event)
+        val firstKey = VolumeChordBus.firstKeyHeld()
+        val consumed = VolumeChordBus.onKeyDown(keyCode)
+        if (consumed) {
+            undoVolume(firstKey)
+        }
+        return consumed
+    }
+
+    override fun onKeyUp(keyCode: Int, event: KeyEvent?): Boolean {
+        if (!VolumeChordBus.isVolumeKey(keyCode)) return super.onKeyUp(keyCode, event)
+        VolumeChordBus.onKeyUp(keyCode)
+        return super.onKeyUp(keyCode, event)
+    }
+
+    private fun undoVolume(firstKey: Int) {
+        runCatching {
+            val am = getSystemService(AUDIO_SERVICE) as? AudioManager ?: return
+            val step = when (firstKey) {
+                KeyEvent.KEYCODE_VOLUME_UP -> AudioManager.ADJUST_LOWER
+                KeyEvent.KEYCODE_VOLUME_DOWN -> AudioManager.ADJUST_RAISE
+                else -> return
+            }
+            am.adjustStreamVolume(AudioManager.STREAM_MUSIC, step, 0)
+        }
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+
+        val prefs = ThemePrefs(this)
+        Prefs.current = prefs
+        Shortcuts.init(this)
+
+        setContent {
+            val context = LocalContext.current
+            val p = remember {
+                ThemePrefs(context).also { Prefs.current = it }
+            }
+            Shortcuts.init(context)
+            NakourTheme(p) {
+                // 不要开屏了，直接进主界面
+                // backdrop 提到这一层：GlassCard 通过 CompositionLocal 自己取，
+                // 这样设置页 / Agent 页这些不用一页页往下传，也不会漏
+                val backdrop = com.kyant.backdrop.backdrops.rememberLayerBackdrop()
+
+                    androidx.compose.runtime.CompositionLocalProvider(
+                        san.ci.ui.component.LocalGlassBackdrop provides backdrop
+                    ) {
+                        AppShell(p, backdrop)
+                    }
+            }
+        }
+    }
+}
