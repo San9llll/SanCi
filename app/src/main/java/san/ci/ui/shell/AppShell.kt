@@ -23,6 +23,7 @@ import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -521,7 +522,7 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
                             // 平时不装这个手势，免得和文件列表的横滑打架。
                             .pointerInput(showSceneRail, prefs.railAutoHide, railVisible) {
                                 if (!showSceneRail || !prefs.railAutoHide || railVisible) return@pointerInput
-                                androidx.compose.foundation.gestures.detectHorizontalDragGestures { _, amount ->
+                                detectHorizontalDragGestures { _, amount ->
                                     if (amount > 0f) railVisible = true
                                 }
                             },
