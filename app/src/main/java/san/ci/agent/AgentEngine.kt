@@ -256,22 +256,24 @@ object AgentEngine {
 
                 status = "执行 " + c.name + "…"
 
-                // 生图要几十秒：先占一个「生成中」气泡，回来再原地替换 ——
-                // 这样用户看到的是"正在画"然后"画好了"，而不是干等。
-                val placeholder = if (c.name == "image_gen") {
-                    messages.add(
-                        Message(++seq, "tool", "正在生成图片…", toolName = c.name, toolArgs = c.args, streaming = true),
-                    )
-                    messages.lastIndex
-                } else {
-                    -1
-                }
+                // 每个工具都先占一个气泡再原地替换：
+                // 用户要能看到"它现在在干什么"，而不是界面卡住几十秒然后突然出结果。
+                val holder = messages.size
+                messages.add(
+                    Message(
+                        ++seq, "tool",
+                        if (c.name == "image_gen") "正在生成图片…" else "正在执行…",
+                        toolName = c.name,
+                        toolArgs = c.args,
+                        streaming = true,
+                    ),
+                )
 
                 val r = AgentTools.run(ctx, prefs, c.name, c.args)
 
-                if (placeholder >= 0 && placeholder < messages.size) {
-                    val id = messages[placeholder].id
-                    messages[placeholder] = Message(
+                if (holder < messages.size) {
+                    val id = messages[holder].id
+                    messages[holder] = Message(
                         id = id,
                         role = "tool",
                         text = r.output,
@@ -279,13 +281,6 @@ object AgentEngine {
                         toolArgs = c.args,
                         toolOk = r.ok,
                         imagePath = r.imagePath,
-                    )
-                } else {
-                    messages.add(
-                        Message(
-                            ++seq, "tool", r.output,
-                            toolName = c.name, toolArgs = c.args, toolOk = r.ok, imagePath = r.imagePath,
-                        ),
                     )
                 }
                 history.add(
