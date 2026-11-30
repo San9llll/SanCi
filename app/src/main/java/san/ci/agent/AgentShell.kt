@@ -111,7 +111,7 @@ object AgentShell {
                 appendLine("export PATH=\"$prefix/bin:/system/bin:/system/xbin\"")
                 appendLine("export LD_LIBRARY_PATH=\"$prefix/lib\"")
                 appendLine("export LANG=C.UTF-8")
-                appendLine("cd \"$HOME\" 2>/dev/null || cd /")
+                appendLine("cd \"\$HOME\" 2>/dev/null || cd /")
             } else {
                 appendLine("export PATH=\"/system/bin:/system/xbin\"")
             }
