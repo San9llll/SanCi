@@ -36,6 +36,19 @@ CI：`.github/workflows/build-apk.yml` → 产物 `app/build/outputs/apk/release
 - `ui/terminal/`：终端页（依赖 `jniLibs/arm64-v8a/libnakourterm.so`）
 - `ui/splash/`：启动 / 引导页
 
+## Agent（1.12.0 重建）
+
+入口：主页「快捷入口 → Agent」、设置页「Agent」。
+
+- **配置即文件**：`filesDir/agent/` 下的 `main.txt`（底座提示词）、`A.txt`（环境）、
+  `User.txt`（授权项）、`ag.txt`（人格）。改完存盘，下一句话就生效。
+- **提示词装配**：底座 → 运行环境 → 用户授权 → 人格 → 工具纪律（写死）→ 当前时间，见 [docs/AGENT.md](docs/AGENT.md)。
+- **模型**：OpenAI 兼容 `/chat/completions`，SSE 流式，`tool_calls` 增量累积；
+  默认 DeepSeek，可在设置里换任意兼容端点（密钥只存本机）。
+- **工具**：`shell`（root / Shizuku / 普通三层）、`list_dir`、`read_file`、`write_file`；
+  默认逐条确认，可在设置里开「免确认执行」。
+- **会话**：`filesDir/agent/session.json`，切页不丢；最多 8 轮工具循环。
+
 ## 说明
 
 - `sys.FloatingBallService` 在清单里声明但原仓库就没有对应实现，属于历史遗留，不影响编译。
