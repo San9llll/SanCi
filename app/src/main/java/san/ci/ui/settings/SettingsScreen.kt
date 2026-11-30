@@ -52,6 +52,7 @@ fun SettingsScreen(
     prefs: ThemePrefs,
     onOpenTheme: () -> Unit,
     onOpenAbout: () -> Unit,
+    onOpenAgent: () -> Unit = {},
 ) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
 
@@ -102,9 +103,22 @@ fun SettingsScreen(
                 }
             }
 
+            item(key = "agent") {
+                // Agent 回来了。设置只放一个入口，真正的配置在它自己的页面里
+                // （模型 / 人格 / 四个配置文件都归它管，摊在这里会把设置页撑爆）。
+                SectionTitle("Agent")
+                SettingsCard(index = 2) {
+                    ArrowPreference(
+                        title = "Agent",
+                        summary = "接模型、改人格、看它能替你干什么",
+                        onClick = onOpenAgent,
+                    )
+                }
+            }
+
             item(key = "about") {
                 SectionTitle("关于")
-                SettingsCard(index = 2) {
+                SettingsCard(index = 3) {
                     ArrowPreference(
                         title = "关于 Nakour",
                         summary = "版本 v" + san.ci.BuildConfig.VERSION_NAME,

@@ -21,8 +21,10 @@ android {
         //   1.00.0 → 100    1.01.0 → 101    1.02.0 → 102 ……
         // tag 打成 v1.XX（UpdateChecker.isNewer 按 "." 逐段比数字，
         // "1.01" 和 "1.01.0" 比出来是相等，不会误报有新版）。
-        versionCode =111
-        versionName = "1.11.0"
+        //
+        // 1.12.0 = 重建 Agent 的那一版。
+        versionCode =112
+        versionName = "1.12.0"
 
         // 只打 arm64-v8a。
         // 一来机器就是 arm64，多带别的 ABI 纯属白占体积；
@@ -86,6 +88,8 @@ dependencies {
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
+    // BasicTextField / LazyColumn 这些都来自 foundation；Agent 页和文档编辑器要用
+    implementation("androidx.compose.foundation:foundation")
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     implementation(libs.androidx.lifecycle.runtime.ktx)

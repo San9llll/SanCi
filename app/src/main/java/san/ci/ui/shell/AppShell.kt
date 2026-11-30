@@ -95,7 +95,7 @@ private const val COMPACT_WIDTH_DP = 600f
 private val NAV_DESTS = listOf(Dest.Home, Dest.Progress, Dest.Ci, Dest.Settings)
 
 private enum class Sub {
-        None, Theme, About, Files, Terminal,
+        None, Theme, About, Files, Terminal, Agent,
     }
 
 /**
@@ -147,6 +147,9 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
     // 图是**本地**的（在主题页里自选），不从服务器拉。
     // 内置背景要从 assets 读，得有个 context
     val ctx = androidx.compose.ui.platform.LocalContext.current
+
+    // Agent 的设置全应用一份：聊天页和设置页读的是同一个实例，改完立刻互通
+    val agentPrefs = remember { san.ci.agent.AgentPrefs(ctx) }
     var wallpaper by remember { mutableStateOf<ImageBitmap?>(null) }
     // 内容页背景图（模块 / 概览 / 设置铺的那张）—— 从主题页选的本地图读
     var pageBitmap by remember { mutableStateOf<ImageBitmap?>(null) }
@@ -339,6 +342,7 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
                 Dest.Home -> san.ci.ui.sanci.SanCiHomeScreen(
                     railWidth = if (showSceneRail) sceneRailWidth else 0.dp,
                     onOpenProgress = { current = Dest.Progress },
+                    onOpenAgent = { sub = Sub.Agent },
                 )
                 Dest.Progress -> san.ci.ui.sanci.SanCiProgressScreen(
                     railWidth = if (showSceneRail) sceneRailWidth else 0.dp,
@@ -350,12 +354,17 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
                     prefs = prefs,
                     onOpenTheme = { sub = Sub.Theme },
                     onOpenAbout = { sub = Sub.About },
+                    onOpenAgent = { sub = Sub.Agent },
                 )
             }
             Sub.Theme -> ThemeScreen(prefs, onBack = { sub = Sub.None })
             Sub.About -> AboutScreen(onBack = { sub = Sub.None })
             Sub.Files -> FileManagerScreen(onBack = { sub = Sub.None }, backdrop = backdrop)
             Sub.Terminal -> san.ci.ui.terminal.TerminalScreen(onBack = { sub = Sub.None })
+            Sub.Agent -> san.ci.ui.agent.AgentScreen(
+                agent = agentPrefs,
+                onBack = { sub = Sub.None },
+            )
         }
     }
 
