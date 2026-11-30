@@ -510,6 +510,25 @@ class ThemePrefs(context: Context) {
         sp.edit().putBoolean("rail_overview", v).apply()
     }
 
+    /**
+     * 导轨常驻还是 3 秒自动隐藏。
+     *
+     * 关（默认）= 常驻，跟以前一样；
+     * 开 = 停手 3 秒后滑走，从屏幕左缘往右滑再唤出来。
+     *
+     * 注意只作用于场景导轨（全景首页那条）；标准布局下的 NavigationRail
+     * 是真正的导航组件，隐藏了就没法切页，所以不参与这个开关。
+     */
+    var railAutoHide by mutableStateOf(sp.getBoolean("rail_auto_hide", false))
+
+    fun updateRailAutoHide(v: Boolean) {
+        railAutoHide = v
+        sp.edit().putBoolean("rail_auto_hide", v).apply()
+    }
+
+    /** 自动隐藏后多久滑走（毫秒） */
+    val railAutoHideMs: Long get() = 3_000L
+
     /** 切页动效 */
     var transitionStyle by mutableStateOf(TransitionStyle.of(sp.getString("transition", null)))
 
