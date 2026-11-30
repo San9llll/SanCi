@@ -1214,6 +1214,40 @@ private fun BackupSection() {
             Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
             horizontalArrangement = Arrangement.spacedBy(6.dp),
         ) {
+            // 「自动」放第一个：现场探测，海外/国内都挑能通的那家
+            val autoOn = Bootstrap.mirrorChoice(ctx) == Bootstrap.MIRROR_AUTO
+            Box(
+                Modifier
+                    .clip(RoundedCornerShape(8.dp))
+                    .background(
+                        if (autoOn) MiuixTheme.colorScheme.primary
+                        else MiuixTheme.colorScheme.surfaceContainerHigh
+                    )
+                    .clickable(enabled = !busy) {
+                        scope.launch {
+                            busy = true
+                            msg = "正在探测最快的源…"
+                            Bootstrap.setMirrorChoice(ctx, Bootstrap.MIRROR_AUTO)
+                            val m = Bootstrap.resolveMirror(ctx)
+                            Bootstrap.setMirror(ctx, m)
+                                .onFailure { msg = "换源失败：" + it.message }
+                                .onSuccess {
+                                    val out = Bootstrap.aptUpdate(ctx)
+                                    msg = "自动选了 " + m.label + "：\n" + out
+                                }
+                            busy = false
+                        }
+                    }
+                    .padding(horizontal = 10.dp, vertical = 6.dp),
+            ) {
+                Text(
+                    "自动",
+                    fontSize = 11.5.sp,
+                    color = if (autoOn) MiuixTheme.colorScheme.onPrimary
+                    else MiuixTheme.colorScheme.onSurface,
+                )
+            }
+
             Bootstrap.MIRRORS.forEach { m ->
                 val on = Bootstrap.currentMirror(ctx)?.id == m.id
                 Box(
@@ -1227,6 +1261,7 @@ private fun BackupSection() {
                             scope.launch {
                                 busy = true
                                 msg = "正在换成 " + m.label + " 并 apt update…"
+                                Bootstrap.setMirrorChoice(ctx, m.id)
                                 Bootstrap.setMirror(ctx, m)
                                     .onFailure { msg = "换源失败：" + it.message }
                                     .onSuccess {
@@ -1273,7 +1308,11 @@ private fun MirrorBar(onDone: () -> Unit) {
     var msg by remember { mutableStateOf<String?>(null) }
 
     val current = Bootstrap.currentMirror(ctx)
-    val needSwap = current?.id !in CN_MIRROR_IDS
+    val china = Bootstrap.isChinaRegion()
+    // 只在「源和所在地对不上」时提示：国内用着海外源、海外用着国内源、或者根本没配。
+    // 以前写死「不是国内源就提示」，海外用户会被反复劝着换回连不上的国内源。
+    val mismatch = current != null && (current.id in CN_MIRROR_IDS) != china
+    val needSwap = current == null || mismatch
 
     if (!needSwap && msg == null) return
 
@@ -1281,9 +1320,17 @@ private fun MirrorBar(onDone: () -> Unit) {
         if (needSwap) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text("apt 源还是国外的", fontSize = 12.5.sp, fontWeight = FontWeight.Medium)
                     Text(
-                        "termux 默认那批镜像国内连不上，pkg 会报 none of the mirrors are accessible",
+                        if (china) "apt 源还是国外的" else "apt 源还是国内的",
+                        fontSize = 12.5.sp,
+                        fontWeight = FontWeight.Medium,
+                    )
+                    Text(
+                        if (china) {
+                            "termux 默认那批镜像国内连不上，pkg 会报 none of the mirrors are accessible"
+                        } else {
+                            "国内镜像在海外通常很慢，换成本地源会快很多"
+                        },
                         fontSize = 10.5.sp,
                         color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
                         maxLines = 2,
@@ -1298,13 +1345,13 @@ private fun MirrorBar(onDone: () -> Unit) {
                         )
                         .clickable(enabled = !busy) {
                             busy = true
-                            msg = "正在换成清华源…"
+                            msg = "正在探测最快的源…"
                             scope.launch {
-                                Bootstrap.setMirror(ctx, Bootstrap.DEFAULT_MIRROR)
+                                val m = Bootstrap.resolveMirror(ctx)
+                                Bootstrap.setMirror(ctx, m)
                                     .onFailure { msg = "换源失败：" + it.message }
                                     .onSuccess {
-                                        msg = "换好了，正在 apt update…"
-                                        msg = "清华源 apt update：\n" + Bootstrap.aptUpdate(ctx)
+                                        msg = m.label + " 源 apt update：\n" + Bootstrap.aptUpdate(ctx)
                                         onDone()
                                     }
                                 busy = false

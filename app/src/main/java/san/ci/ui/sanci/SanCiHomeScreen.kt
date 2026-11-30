@@ -4,6 +4,7 @@ import top.yukonga.miuix.kmp.basic.TextButton
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -62,6 +63,7 @@ import java.util.zip.ZipFile
 fun SanCiHomeScreen(
     railWidth: Dp = 0.dp,
     onOpenProgress: () -> Unit = {},
+    onOpenAgent: () -> Unit = {},
 ) {
     val ctx = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -192,6 +194,8 @@ fun SanCiHomeScreen(
                 Spacer(Modifier.height(10.dp))
                 HomeEntry("编译进度", "看正在跑的输出") { onOpenProgress() }
                 Spacer(Modifier.height(8.dp))
+                HomeEntry("Agent", "让它查设备、改文件、跑命令") { onOpenAgent() }
+                Spacer(Modifier.height(8.dp))
                 HomeEntry("装编译依赖", "JDK / aapt2 / apksigner…") {
                     scope.launch {
                         SanCiBuildStore.start("（装依赖）")
@@ -212,8 +216,8 @@ private fun HomeEntry(title: String, summary: String, onClick: () -> Unit) {
         Row(
             Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 14.dp, vertical = 12.dp)
-                .let { it },
+                .clickable { onClick() }
+                .padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Column(Modifier.weight(1f)) {

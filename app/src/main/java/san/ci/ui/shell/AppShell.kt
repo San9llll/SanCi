@@ -7,6 +7,8 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
@@ -21,6 +23,7 @@ import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -32,6 +35,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.width
@@ -47,6 +51,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -56,6 +61,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
@@ -95,7 +101,7 @@ private const val COMPACT_WIDTH_DP = 600f
 private val NAV_DESTS = listOf(Dest.Home, Dest.Progress, Dest.Ci, Dest.Settings)
 
 private enum class Sub {
-        None, Theme, About, Files, Terminal,
+        None, Theme, About, Files, Terminal, Agent,
     }
 
 /**
@@ -140,6 +146,37 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
     val railDests = NAV_DESTS
 
     val showSceneRail = panorama
+
+    /* ---------------- 场景导轨：常驻 / 3 秒自动隐藏 ---------------- */
+
+    // 开关在「主题 → 侧栏设置」里。关 = 常驻（老行为），开 = 停手 3 秒滑走、右滑唤出。
+    var railVisible by remember { mutableStateOf(true) }
+
+    val railOffset by animateDpAsState(
+        targetValue = if (showSceneRail && !railVisible) -sceneRailWidth else 0.dp,
+        animationSpec = tween(260),
+        label = "scene_rail_offset",
+    )
+    val railAlpha by animateFloatAsState(
+        targetValue = if (showSceneRail && !railVisible) 0f else 1f,
+        animationSpec = tween(200),
+        label = "scene_rail_alpha",
+    )
+    // 内容让位也跟着导轨一起动：导轨滑走的同时把左边那块空白收回去，
+    // 不然会先看到一条空缝再补上。
+    val railPad by animateDpAsState(
+        targetValue = if (showSceneRail && railVisible) sceneRailWidth else 0.dp,
+        animationSpec = tween(220),
+        label = "scene_rail_pad",
+    )
+
+    // 停手 3 秒就滑走。切页 / 点开子页也算"动过了"，计时从那一刻重新开始
+    // —— 所以 current/sub 也在 key 里。
+    LaunchedEffect(railVisible, showSceneRail, prefs.railAutoHide, current, sub) {
+        if (!showSceneRail || !prefs.railAutoHide || !railVisible) return@LaunchedEffect
+        kotlinx.coroutines.delay(prefs.railAutoHideMs)
+        railVisible = false
+    }
     val standardBottomBar = !panorama && useBottomNav
     val standardRail = !panorama && !useBottomNav
 
@@ -147,6 +184,9 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
     // 图是**本地**的（在主题页里自选），不从服务器拉。
     // 内置背景要从 assets 读，得有个 context
     val ctx = androidx.compose.ui.platform.LocalContext.current
+
+    // Agent 的设置全应用一份：聊天页和设置页读的是同一个实例，改完立刻互通
+    val agentPrefs = remember { san.ci.agent.AgentPrefs(ctx) }
     var wallpaper by remember { mutableStateOf<ImageBitmap?>(null) }
     // 内容页背景图（模块 / 概览 / 设置铺的那张）—— 从主题页选的本地图读
     var pageBitmap by remember { mutableStateOf<ImageBitmap?>(null) }
@@ -336,9 +376,10 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
     val pageFor: @Composable (Dest, Sub) -> Unit = { dest, subState ->
         when (subState) {
             Sub.None -> when (dest) {
-                Dest.Home -> san.ci.ui.sanci.SanCiHomeScreen(
+                Dest.Home -> san.ci.ui.home.HomeScreen(
                     railWidth = if (showSceneRail) sceneRailWidth else 0.dp,
-                    onOpenProgress = { current = Dest.Progress },
+                    wallpaper = shownWallpaper,
+                    backdrop = backdrop,
                 )
                 Dest.Progress -> san.ci.ui.sanci.SanCiProgressScreen(
                     railWidth = if (showSceneRail) sceneRailWidth else 0.dp,
@@ -350,12 +391,17 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
                     prefs = prefs,
                     onOpenTheme = { sub = Sub.Theme },
                     onOpenAbout = { sub = Sub.About },
+                    onOpenAgent = { sub = Sub.Agent },
                 )
             }
             Sub.Theme -> ThemeScreen(prefs, onBack = { sub = Sub.None })
             Sub.About -> AboutScreen(onBack = { sub = Sub.None })
             Sub.Files -> FileManagerScreen(onBack = { sub = Sub.None }, backdrop = backdrop)
             Sub.Terminal -> san.ci.ui.terminal.TerminalScreen(onBack = { sub = Sub.None })
+            Sub.Agent -> san.ci.ui.agent.AgentScreen(
+                agent = agentPrefs,
+                onBack = { sub = Sub.None },
+            )
         }
     }
 
@@ -469,8 +515,17 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
                         Modifier
                             .weight(1f)
                             .fillMaxHeight()
-                            // 场景导轨浮在壁纸上，内容要给它让出位置
-                            .padding(start = if (showSceneRail) sceneRailWidth else 0.dp),
+                            // 场景导轨浮在壁纸上，内容要给它让出位置。
+                            // 导轨自动隐藏时这块跟着收回去（railPad 会动画到 0）。
+                            .padding(start = railPad)
+                            // 右滑唤出：只在"已隐藏"时接管横向拖动，
+                            // 平时不装这个手势，免得和文件列表的横滑打架。
+                            .pointerInput(showSceneRail, prefs.railAutoHide, railVisible) {
+                                if (!showSceneRail || !prefs.railAutoHide || railVisible) return@pointerInput
+                                detectHorizontalDragGestures { _, amount ->
+                                    if (amount > 0f) railVisible = true
+                                }
+                            },
                     ) {
                         // ---- 方案 B：旧页留底层，新页当一张玻璃卡从点击处长出来 ----
                         // 其余情况（没背景切换 / 子页）照旧走 AnimatedContent
@@ -613,6 +668,8 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
                         .align(Alignment.TopStart)
                         .width(sceneRailWidth)
                         .fillMaxHeight()
+                        .offset(x = railOffset)
+                        .alpha(railAlpha)
                         .zIndex(1f),
                 )
             }

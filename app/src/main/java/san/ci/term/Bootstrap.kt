@@ -8,6 +8,9 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.util.zip.ZipFile
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.withContext
 
 /**
@@ -83,16 +86,37 @@ object Bootstrap {
     /** 一个像样的 bootstrap 至少这么多条目 */
     private const val MIN_ZIP_ENTRIES = 50
 
-    /** 实测过的能用的源，按速度排 */
+    /**
+     * bootstrap 包的下载顺序。
+     *
+     * 以前写死「GitHub 直连 → 4 个国内 gh 代理」。在国内这么排是对的，
+     * 但在海外，直连本来最快，却因为前面几个代理要各试两次而白白多等几分钟，
+     * 严重的还会被代理站点掐断。所以按地区换顺序：
+     *   国内 → 代理优先（直连经常断流）
+     *   海外 → 直连优先，代理只当兜底
+     */
     private fun mirrors(arch: String): List<String> {
         val gh = "https://github.com/termux/termux-packages/releases/latest/download/bootstrap-$arch.zip"
-        return listOf(
-            gh,                                  // 直连
+        val proxies = listOf(
             "https://ghfast.top/$gh",
             "https://ghproxy.net/$gh",
             "https://gh-proxy.com/$gh",
             "https://ghproxy.link/$gh",
         )
+        return if (isChinaRegion()) proxies + gh else listOf(gh) + proxies
+    }
+
+    /**
+     * 是不是中国大陆环境。
+     *
+     * 只看**时区和语言**，不联网、不读 IP、不要定位权限 ——
+     * 用户走到哪儿、系统时区改成什么，判断就跟着变。
+     */
+    fun isChinaRegion(): Boolean {
+        val tz = java.util.TimeZone.getDefault().id
+        val loc = java.util.Locale.getDefault()
+        val cnZones = setOf("Asia/Shanghai", "Asia/Chongqing", "Asia/Harbin", "Asia/Urumqi", "PRC")
+        return tz in cnZones || loc.country.equals("CN", ignoreCase = true)
     }
 
     fun prefix(ctx: Context): File = File(ctx.filesDir, "usr")
@@ -299,12 +323,12 @@ object Bootstrap {
             )
         }
 
-        // 装完就把源换成国内的 —— termux 默认那批欧洲镜像在国内全是 bad，
-        // 不换的话 pkg update 一上来就 "None of the mirrors are accessible"
-        onProgress(0.999f, "换成国内源（" + DEFAULT_MIRROR.label + "）")
-        setMirror(ctx, DEFAULT_MIRROR)
-
-        onProgress(1f, "装好了 · 源已设为" + DEFAULT_MIRROR.label)
+        // 换源：**不再写死国内镜像**。
+        // 默认「自动」—— 现场探测哪家通、哪家快；用户也可以在终端页手动指定。
+        onProgress(0.999f, "探测软件源…")
+        val mirror = resolveMirror(ctx)
+        setMirror(ctx, mirror)
+        onProgress(1f, "装好了 · 源：" + mirror.label)
     }
 
     /* ================= 下载 ================= */
@@ -608,8 +632,70 @@ object Bootstrap {
         Mirror("zju", "浙大", "https://mirrors.zju.edu.cn/termux/apt/termux-main"),
     )
 
-    /** 国内优先，装完默认就用它 */
-    val DEFAULT_MIRROR: Mirror get() = MIRRORS[1]     // 清华
+    /** 「自动」：不指定具体哪家，现场探测 */
+    const val MIRROR_AUTO = "auto"
+
+    /**
+     * 用户的选择，默认**自动**。
+     *
+     * 旧版默认写死清华，海外用户装完第一步 `pkg update` 就连不上 ——
+     * 这不是"限制"，是源选错了。自动探测之后，在哪儿装就选哪儿近的。
+     */
+    fun mirrorChoice(ctx: Context): String =
+        ctx.getSharedPreferences("sanci_env", Context.MODE_PRIVATE)
+            .getString("mirror", MIRROR_AUTO) ?: MIRROR_AUTO
+
+    fun setMirrorChoice(ctx: Context, id: String) {
+        ctx.getSharedPreferences("sanci_env", Context.MODE_PRIVATE)
+            .edit().putString("mirror", id).apply()
+    }
+
+    /**
+     * 探一个源通不通：只拉 `dists/stable/Release` 的头 1 个字节。
+     *
+     * 不下载整份索引（几 MB），也不联网查 IP 定位 ——
+     * 量的是"这台机器现在能不能从这个源拿到包"，别的都不重要。
+     */
+    suspend fun probeMirror(mirror: Mirror): Long? = withContext(Dispatchers.IO) {
+        val started = System.currentTimeMillis()
+        runCatching {
+            val conn = (URL(mirror.url.trimEnd('/') + "/dists/stable/Release").openConnection() as HttpURLConnection).apply {
+                connectTimeout = 2500
+                readTimeout = 3000
+                requestMethod = "GET"
+                setRequestProperty("Range", "bytes=0-0")
+                setRequestProperty("User-Agent", "SanCi")
+            }
+            val code = conn.responseCode
+            conn.inputStream.use { it.read() }
+            conn.disconnect()
+            if (code in 200..399) System.currentTimeMillis() - started else null
+        }.getOrNull()
+    }
+
+    /** 并发探测所有源，取最快的那家；全都不通就退回官方（至少不是国内镜像） */
+    suspend fun detectBestMirror(): Pair<Mirror, Long?> = coroutineScope {
+        val results = MIRRORS.map { m -> async(Dispatchers.IO) { m to probeMirror(m) } }.awaitAll()
+        val reachable = results.filter { it.second != null }.sortedBy { it.second ?: Long.MAX_VALUE }
+        reachable.firstOrNull() ?: (MIRRORS[0] to null)
+    }
+
+    /** 按用户选择给出该用的源；"自动"就现场探测一次 */
+    suspend fun resolveMirror(ctx: Context): Mirror {
+        val choice = mirrorChoice(ctx)
+        if (choice != MIRROR_AUTO) {
+            MIRRORS.firstOrNull { it.id == choice }?.let { return it }
+        }
+        return detectBestMirror().first
+    }
+
+    /**
+     * 兜底的「默认源」。
+     *
+     * 现在指向**官方**：自动探测失败时才用它，海外能用、国内也能用（就是慢点）。
+     * 旧代码把它当"装完强制换的那家"，那套逻辑已经换成 [resolveMirror]。
+     */
+    val DEFAULT_MIRROR: Mirror get() = MIRRORS[0]
 
     /**
      * 写 sources.list。

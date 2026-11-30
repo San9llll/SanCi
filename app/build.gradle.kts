@@ -21,8 +21,11 @@ android {
         //   1.00.0 → 100    1.01.0 → 101    1.02.0 → 102 ……
         // tag 打成 v1.XX（UpdateChecker.isNewer 按 "." 逐段比数字，
         // "1.01" 和 "1.01.0" 比出来是相等，不会误报有新版）。
-        versionCode =111
-        versionName = "1.11.0"
+        //
+        // 1.12 重建 Agent；1.13 侧栏+环境源；1.14 内置终端+安全闸+8 工具；1.15 生图；
+        // 1.16 主页换回 Nakour 场景 + 导轨液态玻璃；1.17 设置只留人格 + 工具执行可见 + Bing RSS。
+        versionCode =117
+        versionName = "1.17.0"
 
         // 只打 arm64-v8a。
         // 一来机器就是 arm64，多带别的 ABI 纯属白占体积；
@@ -86,6 +89,8 @@ dependencies {
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
+    // BasicTextField / LazyColumn 这些都来自 foundation；Agent 页和文档编辑器要用
+    implementation("androidx.compose.foundation:foundation")
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     implementation(libs.androidx.lifecycle.runtime.ktx)

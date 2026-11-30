@@ -46,10 +46,24 @@ fun RailSettingsScreen(prefs: ThemePrefs, onBack: () -> Unit = {}) {
             .verticalScroll(rememberScrollState())
             .padding(bottom = 24.dp),
     ) {
-        PageHeader(title = "侧栏设置", subtitle = "侧栏模块 · 信息内容", onBack = onBack)
+        PageHeader(title = "侧栏设置", subtitle = "显示方式 · 侧栏模块 · 信息内容", onBack = onBack)
+
+        SectionTitle("显示方式")
+        RailCard(index = 0) {
+            IndicatorSwitchPreference(
+                checked = prefs.railAutoHide,
+                onCheckedChange = { prefs.updateRailAutoHide(it) },
+                title = "3 秒后自动隐藏",
+                summary = if (prefs.railAutoHide) {
+                    "停手 3 秒滑走，从屏幕左边往右滑唤出"
+                } else {
+                    "一直常驻（当前）"
+                },
+            )
+        }
 
         SectionTitle("侧栏模块")
-        RailCard(index = 0) {
+        RailCard(index = 1) {
             IndicatorSwitchPreference(
                 checked = prefs.railShowBattery,
                 onCheckedChange = { prefs.updateRailShowBattery(it) },

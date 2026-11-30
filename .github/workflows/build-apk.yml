@@ -1,31 +1,28 @@
 name: Build APK
 
-# 只编 manager 那一支。
+# 只编 APK，不碰内核 / Rust 用户态那套。
 #
-# SanCi 是从 KernelSU 系的工程改的，那套仓库里通常还带着内核 / Rust 用户态的构建
-# （编 .ko、交叉编译 ksud）。那些跟"改个 UI、出个包试试"完全无关，
-# 但它们没有触发条件的话，一推代码就全跑起来，每次白等十几分钟。
-#
-# 这个 workflow 只做一件事：拿现成的 native 产物（jniLibs 里已经有 libksud.so），
-# 直接编 APK。
+# 关键点：出 release 包。
+# debug 包的 applicationId 会带 .debug 后缀（san.ci.debug），跟原版不是同一个包名；
+# release 包才是 san.ci，能直接覆盖安装到旧版 Nakour 上。
+# release 用的是 Android 默认调试签名（app/build.gradle.kts 里 signingConfig = debug），
+# 所以不需要额外配 keystore。
 
 on:
   push:
-    branches: ["main", "master"]
+    branches: ["main", "master", "replica"]
     paths:
       - 'app/**'
       - 'gradle/**'
       - 'build.gradle.kts'
       - 'settings.gradle.kts'
       - '.github/workflows/build-apk.yml'
-    tags: ["v*"]
   workflow_dispatch:
 
 jobs:
   apk:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 40
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -39,33 +36,17 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
 
-      - name: Build debug APK
+      - name: Show toolchain
         run: |
-          # 用系统的 gradle，不用 ./gradlew。
-          #
-          # 这个工程没有 wrapper —— 根目录只有 build.gradle.kts / settings.gradle.kts /
-          # gradle 目录，没有 gradlew 脚本，gradle/wrapper 也是空的。
-          # （原来 Nakour 那边就是这么编的，它靠 GitHub 镜像里预装的 gradle。）
-          gradle clean assembleDebug --no-daemon
+          java -version
+          gradle --version || true
+
+      - name: Build release APK
+        run: gradle clean assembleRelease --no-daemon --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
-          name: sanci-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          name: nakour-release-apk
+          path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
-
-      # 打了 tag（或者手动填了）就顺手发个 Release，里面只有 APK
-      - name: Release
-        if: startsWith(github.ref, 'refs/tags/v') || inputs.tag != ''
-        uses: softprops/action-gh-release@v3
-        with:
-          tag_name: ${{ inputs.tag || github.ref_name }}
-          name: SanCi ${{ inputs.tag || github.ref_name }}
-          body: |
-            SanCi —— 手机上编译 APK。
-
-            debug 版，用 Android 默认调试签名，可以直接装。
-          files: app/build/outputs/apk/debug/*.apk
-          draft: false
-          prerelease: false
