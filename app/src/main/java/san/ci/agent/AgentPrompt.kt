@@ -55,13 +55,24 @@ object AgentPrompt {
         }
         .toList()
 
-    /** ag.txt 里 `人格：` 之后的部分；没写就是空 */
+    /** ag.txt 的人设正文 */
     fun persona(raw: String): String {
         val t = raw.trim()
         if (t.isEmpty()) return ""
-        val i = t.indexOfFirst { it == '：' || it == ':' }
-        if (i < 0) return t
-        return t.substring(i + 1).trim()
+
+        // 第一行是标签（"人格:" / "人格" / "persona:"）时，正文从第二行开始。
+        // 不能简单地"取第一个冒号之后"—— 人设正文里本来就可能带冒号，
+        // 那样会把开头一整句切掉，看起来就像"人格没生效"。
+        val lines = t.lines()
+        val first = lines.first().trim()
+        val labelOnly = first.length <= 10 &&
+            (first.startsWith("人格") || first.startsWith("persona", ignoreCase = true))
+        if (labelOnly) {
+            val rest = lines.drop(1).joinToString("\n").trim()
+            if (rest.isNotEmpty()) return rest
+            return first.substringAfter('：', "").substringAfter(':', "").trim()
+        }
+        return t
     }
 
     /**
@@ -117,10 +128,6 @@ object AgentPrompt {
             }
             appendLine()
 
-            appendLine("## 人格")
-            appendLine(person.ifBlank { "（ag.txt 未设置人格，用你自己的默认风格）" })
-            appendLine()
-
             appendLine("## 你可以用的工具")
             appendLine(AgentTools.promptDoc())
             appendLine()
@@ -139,6 +146,15 @@ object AgentPrompt {
                 appendLine("6. 用户没开「免确认执行」：每条命令都会先问用户，把命令写清楚、别夹带。")
             }
             appendLine("7. 回答用中文（用户换语言就跟着换）；给结论，别复述工具输出。")
+            appendLine()
+
+            // ---- 人格放最后 ----
+            //
+            // 原来放在工具之前，结果被后面一长串纪律和工具说明淹掉，模型经常不认。
+            // 放到倒数第二段：位置越靠近结尾，模型越容易照着说话（和"纪律"同理）。
+            appendLine("## 人格（必须照这个说话）")
+            appendLine(person.ifBlank { "（ag.txt 未设置人格，用你自己的默认风格）" })
+            appendLine("上面的工具和纪律是硬约束；除此之外的语气、称呼、口癖，全部按这一段来。")
             appendLine()
 
             appendLine("## 现在")

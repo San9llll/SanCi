@@ -376,10 +376,10 @@ fun AppShell(prefs: ThemePrefs, backdrop: com.kyant.backdrop.backdrops.LayerBack
     val pageFor: @Composable (Dest, Sub) -> Unit = { dest, subState ->
         when (subState) {
             Sub.None -> when (dest) {
-                Dest.Home -> san.ci.ui.sanci.SanCiHomeScreen(
+                Dest.Home -> san.ci.ui.home.HomeScreen(
                     railWidth = if (showSceneRail) sceneRailWidth else 0.dp,
-                    onOpenProgress = { current = Dest.Progress },
-                    onOpenAgent = { sub = Sub.Agent },
+                    wallpaper = shownWallpaper,
+                    backdrop = backdrop,
                 )
                 Dest.Progress -> san.ci.ui.sanci.SanCiProgressScreen(
                     railWidth = if (showSceneRail) sceneRailWidth else 0.dp,

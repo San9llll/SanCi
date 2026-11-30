@@ -67,8 +67,10 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
+import com.kyant.backdrop.drawBackdrop
 import com.kyant.backdrop.drawPlainBackdrop
 import com.kyant.backdrop.effects.blur
+import com.kyant.backdrop.effects.lens
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
@@ -156,46 +158,46 @@ fun HomeSceneRail(
     Box(modifier) {
         // ---- 导轨自己的背景 ----
         Box(Modifier.fillMaxSize()) {
-            // ⚠️ 1.00.0：导轨**不再自己画一遍壁纸**，改成采样外壳那一层。
+            // ---- 导轨背景：液态玻璃（对 layerBackdrop 实时折射） ----
             //
-            // 原来这儿是 Image(壁纸) + blur(22dp)，两个后果：
-            //   · 全屏壁纸多画一遍（它就是常驻的，一直在屏幕上）
-            //   · 切背景的涟漪画在内容层**下面**，被这张自己的壁纸盖得死死的 ——
-            //     用户报的"渲染时左侧边栏没有动画渲染"就是这个
-            // 采样同一层 + 本地 22dp 模糊之后：涟漪立刻透出来，糊度照旧，省一遍绘制。
-            // 拿不到 backdrop（理论上只有单测/预览）才退回原来那条路。
-            val railBackdrop = san.ci.ui.component.LocalGlassBackdrop.current
-            if (railBackdrop != null) {
+            // 旧逻辑（采样一层 + 自己 blur(22dp) + 压黑 + 右侧渐隐）整段删了：
+            // 那是仿玻璃的做法，背景一动（涟漪 / 换图）导轨要等重组才跟上，
+            // 而且压黑那层会把折射出来的颜色吃掉。
+            //
+            // 现在跟卡片走同一套 drawBackdrop：模糊 + 透镜折射都在这一层实时算，
+            // 背景滚成什么样，导轨就是什么样。
+            val glass = san.ci.ui.component.LocalGlassBackdrop.current
+            val glassPrefs = san.ci.ui.theme.Prefs.current
+            val glassBlur = glassPrefs?.glassBlur ?: 18f
+            val glassLens = glassPrefs?.glassLens ?: 20f
+            val panel = MiuixTheme.colorScheme.surface.copy(alpha = if (isDark) 0.34f else 0.22f)
+
+            if (glass != null) {
                 Box(
                     Modifier
                         .fillMaxSize()
-                        .drawPlainBackdrop(
-                            backdrop = railBackdrop,
+                        .drawBackdrop(
+                            backdrop = glass,
                             shape = { androidx.compose.ui.graphics.RectangleShape },
-                            effects = { blur(22f.dp.toPx()) },
-                        )
-                )
-            } else
-            // 跟 hero 一样淡过去 —— 换大图时两边一起渐变才不打架
-            androidx.compose.animation.Crossfade(
-                targetState = wallpaper,
-                animationSpec = androidx.compose.animation.core.tween(420),
-                label = "rail_wall",
-            ) { bmp ->
-            if (bmp != null) {
-                Image(
-                    bitmap = bmp,
-                    contentDescription = null,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .then(
-                            // 半径从 40 降到 22 —— 视觉上几乎看不出差别，
-                            // 但导轨的模糊是**常驻**开销，它一直在屏幕上，降下来值
-                            Modifier.blur(22.dp, edgeTreatment = BlurredEdgeTreatment.Rectangle)
+                            effects = {
+                                if (glassBlur > 0f) blur(glassBlur.dp.toPx())
+                                if (glassLens > 0f) lens(glassLens.dp.toPx(), (glassLens * 1.33f).dp.toPx(), true)
+                            },
+                            onDrawSurface = { drawRect(panel) },
                         ),
                 )
+                // 右缘一道极窄的高光 —— 真玻璃的收边，没有它侧面像贴纸
+                Box(
+                    Modifier.fillMaxSize().background(
+                        Brush.horizontalGradient(
+                            0f to Color.Transparent,
+                            0.92f to Color.Transparent,
+                            1f to Color.White.copy(alpha = if (isDark) 0.10f else 0.26f),
+                        )
+                    )
+                )
             } else {
+                // 拿不到 backdrop（预览 / 单测）时的兜底：一层渐变，不做假折射
                 Box(
                     Modifier.fillMaxSize().background(
                         Brush.verticalGradient(
@@ -207,25 +209,6 @@ fun HomeSceneRail(
                     )
                 )
             }
-            }
-            // 明暗决定压多黑
-            Box(
-                Modifier.fillMaxSize().background(
-                    Color.Black.copy(alpha = if (isDark) 0.52f else 0.34f)
-                )
-            )
-            // 右边化开，和主页背景接上
-            Box(
-                Modifier.fillMaxSize().background(
-                    Brush.horizontalGradient(
-                        colorStops = arrayOf(
-                            0f to Color.Transparent,
-                            0.78f to Color.Transparent,
-                            1f to Color.Black.copy(alpha = if (isDark) 0.35f else 0.22f),
-                        )
-                    )
-                )
-            )
         }
 
         BoxWithConstraints(Modifier.fillMaxSize()) {

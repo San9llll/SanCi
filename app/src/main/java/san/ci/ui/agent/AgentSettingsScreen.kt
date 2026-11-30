@@ -11,6 +11,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -42,6 +43,12 @@ import top.yukonga.miuix.kmp.theme.MiuixTheme
 fun AgentSettingsScreen(agent: AgentPrefs, onBack: () -> Unit = {}) {
     val ctx = LocalContext.current
     var editing by remember { mutableStateOf<String?>(null) }
+    var previewing by remember { mutableStateOf(false) }
+
+    if (previewing) {
+        PromptPreview(agent = agent, onBack = { previewing = false })
+        return
+    }
 
     val doc = editing
     if (doc != null) {
@@ -145,6 +152,11 @@ fun AgentSettingsScreen(agent: AgentPrefs, onBack: () -> Unit = {}) {
                     onClick = { editing = name },
                 )
             }
+            ArrowPreference(
+                title = "查看 system prompt",
+                summary = "把人格 / 授权 / 工具说明拼好的原文看一眼 —— 判断有没有真注入",
+                onClick = { previewing = true },
+            )
         }
 
         SectionTitle("说明")
@@ -233,6 +245,32 @@ private fun SettingsCard(content: @Composable () -> Unit) {
             .padding(bottom = 8.dp),
     ) {
         Column(Modifier.fillMaxWidth()) { content() }
+    }
+}
+
+@Composable
+private fun PromptPreview(agent: AgentPrefs, onBack: () -> Unit) {
+    val ctx = LocalContext.current
+    var text by remember { mutableStateOf("") }
+    LaunchedEffect(Unit) {
+        text = runCatching {
+            san.ci.agent.AgentPrompt.build(ctx, agent, "（预览：运行时按真实权限替换）")
+        }.getOrElse { "拼装失败：" + (it.message ?: it.javaClass.simpleName) }
+    }
+
+    Column(
+        Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(bottom = 40.dp),
+    ) {
+        PageHeader(title = "system prompt", subtitle = "这就是每次发给模型的原文", onBack = onBack)
+        Text(
+            text.ifBlank { "拼装中…" },
+            fontSize = 12.sp,
+            color = MiuixTheme.colorScheme.onSurface,
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+        )
     }
 }
 
