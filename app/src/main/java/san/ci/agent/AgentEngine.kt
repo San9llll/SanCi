@@ -52,7 +52,7 @@ object AgentEngine {
     )
 
     /** 一条等用户点「允许 / 拒绝」的工具调用 */
-    class Pending(val name: String, val args: String) {
+    class Pending(val name: String, val args: String, val reason: String = "") {
         internal val answer = CompletableDeferred<Boolean>()
     }
 
@@ -218,9 +218,25 @@ object AgentEngine {
             )
 
             for (c in result.toolCalls) {
-                if (!prefs.autoApprove) {
+                // 安全闸先过一遍：Deny 直接拒，Confirm 必须问，Allow 才看免确认设置
+                val decision = AgentGuard.check(c.name, c.args)
+
+                if (decision.verdict == AgentGuard.Verdict.Deny) {
+                    val deny = "被安全策略拒绝：" + decision.reason +
+                        "。换一种不碰系统关键部位的做法，不要用等价命令绕过。"
+                    history.add(
+                        JSONObject().put("role", "tool").put("tool_call_id", c.id).put("content", deny),
+                    )
+                    messages.add(
+                        Message(++seq, "tool", deny, toolName = c.name, toolArgs = c.args, toolOk = false),
+                    )
+                    continue
+                }
+
+                val needAsk = decision.verdict == AgentGuard.Verdict.Confirm || !prefs.autoApprove
+                if (needAsk) {
                     status = "等待确认：" + c.name
-                    val p = Pending(c.name, c.args)
+                    val p = Pending(c.name, c.args, decision.reason)
                     pending = p
                     val allowed = p.answer.await()
                     pending = null

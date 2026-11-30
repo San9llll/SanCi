@@ -22,9 +22,9 @@ android {
         // tag 打成 v1.XX（UpdateChecker.isNewer 按 "." 逐段比数字，
         // "1.01" 和 "1.01.0" 比出来是相等，不会误报有新版）。
         //
-        // 1.12.0 = 重建 Agent 的那一版。1.13.0 = 侧栏自动隐藏 + 环境源自动探测。
-        versionCode =113
-        versionName = "1.13.0"
+        // 1.12.0 = 重建 Agent。1.13.0 = 侧栏 + 环境源。1.14.0 = 内置终端 + 安全闸 + 8 工具。
+        versionCode =114
+        versionName = "1.14.0"
 
         // 只打 arm64-v8a。
         // 一来机器就是 arm64，多带别的 ABI 纯属白占体积；

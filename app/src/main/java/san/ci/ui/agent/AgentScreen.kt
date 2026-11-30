@@ -37,9 +37,9 @@ import san.ci.agent.AgentEngine
 import san.ci.agent.AgentPrefs
 import san.ci.agent.AgentTools
 import san.ci.ui.common.PageHeader
+import san.ci.ui.component.GlassCard
 import top.yukonga.miuix.kmp.basic.Button
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
-import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.basic.TextButton
 import top.yukonga.miuix.kmp.theme.MiuixTheme
@@ -106,6 +106,7 @@ fun AgentScreen(
             PendingBar(
                 name = p.name,
                 args = p.args,
+                reason = p.reason,
                 onAllow = { AgentEngine.answer(true) },
                 onDeny = { AgentEngine.answer(false) },
             )
@@ -142,8 +143,8 @@ private fun MessageBubble(m: AgentEngine.Message) {
             }
         }
 
-        "assistant" -> Card(Modifier.fillMaxWidth()) {
-            Column(Modifier.padding(12.dp)) {
+        "assistant" -> GlassCard(backdrop = null, modifier = Modifier.fillMaxWidth()) {
+            Column(Modifier.fillMaxWidth().padding(12.dp)) {
                 if (m.text.isEmpty() && m.streaming) {
                     Text("…", fontSize = 15.sp, color = MiuixTheme.colorScheme.onSurfaceVariantSummary)
                 } else {
@@ -154,8 +155,8 @@ private fun MessageBubble(m: AgentEngine.Message) {
 
         "tool" -> ToolCard(m)
 
-        else -> Card(Modifier.fillMaxWidth()) {
-            Column(Modifier.padding(12.dp)) {
+        else -> GlassCard(backdrop = null, modifier = Modifier.fillMaxWidth()) {
+            Column(Modifier.fillMaxWidth().padding(12.dp)) {
                 Text(m.text, fontSize = 14.sp, color = MiuixTheme.colorScheme.error)
             }
         }
@@ -166,8 +167,8 @@ private fun MessageBubble(m: AgentEngine.Message) {
 private fun ToolCard(m: AgentEngine.Message) {
     var open by remember(m.id) { mutableStateOf(false) }
     val long = m.text.length > 320
-    Card(Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(12.dp)) {
+    GlassCard(backdrop = null, modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.fillMaxWidth().padding(12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     "⚙ " + (m.toolName ?: "tool"),
@@ -212,10 +213,14 @@ private fun ToolCard(m: AgentEngine.Message) {
 /* ---------------- 待确认 ---------------- */
 
 @Composable
-private fun PendingBar(name: String, args: String, onAllow: () -> Unit, onDeny: () -> Unit) {
-    Card(Modifier.fillMaxWidth().padding(horizontal = 12.dp)) {
-        Column(Modifier.padding(12.dp)) {
-            Text("要执行：" + name, fontSize = 13.sp)
+private fun PendingBar(name: String, args: String, reason: String, onAllow: () -> Unit, onDeny: () -> Unit) {
+    GlassCard(backdrop = null, modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp)) {
+        Column(Modifier.fillMaxWidth().padding(12.dp)) {
+            Text("要执行：$name", fontSize = 13.sp)
+            if (reason.isNotBlank()) {
+                Spacer(Modifier.height(2.dp))
+                Text(reason, fontSize = 11.sp, color = MiuixTheme.colorScheme.error)
+            }
             Spacer(Modifier.height(2.dp))
             Text(
                 AgentTools.summary(name, args),
@@ -281,8 +286,8 @@ private fun Composer(
 
 @Composable
 private fun NotReadyCard(onOpenSettings: () -> Unit) {
-    Card(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp)) {
-        Column(Modifier.padding(14.dp)) {
+    GlassCard(backdrop = null, modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp)) {
+        Column(Modifier.fillMaxWidth().padding(14.dp)) {
             Text("先把模型接上", fontSize = 15.sp)
             Spacer(Modifier.height(4.dp))
             Text(

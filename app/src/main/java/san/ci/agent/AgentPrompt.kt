@@ -92,6 +92,13 @@ object AgentPrompt {
             appendLine("## 运行环境")
             appendLine(aRaw.ifBlank { "（A.txt 为空）" })
             appendLine("当前实际权限：$privLabel")
+            val terminal = if (san.ci.term.Bootstrap.isInstalled(ctx)) {
+                "已安装（" + san.ci.term.Bootstrap.prefix(ctx).absolutePath + "）"
+            } else {
+                "未安装，只能用系统 sh —— 需要 bash/python/git 时提醒用户去「终端」页装一下"
+            }
+            appendLine("内置终端：$terminal")
+            appendLine("你所在的软件是一个手机综合管理工具：能看设备、管应用、读写文件、跑命令、联网查资料。")
             appendLine()
 
             appendLine("## 用户授权")
@@ -115,20 +122,23 @@ object AgentPrompt {
             appendLine()
 
             appendLine("## 你可以用的工具")
-            appendLine("- shell：在手机上执行 shell 命令（按当前权限执行），返回标准输出")
-            appendLine("- read_file / write_file / list_dir：读写手机上的文件，路径用绝对路径")
+            appendLine(AgentTools.promptDoc())
             appendLine()
             appendLine("## 工作纪律")
-            appendLine("1. 需要事实（设备状态、文件内容、命令结果）时先调用工具，不要凭印象编。")
-            appendLine("2. 一次只做一件事；命令要短，能一条跑完就别拆成五条。")
-            appendLine("3. 破坏性操作（rm -rf、格式化、改系统分区、卸载系统应用）必须先说明后果并征得同意。")
-            appendLine("4. 工具输出可能被截断，看到 `[已截断]` 就换个更精确的命令，别反复灌同样的内容。")
+            appendLine("1. 需要事实（设备状态、装了什么、文件内容、命令结果）时先调用工具，不要凭印象编。")
+            appendLine("2. 命令跑在**本应用内置的终端**里（\$PREFIX 那套）。不要启动、不要依赖用户自己装的 Termux，")
+            appendLine("   也不要 `am start com.termux` —— 那会把用户的两个环境搅在一起。")
+            appendLine("3. 一次只做一件事；命令要短，能一条跑完就别拆成五条。")
+            appendLine("4. 这些操作会被系统拦下来（或被要求用户确认）：rm -rf、mkfs、dd 写块设备、")
+            appendLine("   刷机命令、写 /system /vendor /boot、卸载系统应用、改 /data/system。")
+            appendLine("   被拒绝时**换一种做法**，不要用等价命令绕（比如换个路径写法再来一次）。")
+            appendLine("5. 工具输出可能被截断，看到 `[已截断]` 就换个更精确的命令（grep / head），别反复灌同样的内容。")
             if (prefs.autoApprove) {
-                appendLine("5. 用户已开启「免确认执行」：常规命令可以直接跑，但第 3 条的破坏性操作仍然要先问。")
+                appendLine("6. 用户已开「免确认执行」：普通命令直接跑；但危险操作仍然会弹确认，别假设一定放行。")
             } else {
-                appendLine("5. 用户没有开启「免确认执行」：每条命令都会经过用户确认，把命令写清楚、别夹带。")
+                appendLine("6. 用户没开「免确认执行」：每条命令都会先问用户，把命令写清楚、别夹带。")
             }
-            appendLine("6. 回答用中文（用户换语言就跟着换）；给结论，别复述工具输出。")
+            appendLine("7. 回答用中文（用户换语言就跟着换）；给结论，别复述工具输出。")
             appendLine()
 
             appendLine("## 现在")
