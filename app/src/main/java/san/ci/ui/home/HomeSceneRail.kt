@@ -171,6 +171,15 @@ fun HomeSceneRail(
             val glassBlur = glassPrefs?.glassBlur ?: 18f
             val glassLens = glassPrefs?.glassLens ?: 20f
             val panel = MiuixTheme.colorScheme.surface.copy(alpha = if (isDark) 0.34f else 0.22f)
+            // ⚠️ lens() 只认 CornerBasedShape（圆角形状），传 RectangleShape 会在首帧直接抛
+            // "Only RoundedRectangularShape or CornerBasedShape is supported in lens effects"，
+            // 表现就是点开就闪退。导轨本身就该有个圆角右缘，所以顺手给它 28dp 的右侧圆角。
+            val railGlassShape = androidx.compose.foundation.shape.RoundedCornerShape(
+                topStart = 0.dp,
+                topEnd = 28.dp,
+                bottomEnd = 28.dp,
+                bottomStart = 0.dp,
+            )
 
             if (glass != null) {
                 Box(
@@ -178,7 +187,7 @@ fun HomeSceneRail(
                         .fillMaxSize()
                         .drawBackdrop(
                             backdrop = glass,
-                            shape = { androidx.compose.ui.graphics.RectangleShape },
+                            shape = { railGlassShape },
                             effects = {
                                 if (glassBlur > 0f) blur(glassBlur.dp.toPx())
                                 if (glassLens > 0f) lens(glassLens.dp.toPx(), (glassLens * 1.33f).dp.toPx(), true)
