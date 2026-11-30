@@ -34,6 +34,29 @@ class AgentPrefs(context: Context) {
     var temperature: Float by mutableStateOf(sp.getFloat("temperature", 0.7f))
         private set
 
+    /* ---------------- 生图 ---------------- */
+
+    /**
+     * 图像模型。
+     *
+     * 跟聊天模型分开配：绝大多数网关的聊天和画图不是同一个模型，
+     * 硬凑一个名字只会让调用直接 400。
+     */
+    var imageModel: String by mutableStateOf(sp.getString("image_model", DEFAULT_IMAGE_MODEL) ?: DEFAULT_IMAGE_MODEL)
+        private set
+
+    /** 图像端点；空 = 跟聊天同一个 baseUrl */
+    var imageBaseUrl: String by mutableStateOf(sp.getString("image_base_url", "") ?: "")
+        private set
+
+    /** 出图尺寸，空或 auto 表示交给服务端 */
+    var imageSize: String by mutableStateOf(sp.getString("image_size", DEFAULT_IMAGE_SIZE) ?: DEFAULT_IMAGE_SIZE)
+        private set
+
+    /** 图像用单独的 key；空 = 跟聊天同一个 */
+    var imageApiKey: String by mutableStateOf(sp.getString("image_api_key", "") ?: "")
+        private set
+
     /* ---------------- 行为 ---------------- */
 
     /**
@@ -63,6 +86,10 @@ class AgentPrefs(context: Context) {
     fun updateModel(v: String) { model = v.trim(); sp.edit().putString("model", model).apply() }
     fun updateApiKey(v: String) { apiKey = v.trim(); sp.edit().putString("api_key", apiKey).apply() }
     fun updateTemperature(v: Float) { temperature = v; sp.edit().putFloat("temperature", v).apply() }
+    fun updateImageModel(v: String) { imageModel = v.trim(); sp.edit().putString("image_model", imageModel).apply() }
+    fun updateImageBaseUrl(v: String) { imageBaseUrl = v.trim(); sp.edit().putString("image_base_url", imageBaseUrl).apply() }
+    fun updateImageSize(v: String) { imageSize = v.trim(); sp.edit().putString("image_size", imageSize).apply() }
+    fun updateImageApiKey(v: String) { imageApiKey = v.trim(); sp.edit().putString("image_api_key", imageApiKey).apply() }
     fun updateAutoApprove(v: Boolean) { autoApprove = v; sp.edit().putBoolean("auto_approve", v).apply() }
     fun updateMaxRounds(v: Int) {
         maxRounds = v.coerceIn(1, 24)
@@ -83,5 +110,7 @@ class AgentPrefs(context: Context) {
     companion object {
         const val DEFAULT_BASE_URL = "https://api.deepseek.com/v1"
         const val DEFAULT_MODEL = "deepseek-chat"
+        const val DEFAULT_IMAGE_MODEL = "gpt-image-1"
+        const val DEFAULT_IMAGE_SIZE = "1024x1024"
     }
 }

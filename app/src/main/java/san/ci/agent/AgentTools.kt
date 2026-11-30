@@ -32,7 +32,13 @@ import java.io.File
  */
 object AgentTools {
 
-    data class ToolResult(val output: String, val ok: Boolean, val summary: String)
+    data class ToolResult(
+        val output: String,
+        val ok: Boolean,
+        val summary: String,
+        /** 工具产出的图片（本地绝对路径）；界面直接把它画出来 */
+        val imagePath: String? = null,
+    )
 
     /* ---------------- 给模型看的文档 ---------------- */
 
@@ -51,11 +57,14 @@ object AgentTools {
 | open_app | package | 按包名打开应用 |
 | web_search | query, count? | Bing 搜索，返回标题/链接/摘要 |
 | read_image | path, inline? | 读图片信息（尺寸/格式/大小）；inline=true 才回 base64（别随便开） |
+| image_gen | prompt, size? | 按文字生成图片，生成完**直接显示在对话里** |
 
 调用要点：
 - 路径一律用**绝对路径**。
 - 想知道"装了什么"，先 `list_apps`，别用 `pm list packages` 再自己数。
 - 查资料先 `web_search`，需要正文再 `shell` 里 `curl`，或者把链接给用户。
+- 用户要图（配图、画一张、海报、头像、示意图）时：先用一句话说清你要画什么，
+  再调 `image_gen`，prompt 写成**画面描述**而不是分镜脚本；一次一张，不要连发。
 - 一次只调一个工具，看到结果再决定下一步；不要一口气发五个调用。
 """.trim()
 
@@ -139,6 +148,16 @@ object AgentTools {
                 listOf("path"),
             ),
         )
+        arr.put(
+            fn(
+                "image_gen",
+                "根据文字描述生成一张图片。生成结果会直接显示在对话里，不需要再告诉用户文件在哪。",
+                JSONObject()
+                    .put("prompt", JSONObject().put("type", "string").put("description", "画面描述：主体、风格、光线、构图；不要写成分镜脚本"))
+                    .put("size", JSONObject().put("type", "string").put("description", "可选，如 1024x1024 / 1024x1536 / 1536x1024；不填用设置里的默认")),
+                listOf("prompt"),
+            ),
+        )
         return arr
     }
 
@@ -169,6 +188,7 @@ object AgentTools {
             "list_apps" -> a.optString("query").ifBlank { "全部应用" }
             "open_app" -> a.optString("package")
             "web_search" -> a.optString("query")
+            "image_gen" -> a.optString("prompt").take(120)
             else -> name
         }
     }
@@ -189,6 +209,7 @@ object AgentTools {
                 "open_app" -> openApp(ctx, args)
                 "web_search" -> webSearch(ctx, prefs, args)
                 "read_image" -> readImage(ctx, prefs, args)
+                "image_gen" -> imageGen(ctx, prefs, args)
                 else -> ToolResult("没有这个工具：$name", false, name)
             }
         }.getOrElse { e ->
@@ -318,6 +339,23 @@ object AgentTools {
             Base64.encodeToString(f.readBytes(), Base64.NO_WRAP)
         }
         return ToolResult(head + "\nbase64（" + b64.length + " 字符）：\n" + truncate(b64, prefs.toolOutputLimit), true, path)
+    }
+
+    private suspend fun imageGen(ctx: Context, prefs: AgentPrefs, args: JSONObject): ToolResult {
+        val prompt = args.optString("prompt").trim()
+        if (prompt.isEmpty()) return ToolResult("prompt 不能为空", false, "image_gen")
+        val r = AgentImage.generate(ctx, prefs, prompt, args.optString("size").takeIf { it.isNotBlank() })
+        val text = buildString {
+            append(r.note)
+            if (r.remoteUrl != null) append("\n远端链接：").append(r.remoteUrl)
+            if (r.file != null) append("\n图片已显示在对话里，不需要再让用户去找文件。")
+        }
+        return ToolResult(
+            output = text,
+            ok = r.ok,
+            summary = prompt.take(120),
+            imagePath = r.file?.absolutePath,
+        )
     }
 
     private fun truncate(text: String, limit: Int): String =

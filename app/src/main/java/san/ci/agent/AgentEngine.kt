@@ -49,6 +49,8 @@ object AgentEngine {
         val toolName: String? = null,
         val toolArgs: String? = null,
         val toolOk: Boolean? = null,
+        /** 工具产出的图片（本地路径）；界面直接画出来 */
+        val imagePath: String? = null,
     )
 
     /** 一条等用户点「允许 / 拒绝」的工具调用 */
@@ -253,10 +255,39 @@ object AgentEngine {
                 }
 
                 status = "执行 " + c.name + "…"
+
+                // 生图要几十秒：先占一个「生成中」气泡，回来再原地替换 ——
+                // 这样用户看到的是"正在画"然后"画好了"，而不是干等。
+                val placeholder = if (c.name == "image_gen") {
+                    messages.add(
+                        Message(++seq, "tool", "正在生成图片…", toolName = c.name, toolArgs = c.args, streaming = true),
+                    )
+                    messages.lastIndex
+                } else {
+                    -1
+                }
+
                 val r = AgentTools.run(ctx, prefs, c.name, c.args)
-                messages.add(
-                    Message(++seq, "tool", r.output, toolName = c.name, toolArgs = c.args, toolOk = r.ok),
-                )
+
+                if (placeholder >= 0 && placeholder < messages.size) {
+                    val id = messages[placeholder].id
+                    messages[placeholder] = Message(
+                        id = id,
+                        role = "tool",
+                        text = r.output,
+                        toolName = c.name,
+                        toolArgs = c.args,
+                        toolOk = r.ok,
+                        imagePath = r.imagePath,
+                    )
+                } else {
+                    messages.add(
+                        Message(
+                            ++seq, "tool", r.output,
+                            toolName = c.name, toolArgs = c.args, toolOk = r.ok, imagePath = r.imagePath,
+                        ),
+                    )
+                }
                 history.add(
                     JSONObject().put("role", "tool").put("tool_call_id", c.id).put("content", r.output),
                 )

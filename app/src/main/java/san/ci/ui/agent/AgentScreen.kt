@@ -1,6 +1,7 @@
 package san.ci.ui.agent
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -28,6 +29,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextOverflow
@@ -192,6 +195,27 @@ private fun ToolCard(m: AgentEngine.Message) {
                     color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
                 )
             }
+
+            // 生图工具产出的图片：直接画在对话里，不用用户去找文件
+            m.imagePath?.let { path ->
+                val bmp = remember(path) {
+                    runCatching {
+                        android.graphics.BitmapFactory.decodeFile(path)?.asImageBitmap()
+                    }.getOrNull()
+                }
+                if (bmp != null) {
+                    Spacer(Modifier.height(8.dp))
+                    Image(
+                        bitmap = bmp,
+                        contentDescription = null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(12.dp)),
+                    )
+                }
+            }
+
             Spacer(Modifier.height(6.dp))
             Text(if (open || !long) m.text else m.text.take(320) + "…", fontSize = 12.sp)
             if (long) {

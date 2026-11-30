@@ -85,6 +85,34 @@ fun AgentSettingsScreen(agent: AgentPrefs, onBack: () -> Unit = {}) {
             )
         }
 
+        SectionTitle("生图")
+        SettingsCard {
+            FieldRow(
+                title = "图像模型",
+                value = agent.imageModel,
+                hint = "例如 gpt-image-1 / dall-e-3 / flux.1-schnell；跟聊天模型分开配",
+                onChange = { agent.updateImageModel(it) },
+            )
+            FieldRow(
+                title = "图像端点",
+                value = agent.imageBaseUrl,
+                hint = "留空 = 跟聊天用同一个端点；填的时候只写到 /v1",
+                onChange = { agent.updateImageBaseUrl(it) },
+            )
+            FieldRow(
+                title = "出图尺寸",
+                value = agent.imageSize,
+                hint = "1024x1024 / 1024x1536 / 1536x1024，或 auto",
+                onChange = { agent.updateImageSize(it) },
+            )
+            FieldRow(
+                title = "图像 Key",
+                value = agent.imageApiKey,
+                hint = "留空 = 用上面聊天的 Key；换成别的网关时填这里",
+                onChange = { agent.updateImageApiKey(it) },
+            )
+        }
+
         SectionTitle("执行")
         SettingsCard {
             IndicatorSwitchPreference(

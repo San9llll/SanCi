@@ -56,14 +56,68 @@ main.txt（底座）
 
 ## 4. 工具
 
-四个，刻意保持很少 —— 工具越多，模型越容易在无关的地方绕圈。
+八个，参数和说明见 `AgentTools.promptDoc()`（会原样拼进 system prompt）。
 
-| 工具 | 说明 |
-|---|---|
-| `shell` | 执行一条命令，按当前最高权限：root → `su -c`，Shizuku → 反射 `Shell.newProcess`，否则 `sh -c` |
-| `list_dir` | 目录列表，输出 `d/f + 大小 + 名字` |
-| `read_file` | 读文本（上限可传，默认 32KB） |
-| `write_file` | 写文件，父目录自动建；普通权限写不进去时自动退到 root/Shizuku 用 base64 过管道 |
+| 工具 | 参数 | 说明 |
+|---|---|---|
+| `shell` | command | 在**内置终端**里执行；需要时自动升 root/Shizuku |
+| `list_dir` | path | 目录列表 |
+| `read_file` | path, max_bytes? | 读文本 |
+| `write_file` | path, content, append? | 写/追加文件 |
+| `list_apps` | query?, include_system?, limit? | 列应用、按名称或包名搜 |
+| `open_app` | package | 打开应用 |
+| `web_search` | query, count? | Bing 搜索（标题/链接/摘要） |
+| `read_image` | path, inline? | 图片元数据，可选 base64 |
+| `image_gen` | prompt, size? | 调生图接口，结果**直接画在对话里** |
+
+### 4.1 生图 API 契约
+
+`image_gen` 只依赖一个 OpenAI 兼容端点，默认跟聊天共用 `baseUrl`/`key`，也可以在设置里单独配。
+
+```
+POST {imageBaseUrl or baseUrl}/images/generations
+Authorization: Bearer {imageApiKey or apiKey}
+Content-Type: application/json
+
+{
+  "model": "gpt-image-1",
+  "prompt": "雨夜的霓虹街道，赛博朋克，广角",
+  "n": 1,
+  "size": "1024x1024"
+}
+```
+
+响应两种都认：
+
+```jsonc
+// 1) 直接给 base64（gpt-image-1 / 多数兼容网关）
+{"data":[{"b64_json":"iVBORw0KGgo..."}]}
+
+// 2) 给链接（dall-e-3 / 部分网关）—— 会先下载到本地再显示
+{"data":[{"url":"https://.../img.png"}]}
+```
+
+落盘位置：`filesDir/agent/images/gen_<时间戳>.png`。
+界面拿到路径直接 `BitmapFactory.decodeFile` 画出来；同时引擎会先插一条「正在生成图片…」的占位气泡，
+回来原地替换成图片 —— 看起来就是实时的，不是等完才出现。
+
+
+**执行通道**（`AgentShell`）：命令先写成脚本文件再执行，避免 `su -c "..."` 的转义地狱。
+内置环境存在时脚本头部导出 `PREFIX/HOME/PATH/LD_LIBRARY_PATH`，所以哪怕走 root（干净的 sh），
+`python`/`git`/`pkg` 也照样能用。**不会启动用户的 Termux**。
+
+## 4.5 安全闸（`AgentGuard`）
+
+三档，在引擎里、工具执行**之前**判定：
+
+| 档 | 例子 | 行为 |
+|---|---|---|
+| Deny | `mkfs`、`dd of=/dev/block`、`fastboot flash`、`rm -rf /`、写 `/system` `/vendor` `/boot` `/data/system` | 永远不执行，把理由回给模型 |
+| Confirm | `rm`、`pm uninstall`、`chmod -R`、`reboot`、`settings put`、写 `/data/data` | 即使开了免确认也要问用户 |
+| Allow | 其他 | 按「免确认」设置走 |
+
+提示词里另有一条：**被拒绝时换做法，不许用等价命令绕过**。
+
 
 超时与截断：
 
